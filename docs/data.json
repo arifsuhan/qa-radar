@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-11-28T11:34:19+00:00",
+  "generated_at": "2026-11-29T11:44:57+00:00",
   "model": "gemini-2.5-flash",
   "brief": [],
   "top_news": [
     {
-      "title": "Count Virtual Staging Ratings with Python's Standard Library",
-      "url": "https://dev.to/stagingbench/count-virtual-staging-ratings-with-pythons-standard-library-2c01",
+      "title": "Our model bake-off commits 2,436 bytes and gitignores 640,036, because the inputs are other people's comments",
+      "url": "https://dev.to/daniel_pertu/our-model-bake-off-commits-2436-bytes-and-gitignores-640036-because-the-inputs-are-other-1mcc",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "A realism mean compresses five editor ratings into one number. To see how much of the rating scale the editor actually used, start by counting the scores in each column. Python's standard library can do that with collections.Counter and calculate the overall average with statistics.mean . The rating",
+      "date": "2026-11-29",
+      "snippet": "Choosing a model for a job is an experiment, and an experiment needs inputs. For Nakodo the inputs are websites and YouTube channels and the comments under their videos: real text, written by real people who have never heard of us. That turns \"let us compare four models\" into a data retention questi",
       "why": ""
     },
     {
-      "title": "Firebase Robo test alternative: let an AI agent explore your app",
-      "url": "https://dev.to/mobilebox/firebase-robo-test-alternative-let-an-ai-agent-explore-your-app-1ipk",
+      "title": "Before you trust an AI detector's accuracy number, ask these five questions",
+      "url": "https://dev.to/michaelwilsonn/before-you-trust-an-ai-detectors-accuracy-number-ask-these-five-questions-46nb",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "We build Mobilebox, a cloud Android phone service, and the third option below is ours. If Robo tests were your only Android test, Google has no direct replacement for them yet. Firebase Test Lab shuts down on 30 September 2027, and the migration guide for its successor lists Android instrumentation ",
+      "date": "2026-11-29",
+      "snippet": "When an AI detector claims \"99% accurate\", I want to see the test behind that number. On its own, it tells you almost nothing. Accurate on what kind of writing? How many texts? Which mistakes: flagging a person's essay as AI, or letting AI text through? Those two mistakes cost different people very ",
       "why": ""
     },
     {
-      "title": "Device Farm Adds Emulators, Simulators and Device Connect: What to Check",
-      "url": "https://dev.to/damogallagher/device-farm-adds-emulators-simulators-and-device-connect-what-to-check-ci8",
+      "title": "Kubernetes: email de prueba sin contaminar CI",
+      "url": "https://dev.to/alexcarteruk/kubernetes-email-de-prueba-sin-contaminar-ci-1i7p",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "AWS Device Farm added two things this week: Android emulators and iOS simulators alongside real devices, and Device Connect, which lets you use a remote Android device from your own machine. They solve different problems, so I will take them one at a time. Everything here is from the launch posts, n",
+      "date": "2026-11-29",
+      "snippet": "En un pipeline de CI, un fallo de verificación de email casi nunca aparece como “el correo llegó a otra ejecución”. Lo que vemos es más confuso: un test pasa en local, falla una vez en Kubernetes y vuelve a pasar al reintentarlo. A veces el incidente empieza pequeño, pero termina ocupando horas de d",
       "why": ""
     },
     {
-      "title": "Podlite 3.0: a markup specification with tests next to its rules",
-      "url": "https://dev.to/zag/podlite-30-a-markup-specification-with-tests-next-to-its-rules-p62",
+      "title": "Every number on the page is a test: keeping a tax calculator honest",
+      "url": "https://dev.to/jsoneditorfree/every-number-on-the-page-is-a-test-keeping-a-tax-calculator-honest-1bl1",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "Podlite 3.0 is out. Its specification now places tests beside the rules they check, and each test states what a parser must find or must not find. The tests are written in Podlite itself, so the same blocks can check other files too. For example, \"every invoice has a :number attribute\" becomes one a",
+      "date": "2026-11-29",
+      "snippet": "Tax calculator sites disagree with each other. Search \"old vs new regime calculator\" for India and you will find pages that quote different standard deductions and different slabs for the same year. For a calculator, being wrong quietly is the worst failure, because people act on the number. When we",
       "why": ""
     },
     {
-      "title": "Why your NFC wristband works on your phone but not someone else’s",
-      "url": "https://dev.to/bandwove/why-your-nfc-wristband-works-on-your-phone-but-not-someone-elses-5ao1",
+      "title": "What a free Muse account produced in one two-shot video test",
+      "url": "https://dev.to/beshoyac/what-a-free-muse-account-produced-in-one-two-shot-video-test-32cd",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "You tap a wristband with your phone and the event schedule opens. You hand it to someone else. They tap it, wait, try a different angle, and get nothing. Start by reading back what is actually stored on the wristband. Then check how the second phone handles it. Your phone may have a personal automat",
+      "date": "2026-11-29",
+      "snippet": "I commissioned one small test of Muse (Meta's personal AI agent, muse.ai) on a free account: a two-shot Santa story. Muse wrote the shot descriptions from a short brief. A Nice List book flips open and stops on one name, then golden light reaches a dark Christmas tree in a small home. I asked for 9:",
       "why": ""
     },
     {
-      "title": "Calendar dates in age code: time zones, date strings and setMonth",
-      "url": "https://dev.to/agecalculatorcom/calendar-dates-in-age-code-time-zones-date-strings-and-setmonth-3a3k",
+      "title": "Should your link checker ignore URLs that differ only by UTM and tracking parameters? Let's argue about it",
+      "url": "https://dev.to/linkbruno/should-your-link-checker-ignore-urls-that-differ-only-by-utm-and-tracking-parameters-lets-argue-4lbg",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "Age code often passes its tests on the developer's machine and gives a wrong answer a few time zones away. The first two causes below can be reproduced in Node by changing the TZ environment variable. The third, setMonth, gives the same answer in every zone. Today depends on where you are At 23:30 U",
+      "date": "2026-11-29",
+      "snippet": "Scheduled broken-link and redirect checks that tell you the moment a link breaks — linkbruno.com Once you start extracting every href from a real site, you meet the same path a hundred times: /pricing?utm_source=newsletter , /pricing?utm_source=twitter , /pricing?utm_campaign=sale . Then you meet th",
       "why": ""
     },
     {
-      "title": "A per-digit allowance for scoring repeated digits in a four-digit guess (Python)",
-      "url": "https://dev.to/numblegame/a-per-digit-allowance-for-scoring-repeated-digits-in-a-four-digit-guess-python-16gh",
+      "title": "Meet SyncETA: Self-Healing AI Web E2E Test Automation with $0 Recurring LLM Cost",
+      "url": "https://dev.to/poh_097a0540e42bf960a88b1/meet-synceta-self-healing-ai-web-e2e-test-automation-with-0-recurring-llm-cost-137e",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "Numble uses a four-digit code in which digits can repeat. After a guess, a tile is green in the right place, yellow when the digit is elsewhere in the code, and grey when it is absent or every copy has already been used. The hard part is a guess with more copies of a digit than the code holds. An al",
+      "date": "2026-11-29",
+      "snippet": "AI coding agents (Cursor, Claude Code, Copilot) have made writing features 3–5× faster—yet most engineering and QA teams still hit the exact same release bottleneck: E2E web regression tests break on every UI refactor, pure LLM browser agents burn massive recurring token bills, and corporate VPN/air",
       "why": ""
     },
     {
-      "title": "Why Generating Fake Data Is a Real Engineering Skill",
-      "url": "https://dev.to/qinjiexu2/why-generating-fake-data-is-a-real-engineering-skill-jl2",
+      "title": "A/B Testing Guide: Design, Statistics and Pitfalls",
+      "url": "https://dev.to/mathiaspaulenko/ab-testing-guide-design-statistics-and-pitfalls-27ki",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "There is a quiet skill in software engineering that rarely gets written on job descriptions: knowing how to generate good fake data. Not random noise — data that is realistic, awkward in the right ways, and reproducible. The difference between a demo that works and a product that survives contact wi",
+      "date": "2026-11-29",
+      "snippet": "Overview The first A/B test I ever ran went wrong in the most instructive way possible: we declared a winner on day four because the uplift looked clean, shipped it, and watched the effect melt away over the next two weeks. Novelty effect, small sample, a bit of wishful thinking — the statistics had",
       "why": ""
     }
   ],
@@ -396,92 +396,164 @@
   ],
   "news": [
     {
-      "title": "Count Virtual Staging Ratings with Python's Standard Library",
-      "url": "https://dev.to/stagingbench/count-virtual-staging-ratings-with-pythons-standard-library-2c01",
+      "title": "Our model bake-off commits 2,436 bytes and gitignores 640,036, because the inputs are other people's comments",
+      "url": "https://dev.to/daniel_pertu/our-model-bake-off-commits-2436-bytes-and-gitignores-640036-because-the-inputs-are-other-1mcc",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "A realism mean compresses five editor ratings into one number. To see how much of the rating scale the editor actually used, start by counting the scores in each column. Python's standard library can do that with collections.Counter and calculate the overall average with statistics.mean . The rating"
+      "date": "2026-11-29",
+      "snippet": "Choosing a model for a job is an experiment, and an experiment needs inputs. For Nakodo the inputs are websites and YouTube channels and the comments under their videos: real text, written by real people who have never heard of us. That turns \"let us compare four models\" into a data retention questi"
     },
     {
-      "title": "Firebase Robo test alternative: let an AI agent explore your app",
-      "url": "https://dev.to/mobilebox/firebase-robo-test-alternative-let-an-ai-agent-explore-your-app-1ipk",
+      "title": "Before you trust an AI detector's accuracy number, ask these five questions",
+      "url": "https://dev.to/michaelwilsonn/before-you-trust-an-ai-detectors-accuracy-number-ask-these-five-questions-46nb",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "We build Mobilebox, a cloud Android phone service, and the third option below is ours. If Robo tests were your only Android test, Google has no direct replacement for them yet. Firebase Test Lab shuts down on 30 September 2027, and the migration guide for its successor lists Android instrumentation "
+      "date": "2026-11-29",
+      "snippet": "When an AI detector claims \"99% accurate\", I want to see the test behind that number. On its own, it tells you almost nothing. Accurate on what kind of writing? How many texts? Which mistakes: flagging a person's essay as AI, or letting AI text through? Those two mistakes cost different people very "
     },
     {
-      "title": "Device Farm Adds Emulators, Simulators and Device Connect: What to Check",
-      "url": "https://dev.to/damogallagher/device-farm-adds-emulators-simulators-and-device-connect-what-to-check-ci8",
+      "title": "Kubernetes: email de prueba sin contaminar CI",
+      "url": "https://dev.to/alexcarteruk/kubernetes-email-de-prueba-sin-contaminar-ci-1i7p",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "AWS Device Farm added two things this week: Android emulators and iOS simulators alongside real devices, and Device Connect, which lets you use a remote Android device from your own machine. They solve different problems, so I will take them one at a time. Everything here is from the launch posts, n"
+      "date": "2026-11-29",
+      "snippet": "En un pipeline de CI, un fallo de verificación de email casi nunca aparece como “el correo llegó a otra ejecución”. Lo que vemos es más confuso: un test pasa en local, falla una vez en Kubernetes y vuelve a pasar al reintentarlo. A veces el incidente empieza pequeño, pero termina ocupando horas de d"
     },
     {
-      "title": "Podlite 3.0: a markup specification with tests next to its rules",
-      "url": "https://dev.to/zag/podlite-30-a-markup-specification-with-tests-next-to-its-rules-p62",
+      "title": "Every number on the page is a test: keeping a tax calculator honest",
+      "url": "https://dev.to/jsoneditorfree/every-number-on-the-page-is-a-test-keeping-a-tax-calculator-honest-1bl1",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "Podlite 3.0 is out. Its specification now places tests beside the rules they check, and each test states what a parser must find or must not find. The tests are written in Podlite itself, so the same blocks can check other files too. For example, \"every invoice has a :number attribute\" becomes one a"
+      "date": "2026-11-29",
+      "snippet": "Tax calculator sites disagree with each other. Search \"old vs new regime calculator\" for India and you will find pages that quote different standard deductions and different slabs for the same year. For a calculator, being wrong quietly is the worst failure, because people act on the number. When we"
     },
     {
-      "title": "Why your NFC wristband works on your phone but not someone else’s",
-      "url": "https://dev.to/bandwove/why-your-nfc-wristband-works-on-your-phone-but-not-someone-elses-5ao1",
+      "title": "What a free Muse account produced in one two-shot video test",
+      "url": "https://dev.to/beshoyac/what-a-free-muse-account-produced-in-one-two-shot-video-test-32cd",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "You tap a wristband with your phone and the event schedule opens. You hand it to someone else. They tap it, wait, try a different angle, and get nothing. Start by reading back what is actually stored on the wristband. Then check how the second phone handles it. Your phone may have a personal automat"
+      "date": "2026-11-29",
+      "snippet": "I commissioned one small test of Muse (Meta's personal AI agent, muse.ai) on a free account: a two-shot Santa story. Muse wrote the shot descriptions from a short brief. A Nice List book flips open and stops on one name, then golden light reaches a dark Christmas tree in a small home. I asked for 9:"
     },
     {
-      "title": "Calendar dates in age code: time zones, date strings and setMonth",
-      "url": "https://dev.to/agecalculatorcom/calendar-dates-in-age-code-time-zones-date-strings-and-setmonth-3a3k",
+      "title": "Should your link checker ignore URLs that differ only by UTM and tracking parameters? Let's argue about it",
+      "url": "https://dev.to/linkbruno/should-your-link-checker-ignore-urls-that-differ-only-by-utm-and-tracking-parameters-lets-argue-4lbg",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "Age code often passes its tests on the developer's machine and gives a wrong answer a few time zones away. The first two causes below can be reproduced in Node by changing the TZ environment variable. The third, setMonth, gives the same answer in every zone. Today depends on where you are At 23:30 U"
+      "date": "2026-11-29",
+      "snippet": "Scheduled broken-link and redirect checks that tell you the moment a link breaks — linkbruno.com Once you start extracting every href from a real site, you meet the same path a hundred times: /pricing?utm_source=newsletter , /pricing?utm_source=twitter , /pricing?utm_campaign=sale . Then you meet th"
     },
     {
-      "title": "A per-digit allowance for scoring repeated digits in a four-digit guess (Python)",
-      "url": "https://dev.to/numblegame/a-per-digit-allowance-for-scoring-repeated-digits-in-a-four-digit-guess-python-16gh",
+      "title": "Meet SyncETA: Self-Healing AI Web E2E Test Automation with $0 Recurring LLM Cost",
+      "url": "https://dev.to/poh_097a0540e42bf960a88b1/meet-synceta-self-healing-ai-web-e2e-test-automation-with-0-recurring-llm-cost-137e",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "Numble uses a four-digit code in which digits can repeat. After a guess, a tile is green in the right place, yellow when the digit is elsewhere in the code, and grey when it is absent or every copy has already been used. The hard part is a guess with more copies of a digit than the code holds. An al"
+      "date": "2026-11-29",
+      "snippet": "AI coding agents (Cursor, Claude Code, Copilot) have made writing features 3–5× faster—yet most engineering and QA teams still hit the exact same release bottleneck: E2E web regression tests break on every UI refactor, pure LLM browser agents burn massive recurring token bills, and corporate VPN/air"
     },
     {
-      "title": "Why Generating Fake Data Is a Real Engineering Skill",
-      "url": "https://dev.to/qinjiexu2/why-generating-fake-data-is-a-real-engineering-skill-jl2",
+      "title": "A/B Testing Guide: Design, Statistics and Pitfalls",
+      "url": "https://dev.to/mathiaspaulenko/ab-testing-guide-design-statistics-and-pitfalls-27ki",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "There is a quiet skill in software engineering that rarely gets written on job descriptions: knowing how to generate good fake data. Not random noise — data that is realistic, awkward in the right ways, and reproducible. The difference between a demo that works and a product that survives contact wi"
+      "date": "2026-11-29",
+      "snippet": "Overview The first A/B test I ever ran went wrong in the most instructive way possible: we declared a winner on day four because the uplift looked clean, shipped it, and watched the effect melt away over the next two weeks. Novelty effect, small sample, a bit of wishful thinking — the statistics had"
     },
     {
-      "title": "How to evaluate AI generated code?",
-      "url": "https://dev.to/izgorodin/how-to-evaluate-ai-generated-code-3bm5",
+      "title": "A Frozen Dataclass With a dict Inside Isn't Frozen. Python 3.15's frozendict Is",
+      "url": "https://dev.to/gabrielanhaia/a-frozen-dataclass-with-a-dict-inside-isnt-frozen-python-315s-frozendict-is-cfj",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "To evaluate AI generated code, judge it by what it does when it runs, not by how plausible it reads. HumanEval scores code models the same way, by functional correctness on unit tests, the way developers judge code. Its authors, Chen et al. (2021), also report evidence that BLEU, a fuzzy match again"
+      "date": "2026-11-29",
+      "snippet": "Book: Hexagonal Architecture in Python Companion code: hexagonal-python-examples — every listing from the book, free on GitHub My project: Hermes IDE | GitHub — an IDE for developers who ship with Claude Code and other AI coding tools Me: xgabriel.com | GitHub You mark your domain event @dataclass(f"
     },
     {
-      "title": "Testing a Camera App on Several Phones: Flash and Lens Position",
-      "url": "https://dev.to/nesimrazon/testing-a-camera-app-on-several-phones-flash-and-lens-position-5g5o",
+      "title": "We tried to break an AI-built food ordering app: two phones, one last portion",
+      "url": "https://dev.to/trynocoder/we-tried-to-break-an-ai-built-food-ordering-app-two-phones-one-last-portion-cn6",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "A camera app that works on your own phone has told you very little. When the signal comes from a fingertip lit by the flash, small hardware differences decide whether the app works at all. This post covers what I learned testing one app on three family phones, which Android flash features I used, an"
+      "date": "2026-11-29",
+      "snippet": "If a restaurant puts 25 portions of a dish online for pickup, two customers tapping \"Place order\" on the last portion at the same second shouldn't both get an order confirmation. That's the kind of bug a single-browser demo never shows, so we built a pickup ordering app and tried to break it. The bu"
+    },
+    {
+      "title": "Playwright Email Tests Need a Message Contract",
+      "url": "https://dev.to/silviutech/playwright-email-tests-need-a-message-contract-hf2",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-11-29",
+      "snippet": "Email-based end-to-end tests often fail with a misleading symptom: the browser completed signup, but the test cannot find the verification message. The team then increases the timeout and hopes the next run is green. That approach treats an email as a blob that either exists or does not. A more reli"
     },
     {
       "title": "Nightly",
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium",
       "category": "Tools",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "snippet": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge in"
+    },
+    {
+      "title": "11 Best AI Test Automation Tools for Software Testing in 2026",
+      "url": "https://dev.to/orbitpickle307/11-best-ai-test-automation-tools-for-software-testing-in-2026-5eob",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-11-28",
+      "snippet": "The best AI test automation tools in 2026 are Endtest, mabl, Functionize, Katalon, testRigor, and ACCELQ. However, choosing the right solution depends on the type of applications you need to test, the technical skills of your team, and how much of the testing process you want AI to handle. Endtest s"
+    },
+    {
+      "title": "6 Best No-Code Test Automation Tools in 2026",
+      "url": "https://dev.to/randomsquirrel802/6-best-no-code-test-automation-tools-in-2026-22og",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-11-28",
+      "snippet": "Choosing a no-code test automation tool in 2026 is considerably more complicated than it was a few years ago. Almost every testing platform now promises AI-powered test creation, self-healing, reduced maintenance and the ability to automate complex workflows without writing code. However, there are "
+    },
+    {
+      "title": "What My Reef Aquarium Taught Me About Software Testing",
+      "url": "https://dev.to/adrianmazga/what-my-reef-aquarium-taught-me-about-software-testing-48hn",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-11-28",
+      "snippet": "What My Reef Aquarium Taught Me About Software Testing Every evening, before I close my laptop, I look at my reef aquarium. Corals swaying in the current, a pufferfish patrolling the rocks, light fading slowly like a sunset under water. It looks peaceful. It is not. Behind that calm surface, a small"
+    },
+    {
+      "title": "Playwright Email Tests Need a Clock Contract",
+      "url": "https://dev.to/silviutech/playwright-email-tests-need-a-clock-contract-48m5",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-11-28",
+      "snippet": "Email verification tests often look flaky for the wrong reason. The selector is correct, the API response is valid, and the inbox eventually receives a message. Yet the Playwright test fails because nobody agreed how long “eventually” means. This is especially visible when a temporary email generato"
+    },
+    {
+      "title": "How to Connect Test Management & QA to Linear in 10 Seconds",
+      "url": "https://dev.to/vellsoftsolution/how-to-connect-test-management-qa-to-linear-in-10-seconds-2agb",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-11-28",
+      "snippet": "If your engineering team ships software and uses Linear , you already know why developers love it. Linear is fast, clean, and keyboard-driven ( Cmd+K ), with an opinionated workflow that stays out of your way, without the 47 mandatory dropdown fields or slow modal loads of legacy ALM software. Linea"
+    },
+    {
+      "title": "International Support Is Not a Country Dropdown",
+      "url": "https://dev.to/qinjiexu2/international-support-is-not-a-country-dropdown-2lm9",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-11-28",
+      "snippet": "\"Our form accepts addresses from around the world\" is a sentence that appears in a lot of product copy and survives in very few codebases. International support usually means a US address form with a country dropdown added at the end — and a validation stack that still assumes every address has a fi"
+    },
+    {
+      "title": "The Apostrophe and the Hyphen: Two Characters That Break Address Forms",
+      "url": "https://dev.to/qinjiexu2/the-apostrophe-and-the-hyphen-two-characters-that-break-address-forms-26ld",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-11-28",
+      "snippet": "Every address form has two characters that quietly do more damage than the rest: the apostrophe and the hyphen. \"O'Connor\", \"D'Angelo\", \"Smith-Jones\" — ordinary names that break an astonishing number of forms, because somebody once decided a name should match ^[A-Za-z ]+$ . The regex that rejects re"
+    },
+    {
+      "title": "The Cheapest Checkbox in Checkout Is the Most Expensive to Get Wrong",
+      "url": "https://dev.to/qinjiexu2/the-cheapest-checkbox-in-checkout-is-the-most-expensive-to-get-wrong-2j10",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-11-28",
+      "snippet": "\"Same as billing address\" is probably the smallest checkbox in your checkout. It is also one of the most expensive — in support tickets, in failed deliveries, and in the kind of subtle data corruption that only shows up weeks later. The checkbox itself is trivial. Copy a handful of fields from one s"
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -492,28 +564,20 @@
       "snippet": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo"
     },
     {
-      "title": "AI Code Bottleneck: Autonomous Testing in CI/CD",
-      "url": "https://dev.to/rammehta1899/ai-code-bottleneck-autonomous-testing-in-cicd-40n6",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-27",
-      "snippet": "As generative AI coding tools flood repositories with code diffs, software verification has replaced writing code as the main bottleneck in engineering organizations. Specialized AI testing agents that interactively explore applications catch significantly more bugs than generalist code models, but "
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-11-28",
+      "snippet": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]"
     },
     {
-      "title": "Top 20 Leading Software Testing Companies in 2027",
-      "url": "https://dev.to/martina_stojmanovska/top-20-leading-software-testing-companies-in-2027-5ba5",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-27",
-      "snippet": "A software testing company is an external firm that plans, runs, and automates software testing for other organizations, from manual and automated QA to performance, security, and accessibility testing. The best software testing companies in 2027 plug into Agile and DevOps workflows, bring automatio"
-    },
-    {
-      "title": "AI Testing and LLM Evaluation: A Practical Guide for Production Teams",
-      "url": "https://dev.to/testdevlab/ai-testing-and-llm-evaluation-a-practical-guide-for-production-teams-7nd",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-27",
-      "snippet": "AI testing and LLM evaluation is the practice of measuring whether an AI feature behaves correctly, safely, and consistently, using automated checks, statistical scoring, and human review together. An LLM can return a different answer to the same input, so a passing HTTP 200 tells you very little ab"
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-11-28",
+      "snippet": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
     },
     {
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
@@ -626,78 +690,6 @@
       "category": "Security",
       "date": "2026-11-27",
       "snippet": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]"
-    },
-    {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-11-27",
-      "snippet": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]"
-    },
-    {
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-11-27",
-      "snippet": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]"
-    },
-    {
-      "title": "Quality Assurance - API Testing",
-      "url": "https://dev.to/dev-dinakajoy/quality-assurance-api-testing-49fo",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-26",
-      "snippet": "I have learned how to test web applications through the browser. Next is API Testing . I needed to know the server is returning the correct data, what happens when a request fails, and how to test login authentication without using the UI. What is an API? API stands for Application Programming Inter"
-    },
-    {
-      "title": "Review-Driven Development Meets Claude Ship: Running an Invariant Loop on Automated PR Agents",
-      "url": "https://dev.to/_er2es_/review-driven-development-meets-claude-ship-running-an-invariant-loop-on-automated-pr-agents-324b",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-26",
-      "snippet": "On November 12, 2026 , I published Review-Driven Development: a method for the bugs a 95% mutation score can't see . The premise came straight out of shipping Fuzzphony 0.11 with Claude Code: ~3,700 tests, PHPStan at max level, close to 100% line coverage, and a 95% mutation score over ~11,900 mutan"
-    },
-    {
-      "title": "I checked an AI-built login feature against its own PRD. Here is what it missed.",
-      "url": "https://dev.to/samyak_jain_dc6c4b9b19799/i-checked-an-ai-built-login-feature-against-its-own-prd-here-is-what-it-missed-2856",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-26",
-      "snippet": "AI coding assistants write code that looks right. The question I kept asking was a different one: does it do what the requirements said? A PR reviewer looks at the diff. Nobody looks at the diff against the original PRD. So we built a tool for that, and ran it on a real feature to see what happens. "
-    },
-    {
-      "title": "How to Write Tester Instructions People Can Actually Follow (Plus What Data Labelling Jobs Expect From You)",
-      "url": "https://dev.to/testlancer/how-to-write-tester-instructions-people-can-actually-follow-plus-what-data-labelling-jobs-expect-2i98",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-26",
-      "snippet": "If your last round of user testing came back full of \"looks good\" and \"app is nice\", the problem was probably the brief, not the testers. Good tester instructions state one goal, list numbered steps with one action each, say exactly what evidence to submit, ask specific questions and give a time est"
-    },
-    {
-      "title": "The Closed Agentic QA Loop: Cypress Agents That Run, Read the Evidence, and Fix",
-      "url": "https://dev.to/daniil-qa/the-closed-agentic-qa-loop-cypress-agents-that-run-read-the-evidence-and-fix-1ppd",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-26",
-      "snippet": "How our QA agents stopped guessing: they run Cypress headless, debug from real evidence, and close the loop from nightly failure to verified fix. Most AI testing tools stop at writing tests. Ours have to run them. At AppliedAI, our QA team tests Opus , an AI workflow platform. Over the last few mont"
-    },
-    {
-      "title": "Test Data, Dummy Text, and Other Small Annoyances: A Developer's Shortcut List",
-      "url": "https://dev.to/repeatertext/test-data-dummy-text-and-other-small-annoyances-a-developers-shortcut-list-1ji2",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-26",
-      "snippet": "I was testing a signup form last month, trying to figure out why it kept truncating a particular user's display name at a weird spot. Turns out the field had a 255-character limit nobody had documented anywhere, and the only way to actually confirm it was to paste progressively longer strings in unt"
-    },
-    {
-      "title": "Put the Verification Inbox in the Test Contract",
-      "url": "https://dev.to/sophie_bella_5f438de0c1c3/put-the-verification-inbox-in-the-test-contract-4am7",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-26",
-      "snippet": "A signup test can be careful about everything except the mailbox. The runner fills the form, asserts the success screen, and then waits on an address that already belongs to last week's job, or to three other people on the same QA account. When the code never arrives, or the wrong message is opened,"
     },
     {
       "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
