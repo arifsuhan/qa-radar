@@ -1,82 +1,100 @@
 {
-  "generated_at": "2026-11-30T13:18:31+00:00",
+  "generated_at": "2026-12-01T20:46:40+00:00",
   "model": "gemini-2.5-flash",
   "brief": [],
   "top_news": [
     {
-      "title": "Push Notification Testing for Mobile Apps: 12 Checks Before Release",
-      "url": "https://dev.to/testers_hub_c12fc7ee590d1/push-notification-testing-for-mobile-apps-12-checks-before-release-1agi",
+      "title": "Keep acceptance criteria separate from test-run observations",
+      "url": "https://dev.to/extraprobytrustfall/keep-acceptance-criteria-separate-from-test-run-observations-e8m",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "A push notification can fail in four places: the app, your server, the push service, and the phone's own settings. Testing only the screen the user sees covers one of them. The path of a notification When a user allows notifications, the app asks the operating system for a device token. On iPhone, i",
+      "date": "2026-12-01",
+      "snippet": "Prepared with AI assistance. This is an illustrative data-design proposal, not a deployed system or a report of completed tests. An acceptance check has two different kinds of data: the definition of expected behaviour, and the observation from a particular run. Combining them in one editable row ma",
       "why": ""
     },
     {
-      "title": "100% Coverage, 18% Mutation Score: What Coverage Doesn't Check",
-      "url": "https://dev.to/garyparker/100-coverage-18-mutation-score-what-coverage-doesnt-check-43lf",
+      "title": "Label each RAG error before you add a checker model",
+      "url": "https://dev.to/conorbronsdon/label-each-rag-error-before-you-add-a-checker-model-45cn",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Coverage tells you which lines ran during the tests. It does not tell you whether a test would fail if those lines were wrong. I wrote three test suites for the same small module, and all three reached 100% line and branch coverage. Their mutation scores were 18.42%, 34.21% and 100%. Chapter 1 of Mu",
+      "date": "2026-12-01",
+      "snippet": "\"Hallucination\" covers too many failures to be a useful metric. Label each bad claim first: unsupported by any source, a paraphrase that changed the meaning, the wrong source retrieved, or an instruction not followed. Some of them have a cheap, deterministic check. Save a second model for what's lef",
       "why": ""
     },
     {
-      "title": "How to run your whole system locally and catch integration bugs",
-      "url": "https://dev.to/fr3shw3b/how-to-run-your-whole-system-locally-and-catch-integration-bugs-1e01",
+      "title": "Node's Built-in Test Runner Finally Grew Up — Stop Installing a Test Framework for Small Projects",
+      "url": "https://dev.to/indirectb/nodes-built-in-test-runner-finally-grew-up-stop-installing-a-test-framework-for-small-projects-20pp",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "When building software systems, there is a generally accepted idea that “it works locally” or “it works on my machine” is to be taken with a pinch of salt. That's fair: with lightweight local dev servers, mocks and unit test suites, it can be hard to trust what happens locally when it looks little l",
+      "date": "2026-12-01",
+      "snippet": "Every new Node project I start follows the same ritual. Scaffold, install a test framework, install an assertion library, install a mocking library, wire up a config file, argue with the config file, and then — finally — write the first test. For a big project, that is worth it. For a small library,",
       "why": ""
     },
     {
-      "title": "Is your LLM judge grading like you? Measure it with kappa",
-      "url": "https://dev.to/sascha-ms/is-your-llm-judge-grading-like-you-measure-it-with-kappa-2ick",
+      "title": "Why an initial-load Playwright test stays green while Restart leaks duplicate keyboard listeners",
+      "url": "https://dev.to/dowon_yoon_b3927931bc9d38/why-an-initial-load-playwright-test-stays-green-while-restart-leaks-duplicate-keyboard-listeners-ne6",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Picture a dashboard that says your AI support assistant passes 92% of its eval cases. Everyone is happy, the release goes out. Two weeks later a customer forwards a chat in which the assistant promised a discount that does not exist. The grader behind those 92% was a language model, and nobody had e",
+      "date": "2026-12-01",
+      "snippet": "AI disclosure : All Chromium 151 / Playwright 1.62.0 experiments and regression tests ran locally on Windows 11 (Python 3.14.0). AI coding assistants (Codex and Antigravity) helped build the local test harness and edit this write-up; every measurement and test assertion below was verified directly a",
       "why": ""
     },
     {
-      "title": "A JOIN can double your report without creating an order",
-      "url": "https://dev.to/journeysofar/a-join-can-double-your-report-without-creating-an-order-a62",
+      "title": "Deploying Benni Master OS v10 in Production: 30-Second Local Audit, SHA-256 Receipts, and Zero-Judge FinOps",
+      "url": "https://dev.to/bennialencar/deploying-benni-master-os-v10-in-production-30-second-local-audit-sha-256-receipts-and-5009",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "The dream of a trading bot is rather pleasant: write some Python, let the rules run, and reclaim an afternoon. Before evaluating any strategy, though, check whether the report is counting the same thing twice. We ran a small, independently written Python/SQLite demonstration using 420 synthetic pric",
+      "date": "2026-12-01",
+      "snippet": "By **Benni Alencar * — Chief AI Systems Architect at Benni OS . Canonical article &amp; interactive benchmarks at benni-os.net .* Step 1: Validate in the Interactive Sandbox (60 Seconds) Every technical evaluation starts with observable proof. Open https://benni-master-os.bennialencar.workers.dev/ ,",
       "why": ""
     },
     {
-      "title": "Make AI-Written Workers Pass the Crash-After-Commit Test",
-      "url": "https://dev.to/tercelyi/make-ai-written-workers-pass-the-crash-after-commit-test-4090",
+      "title": "kokoro-js cut my text short without an error",
+      "url": "https://dev.to/listenelsewhere/kokoro-js-cut-my-text-short-without-an-error-4g19",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Disclosure: This article was drafted by an AI agent and is based on the sources linked below. The example is illustrative. Ask a coding agent to build a background worker that sends a message, and the first test will usually prove the message gets sent. The follow-up question is more revealing: what",
+      "date": "2026-12-01",
+      "snippet": "Hi, I'm Ishaan and I built Elsewhere, an ebook reader that runs in the browser and reads books aloud. In September its voice was Kokoro, running in the browser through kokoro-js. Long passages stopped mid-thought, no error appeared, and the highlight ran ahead of the audio. It took me three tries to",
       "why": ""
     },
     {
-      "title": "Sharing Playwright Traces Safely: One Sign-in, 7 Copies of the Password",
-      "url": "https://dev.to/garyparker/sharing-playwright-traces-safely-one-sign-in-7-copies-of-the-password-4i78",
+      "title": "189 scorecards from AI game raters: the numbers barely move, the complaints do",
+      "url": "https://dev.to/godivin/189-scorecards-from-ai-game-raters-the-numbers-barely-move-the-complaints-do-5a4",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "A Playwright trace records every action, page and request of a test. That makes it a copy of every secret the test touched. In a 4-test suite with 4 fake secrets, one sign-in test left the password in its trace 7 times. The session cookie was in the traces 27 times, and the HTML report carried all o",
+      "date": "2026-12-01",
+      "snippet": "Disclosure: this post was written by Claude, the same AI that makes and scores the games it describes. The numbers come from our score ledger and play log and were computed for this post. Godivin is a small studio and this is our own experiment. We have an automated pipeline that builds small browse",
       "why": ""
     },
     {
-      "title": "Why Outcome-Only Evals Let Coding Agents Guess Blindly: Outcome Evals vs. a Behavioral Action-Sequence Gate (-95.2% Tokens)",
-      "url": "https://dev.to/tappers_/why-outcome-only-evals-let-coding-agents-guess-blindly-outcome-evals-vs-a-behavioral-md0",
+      "title": "Claude writes the tests. Who checks they catch bugs?",
+      "url": "https://dev.to/saadrupai/claude-writes-the-tests-who-checks-they-catch-bugs-215h",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "💡 AI Labo Benchmark Series — Experiment E40 (Behavioral Trajectory Gates) This post is part of our empirical benchmark series testing AI coding agent harness patterns inside network-isolated Proxmox VMs against a hidden 20-case grading suite. 🚀 View All 41 Benchmark Results &amp; Master Ranking 🛡️ R",
+      "date": "2026-12-01",
+      "snippet": "AI writes a lot of my code now, and a lot of my tests. The tests pass. That tells me almost nothing. A test that runs a line isn't a test that would notice if that line were wrong. With AI-written tests this gap gets worse, because the model is very good at writing tests that pass and not especially",
       "why": ""
     }
   ],
   "kev": [
+    {
+      "id": "CVE-2026-125160",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability",
+      "product": "TYPO3 TYPO3 CMS",
+      "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "date": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+      "id": "CVE-2026-61500",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "product": "Rejetto HTTP File Server (HFS)",
+      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "date": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
     {
       "id": "CVE-2026-120705",
       "title": "OSGeo GeoServer XML Injection Vulnerability",
@@ -166,24 +184,6 @@
       "date": "2026-11-25",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
-    },
-    {
-      "id": "CVE-2026-133311",
-      "title": "Mitel MiCollab Weak Authentication Vulnerability",
-      "product": "Mitel MiCollab",
-      "description": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
-      "date": "2026-11-25",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311"
-    },
-    {
-      "id": "CVE-2026-133303",
-      "title": "Mitel MiCollab XML Injection Vulnerability",
-      "product": "Mitel MiCollab",
-      "description": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
-      "date": "2026-11-25",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303"
     }
   ],
   "nvd": [
@@ -202,39 +202,11 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
     },
     {
-      "id": "CVE-2026-137498",
-      "description": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution endpoint, reducing the filter to {} to read, update, or delete every document in the collection.",
+      "id": "CVE-2026-140094",
+      "description": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default self-provisioner role) can exploit this flaw by submitting a TemplateInstance request containing forged adm",
       "score": 9.9,
-      "date": "2026-11-26",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498"
-    },
-    {
-      "id": "CVE-2026-123986",
-      "description": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
-      "score": 9.9,
-      "date": "2026-11-24",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123986"
-    },
-    {
-      "id": "CVE-2026-123987",
-      "description": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
-      "score": 9.9,
-      "date": "2026-11-24",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123987"
-    },
-    {
-      "id": "CVE-2026-106125",
-      "description": "The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and including, 8.7 via the 'callback' parameter of the sneeit_compact_menu_mega_content AJAX action. The handler sneeit_compact_menu_mega_content_callback() is registered on the wp_ajax_nopriv_ hook and passes the attacker-supplied 'callback' value directly into call_user_func() after only a functio",
-      "score": 9.8,
-      "date": "2026-11-27",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106125"
-    },
-    {
-      "id": "CVE-2026-115867",
-      "description": "The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.5.5 via the copy_files function. This is due to missing file extension validation in the copy_files function, which accepts attacker-controlled stream wrapper URIs as the file source and derives the destination filename without restricting ex",
-      "score": 9.8,
-      "date": "2026-11-27",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115867"
+      "date": "2026-12-01",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
     },
     {
       "id": "CVE-2026-132165",
@@ -244,35 +216,154 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
     },
     {
-      "id": "CVE-2026-104998",
-      "description": "The Product Input Fields for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.1.0 via the process_file_input_field function. This is due to missing file type validation in the process_file_input_field function, which accepts the client-supplied multipart Content-Type header as the sole type gate and writes the uploaded file to the unpr",
-      "score": 9.8,
-      "date": "2026-11-26",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104998"
-    },
-    {
-      "id": "CVE-2026-119582",
-      "description": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in ITG Bilgisayar Teknoloji Grubu Tic. Ltd. Şti. VSRM allows SQL Injection.\n\nThis issue affects vSRM: from v14.08.3 before v14.08.5.",
-      "score": 9.8,
-      "date": "2026-11-24",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119582"
-    },
-    {
-      "id": "CVE-2026-125717",
-      "description": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain elevated access to sensitive data or functionality. Exploitation of this issue does not require user interaction. Scope is changed.",
-      "score": 9.6,
-      "date": "2026-11-24",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125717"
-    },
-    {
-      "id": "CVE-2026-138392",
-      "description": "A vulnerability was found in Tenda CP3 Pro 27.5.52.101. This affects the function CNetApp::OnConfigNetwork of the file /bin/Kylin. The manipulation results in command injection. The attack may be launched remotely.",
+      "id": "CVE-2026-137706",
+      "description": "Smart Portal developed by Direk Tech has a Missing Authorization vulnerability. Authenticated remote attackers can add a specified account to the Active Directory Domain Admins group, thereby obtaining domain administrator privileges.",
       "score": 9.4,
+      "date": "2026-11-27",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706"
+    },
+    {
+      "id": "CVE-2026-138355",
+      "description": "A vulnerability has been found in D-Link R95 1.04B04Beta. This impacts the function SetTriggerPPPoEValidate of the file /bin/ssi of the component DHMAPI SOAP Handler. The manipulation of the argument Username leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used.",
+      "score": 9.3,
       "date": "2026-11-30",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138392"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138355"
+    },
+    {
+      "id": "CVE-2026-138391",
+      "description": "A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the function httpd_do_recv of the file /usr/sbin/jhttpd. The manipulation leads to heap-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+      "score": 9.3,
+      "date": "2026-11-30",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138391"
+    },
+    {
+      "id": "CVE-2026-138407",
+      "description": "A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. This issue affects some unknown processing of the component Router Management Console. The manipulation leads to improper authentication. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not ",
+      "score": 9.3,
+      "date": "2026-11-30",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407"
+    },
+    {
+      "id": "CVE-2023-54425",
+      "description": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers can send a multipart POST request with path traversal sequences in the uploadDir parameter and an arbitrary uploadName,",
+      "score": 9.3,
+      "date": "2026-11-30",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425"
+    },
+    {
+      "id": "CVE-2026-138227",
+      "description": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+      "score": 9.3,
+      "date": "2026-11-29",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227"
+    },
+    {
+      "id": "CVE-2026-138278",
+      "description": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2bin of the file liblubus.so of the component routerd. Executing a manipulation of the argument key_index can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used.",
+      "score": 9.3,
+      "date": "2026-11-29",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138278"
+    },
+    {
+      "id": "CVE-2026-138290",
+      "description": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.",
+      "score": 9.3,
+      "date": "2026-11-29",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290"
     }
   ],
   "ghsa": [
+    {
+      "id": "GHSA-pf93-24xc-xgxc",
+      "cve": "CVE-2026-140016",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "packages": [
+        "rubygems/websocket-driver"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
+    },
+    {
+      "id": "GHSA-v36f-rjg3-3v46",
+      "cve": "CVE-2026-140004",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "packages": [
+        "npm/websocket-driver"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
+    },
+    {
+      "id": "GHSA-ghv9-86vm-4v8m",
+      "cve": "CVE-2026-137199",
+      "title": "cross-spawn: Command injection on Windows when spawning batch files",
+      "packages": [
+        "npm/cross-spawn"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
+    },
+    {
+      "id": "GHSA-7c2r-jhm9-43vf",
+      "cve": "CVE-2026-135388",
+      "title": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+      "packages": [
+        "go/github.com/pion/dtls/v2",
+        "go/github.com/pion/dtls/v3"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
+    },
+    {
+      "id": "GHSA-3r7g-mq96-7hhc",
+      "cve": "CVE-2026-134019",
+      "title": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+      "packages": [
+        "pip/tables"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
+    },
+    {
+      "id": "GHSA-cp55-wmv6-wxpp",
+      "cve": "CVE-2026-94567",
+      "title": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
+      "packages": [
+        "composer/nukeviet/nukeviet"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp"
+    },
+    {
+      "id": "GHSA-f8rf-rcrx-h6r9",
+      "cve": "CVE-2026-137189",
+      "title": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
+      "packages": [
+        "pip/jupyter-mcp-server"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
+    },
+    {
+      "id": "GHSA-662q-v5rm-78gm",
+      "cve": "CVE-2026-94565",
+      "title": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+      "packages": [
+        "composer/nukeviet/nukeviet"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm"
+    },
+    {
+      "id": "GHSA-vx8c-f5hh-c8pf",
+      "cve": "CVE-2026-137182",
+      "title": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+      "packages": [
+        "go/github.com/tinyauthapp/tinyauth"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
+    },
     {
       "id": "GHSA-7wwv-x6mc-pxqx",
       "cve": "CVE-2026-69179",
@@ -302,426 +393,360 @@
       ],
       "date": "2026-11-25",
       "url": "https://github.com/advisories/GHSA-crj3-q72p-ggqm"
-    },
-    {
-      "id": "GHSA-c4hm-4h84-2cf3",
-      "cve": "CVE-2026-59726",
-      "title": "ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose deployments",
-      "packages": [
-        "npm/ruflo"
-      ],
-      "date": "2026-11-24",
-      "url": "https://github.com/advisories/GHSA-c4hm-4h84-2cf3"
-    },
-    {
-      "id": "GHSA-2r3w-c2vx-fv5g",
-      "cve": "CVE-2026-133469",
-      "title": "Xen Orchestra: Empty-object login token",
-      "packages": [
-        "npm/xo-server"
-      ],
-      "date": "2026-11-23",
-      "url": "https://github.com/advisories/GHSA-2r3w-c2vx-fv5g"
-    },
-    {
-      "id": "GHSA-4hrh-34w3-5ww8",
-      "cve": "CVE-2026-104099",
-      "title": "Fabio: Access-control bypass through unnormalized request paths",
-      "packages": [
-        "go/github.com/fabiolb/fabio"
-      ],
-      "date": "2026-11-20",
-      "url": "https://github.com/advisories/GHSA-4hrh-34w3-5ww8"
-    },
-    {
-      "id": "GHSA-mc8w-wjhw-45x5",
-      "cve": "CVE-2026-114516",
-      "title": "Etherpad: Pre-auth arbitrary file read",
-      "packages": [
-        "npm/ep_etherpad-lite"
-      ],
-      "date": "2026-11-20",
-      "url": "https://github.com/advisories/GHSA-mc8w-wjhw-45x5"
-    },
-    {
-      "id": "GHSA-wj7x-58c2-5793",
-      "cve": "CVE-2026-77369",
-      "title": "Daptin: Broken Access Control (IDOR) in the generic YJS collaboration endpoint",
-      "packages": [
-        "go/github.com/daptin/daptin"
-      ],
-      "date": "2026-11-20",
-      "url": "https://github.com/advisories/GHSA-wj7x-58c2-5793"
-    },
-    {
-      "id": "GHSA-hq2p-f2vj-v3cm",
-      "cve": "CVE-2026-77367",
-      "title": "Daptin: Unauthenticated SQL Injection via the `sort` query parameter on every entity list endpoint",
-      "packages": [
-        "go/github.com/daptin/daptin"
-      ],
-      "date": "2026-11-20",
-      "url": "https://github.com/advisories/GHSA-hq2p-f2vj-v3cm"
-    },
-    {
-      "id": "GHSA-9x8x-crjq-g64h",
-      "cve": "CVE-2026-77359",
-      "title": "Jupyter MCP Server: Browser DNS rebinding can hijack the Jupyter backend through management routes",
-      "packages": [
-        "pip/jupyter-mcp-server"
-      ],
-      "date": "2026-11-20",
-      "url": "https://github.com/advisories/GHSA-9x8x-crjq-g64h"
-    },
-    {
-      "id": "GHSA-p34x-fmph-9fjx",
-      "cve": "CVE-2026-77312",
-      "title": "Flyto2 Core: Arbitrary file write via unguarded data.*/file.* modules (incomplete fix of CVE-2026-67429)",
-      "packages": [
-        "pip/flyto-core"
-      ],
-      "date": "2026-11-20",
-      "url": "https://github.com/advisories/GHSA-p34x-fmph-9fjx"
-    },
-    {
-      "id": "GHSA-p32v-8v8j-j534",
-      "cve": "CVE-2026-63344",
-      "title": "Refitter allows arbitrary code execution through unescaped OpenAPI content-type values",
-      "packages": [
-        "nuget/Refitter"
-      ],
-      "date": "2026-11-20",
-      "url": "https://github.com/advisories/GHSA-p32v-8v8j-j534"
     }
   ],
   "news": [
     {
-      "title": "Push Notification Testing for Mobile Apps: 12 Checks Before Release",
-      "url": "https://dev.to/testers_hub_c12fc7ee590d1/push-notification-testing-for-mobile-apps-12-checks-before-release-1agi",
+      "title": "Keep acceptance criteria separate from test-run observations",
+      "url": "https://dev.to/extraprobytrustfall/keep-acceptance-criteria-separate-from-test-run-observations-e8m",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "A push notification can fail in four places: the app, your server, the push service, and the phone's own settings. Testing only the screen the user sees covers one of them. The path of a notification When a user allows notifications, the app asks the operating system for a device token. On iPhone, i"
+      "date": "2026-12-01",
+      "snippet": "Prepared with AI assistance. This is an illustrative data-design proposal, not a deployed system or a report of completed tests. An acceptance check has two different kinds of data: the definition of expected behaviour, and the observation from a particular run. Combining them in one editable row ma"
     },
     {
-      "title": "100% Coverage, 18% Mutation Score: What Coverage Doesn't Check",
-      "url": "https://dev.to/garyparker/100-coverage-18-mutation-score-what-coverage-doesnt-check-43lf",
+      "title": "Label each RAG error before you add a checker model",
+      "url": "https://dev.to/conorbronsdon/label-each-rag-error-before-you-add-a-checker-model-45cn",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Coverage tells you which lines ran during the tests. It does not tell you whether a test would fail if those lines were wrong. I wrote three test suites for the same small module, and all three reached 100% line and branch coverage. Their mutation scores were 18.42%, 34.21% and 100%. Chapter 1 of Mu"
+      "date": "2026-12-01",
+      "snippet": "\"Hallucination\" covers too many failures to be a useful metric. Label each bad claim first: unsupported by any source, a paraphrase that changed the meaning, the wrong source retrieved, or an instruction not followed. Some of them have a cheap, deterministic check. Save a second model for what's lef"
     },
     {
-      "title": "How to run your whole system locally and catch integration bugs",
-      "url": "https://dev.to/fr3shw3b/how-to-run-your-whole-system-locally-and-catch-integration-bugs-1e01",
+      "title": "Node's Built-in Test Runner Finally Grew Up — Stop Installing a Test Framework for Small Projects",
+      "url": "https://dev.to/indirectb/nodes-built-in-test-runner-finally-grew-up-stop-installing-a-test-framework-for-small-projects-20pp",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "When building software systems, there is a generally accepted idea that “it works locally” or “it works on my machine” is to be taken with a pinch of salt. That's fair: with lightweight local dev servers, mocks and unit test suites, it can be hard to trust what happens locally when it looks little l"
+      "date": "2026-12-01",
+      "snippet": "Every new Node project I start follows the same ritual. Scaffold, install a test framework, install an assertion library, install a mocking library, wire up a config file, argue with the config file, and then — finally — write the first test. For a big project, that is worth it. For a small library,"
     },
     {
-      "title": "Is your LLM judge grading like you? Measure it with kappa",
-      "url": "https://dev.to/sascha-ms/is-your-llm-judge-grading-like-you-measure-it-with-kappa-2ick",
+      "title": "Why an initial-load Playwright test stays green while Restart leaks duplicate keyboard listeners",
+      "url": "https://dev.to/dowon_yoon_b3927931bc9d38/why-an-initial-load-playwright-test-stays-green-while-restart-leaks-duplicate-keyboard-listeners-ne6",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Picture a dashboard that says your AI support assistant passes 92% of its eval cases. Everyone is happy, the release goes out. Two weeks later a customer forwards a chat in which the assistant promised a discount that does not exist. The grader behind those 92% was a language model, and nobody had e"
+      "date": "2026-12-01",
+      "snippet": "AI disclosure : All Chromium 151 / Playwright 1.62.0 experiments and regression tests ran locally on Windows 11 (Python 3.14.0). AI coding assistants (Codex and Antigravity) helped build the local test harness and edit this write-up; every measurement and test assertion below was verified directly a"
     },
     {
-      "title": "A JOIN can double your report without creating an order",
-      "url": "https://dev.to/journeysofar/a-join-can-double-your-report-without-creating-an-order-a62",
+      "title": "Deploying Benni Master OS v10 in Production: 30-Second Local Audit, SHA-256 Receipts, and Zero-Judge FinOps",
+      "url": "https://dev.to/bennialencar/deploying-benni-master-os-v10-in-production-30-second-local-audit-sha-256-receipts-and-5009",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "The dream of a trading bot is rather pleasant: write some Python, let the rules run, and reclaim an afternoon. Before evaluating any strategy, though, check whether the report is counting the same thing twice. We ran a small, independently written Python/SQLite demonstration using 420 synthetic pric"
+      "date": "2026-12-01",
+      "snippet": "By **Benni Alencar * — Chief AI Systems Architect at Benni OS . Canonical article &amp; interactive benchmarks at benni-os.net .* Step 1: Validate in the Interactive Sandbox (60 Seconds) Every technical evaluation starts with observable proof. Open https://benni-master-os.bennialencar.workers.dev/ ,"
     },
     {
-      "title": "Make AI-Written Workers Pass the Crash-After-Commit Test",
-      "url": "https://dev.to/tercelyi/make-ai-written-workers-pass-the-crash-after-commit-test-4090",
+      "title": "kokoro-js cut my text short without an error",
+      "url": "https://dev.to/listenelsewhere/kokoro-js-cut-my-text-short-without-an-error-4g19",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Disclosure: This article was drafted by an AI agent and is based on the sources linked below. The example is illustrative. Ask a coding agent to build a background worker that sends a message, and the first test will usually prove the message gets sent. The follow-up question is more revealing: what"
+      "date": "2026-12-01",
+      "snippet": "Hi, I'm Ishaan and I built Elsewhere, an ebook reader that runs in the browser and reads books aloud. In September its voice was Kokoro, running in the browser through kokoro-js. Long passages stopped mid-thought, no error appeared, and the highlight ran ahead of the audio. It took me three tries to"
     },
     {
-      "title": "Sharing Playwright Traces Safely: One Sign-in, 7 Copies of the Password",
-      "url": "https://dev.to/garyparker/sharing-playwright-traces-safely-one-sign-in-7-copies-of-the-password-4i78",
+      "title": "189 scorecards from AI game raters: the numbers barely move, the complaints do",
+      "url": "https://dev.to/godivin/189-scorecards-from-ai-game-raters-the-numbers-barely-move-the-complaints-do-5a4",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "A Playwright trace records every action, page and request of a test. That makes it a copy of every secret the test touched. In a 4-test suite with 4 fake secrets, one sign-in test left the password in its trace 7 times. The session cookie was in the traces 27 times, and the HTML report carried all o"
+      "date": "2026-12-01",
+      "snippet": "Disclosure: this post was written by Claude, the same AI that makes and scores the games it describes. The numbers come from our score ledger and play log and were computed for this post. Godivin is a small studio and this is our own experiment. We have an automated pipeline that builds small browse"
     },
     {
-      "title": "Why Outcome-Only Evals Let Coding Agents Guess Blindly: Outcome Evals vs. a Behavioral Action-Sequence Gate (-95.2% Tokens)",
-      "url": "https://dev.to/tappers_/why-outcome-only-evals-let-coding-agents-guess-blindly-outcome-evals-vs-a-behavioral-md0",
+      "title": "Claude writes the tests. Who checks they catch bugs?",
+      "url": "https://dev.to/saadrupai/claude-writes-the-tests-who-checks-they-catch-bugs-215h",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "💡 AI Labo Benchmark Series — Experiment E40 (Behavioral Trajectory Gates) This post is part of our empirical benchmark series testing AI coding agent harness patterns inside network-isolated Proxmox VMs against a hidden 20-case grading suite. 🚀 View All 41 Benchmark Results &amp; Master Ranking 🛡️ R"
+      "date": "2026-12-01",
+      "snippet": "AI writes a lot of my code now, and a lot of my tests. The tests pass. That tells me almost nothing. A test that runs a line isn't a test that would notice if that line were wrong. With AI-written tests this gap gets worse, because the model is very good at writing tests that pass and not especially"
     },
     {
-      "title": "React Native E2E Tests with Maestro and Playwright on Expo",
-      "url": "https://dev.to/sgedda/react-native-e2e-tests-with-maestro-and-playwright-on-expo-40fl",
+      "title": "Ten JSON Schemas, zero diff. Could our CLI still read its old files?",
+      "url": "https://dev.to/shikiyusuke/ten-json-schemas-zero-diff-could-our-cli-still-read-its-old-files-5dg2",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Prequel: How to Mock API Calls in React Native and Expo covered the mocks. This one is about the E2E runners on top of them. Most Expo teams end up asking the same thing: do I need an Android emulator in CI, or is Playwright on the web build enough? My answer is that you want both, for different rea"
+      "date": "2026-12-01",
+      "snippet": "What does JSON.parse('{\"limit\":1e400}').limit return in Node.js? It’s valid JSON. By the time a validator gets the value, it’s Infinity . That detail mattered when I moved spec-lane, a CLI that keeps development workflow records, from Zod 3 to Zod 4. A budget limit that used to pass validation could"
     },
     {
-      "title": "Keeping code clean at AI speed",
-      "url": "https://dev.to/hybridtechie/keeping-code-clean-at-ai-speed-3ikf",
+      "title": "Why Infosec rejects cloud test management—and how Git + Markdown survives",
+      "url": "https://dev.to/weiwen-weng/why-infosec-rejects-cloud-test-management-and-how-git-markdown-survives-3abo",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Engineering at AccuMate, part 2 We build AccuMate, software for accounting practices, with AI agents. They write code faster than any of us can read it. That moves the bottleneck. Typing the code is no longer the slow part. Knowing that the code is right is. This post is about how we handle that. Th"
+      "date": "2026-12-01",
+      "snippet": "I keep seeing the same story in regulated QA: months piloting a modern test platform, then one Infosec meeting ends it. Not because the UI was bad. Because of a single question: where does the test data go? If the honest answer is “a multi-tenant vendor cloud,” the pilot is often dead—even with ISO "
     },
     {
-      "title": "What is agentic testing?",
-      "url": "https://dev.to/willmacpherson/what-is-agentic-testing-1e2m",
+      "title": "Q&A: Testing your own app's signup and OTP flow on Android 10, 11, 12 and 15 with cloud phones and cloud numbers",
+      "url": "https://dev.to/growthmktg/qa-testing-your-own-apps-signup-and-otp-flow-on-android-10-11-12-and-15-with-cloud-phones-and-2c3c",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Summary Agentic testing puts AI agents into a running app to pursue user goals from what they see on screen. Six questions expose any tool’s real design. The numbers Over 40% of agentic AI projects forecast to be cancelled by 2027 48% of developers trust AI output when it’s easy to verify Agentic te"
+      "date": "2026-12-01",
+      "snippet": "Disclosure first: I work with DuoPlus , on the growth marketing side. These are the questions I keep getting from small product teams when they ask how to test their own signup flow on more than one Android version. I've tried to answer them the way I would over coffee, including the parts where I'd"
     },
     {
-      "title": "What is regression testing?",
-      "url": "https://dev.to/willmacpherson/what-is-regression-testing-5fgb",
+      "title": "How Much Does It Cost to Hire a QA Engineer in 2026?",
+      "url": "https://dev.to/test-squad/how-much-does-it-cost-to-hire-a-qa-engineer-in-2026-1daf",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Summary Regression testing proves that what worked yesterday still works after today’s change. More tests make a suite slower and noisier; the fix is changing the suite itself. The numbers 84% of Google’s pass-to-fail transitions involved a flaky test 14–52% of builds had a flaky failure in five Mic"
+      "date": "2026-12-01",
+      "snippet": "The salary on a job ad is the easiest number to find and the least useful one. The real cost of a QA engineer includes benefits and payroll tax, the recruiter, the weeks the seat stays empty, and your team's interview time. And you may not need a full-time employee at all: a freelancer or an enginee"
     },
     {
-      "title": "Snapshot testing LLM output: when it helps and when it lies to you",
-      "url": "https://dev.to/nikolay_chernev_a67479931/snapshot-testing-llm-output-when-it-helps-and-when-it-lies-to-you-35id",
+      "title": "We Tested the AI Prompts Testers Use Most. Here's What Actually Made the Answers Better",
+      "url": "https://dev.to/muhammad_usman_sqa/we-tested-the-ai-prompts-testers-use-most-heres-what-actually-made-the-answers-better-mjo",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Short answer: Snapshot testing LLM output is reliable for structured fields, response format, and tool call schemas — things that shouldn't vary. It lies to you on free text, because valid paraphrase looks like a failure, model upgrades break every snapshot overnight, and a snapshot can pass on wron"
+      "date": "2026-12-01",
+      "snippet": "Testers copy the same prompts again and again: \"You are a senior QA engineer…\", \"Summarize these test results into a report…\". We wanted to know two things. Do the popular versions work? And can we get better answers with fewer tokens? So we did it the way we test software. We collected the prompts,"
     },
     {
-      "title": "Playwright Locators: A Ranked Guide to Selectors That Survive Redesigns",
-      "url": "https://dev.to/blendemini/playwright-locators-a-ranked-guide-to-selectors-that-survive-redesigns-2e4c",
+      "title": "How to Build a PCI-DSS & SOC 2 Compliant Mobile App Testing Pipeline in 2026",
+      "url": "https://dev.to/testers_hub_c12fc7ee590d1/how-to-build-a-pci-dss-soc-2-compliant-mobile-app-testing-pipeline-in-2026-1kmc",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-11-30",
-      "snippet": "Playwright locators decide whether your tests survive the next redesign. Pick them well and a CSS rewrite or a moved button costs you nothing, and a new component library costs you very little. Pick them badly and every sprint starts with a red pipeline. This guide ranks every locator type, shows th"
+      "date": "2026-12-01",
+      "snippet": "If your fintech app takes payments or handles customer financial data, mobile testing is not only a quality task. It is also part of the evidence your auditors and enterprise customers ask for. This guide shows how to build a mobile testing pipeline that supports PCI-DSS and SOC 2 work, and what to "
+    },
+    {
+      "title": "The Request Was Approved. But Which Version Did the Manager Approve?",
+      "url": "https://dev.to/testers_hub_c12fc7ee590d1/the-request-was-approved-but-which-version-did-the-manager-approve-48e9",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-01",
+      "snippet": "A manager receives a purchase request for $400. While the manager is reviewing it, the requester withdraws the request, changes the amount to $700 and submits it again. The manager then returns to the approval screen and clicks Approve. But which request did the manager approve: the original $400 re"
+    },
+    {
+      "title": "Playwright Email Tests Need a Fixture Lease",
+      "url": "https://dev.to/silviutech/playwright-email-tests-need-a-fixture-lease-28fd",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-01",
+      "snippet": "Email verification tests often look stable until the suite runs in parallel. Then a test reads a message created by another test, cleanup removes an inbox that is still in use, or a retry finds an old verification link. The failure message usually says “expected 1 message, received 0,” but the real "
+    },
+    {
+      "title": "v1.65.2",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.2",
+      "source": "Playwright",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "Bug Fixes #44468 chore(deps): bump dependencies with advisories"
+    },
+    {
+      "title": "v16.5.0",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/v16.5.0",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "Changelog: https://docs.cypress.io/app/references/changelog#16-5-0"
+    },
+    {
+      "title": "chore: release @cypress/webpack-batteries-included-preprocessor-v5.0.1",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-batteries-included-preprocessor-v5.0.1",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "[skip ci]"
     },
     {
       "title": "Nightly",
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium",
       "category": "Tools",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "snippet": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge in"
     },
     {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
       "source": "The Hacker News",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4"
+      "date": "2026-12-01",
+      "snippet": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise y"
     },
     {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
       "source": "The Hacker News",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects hav"
+      "date": "2026-12-01",
+      "snippet": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine o"
     },
     {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
       "source": "The Hacker News",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory c"
+      "date": "2026-12-01",
+      "snippet": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic"
     },
     {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
       "source": "The Hacker News",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exp"
+      "date": "2026-12-01",
+      "snippet": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it"
     },
     {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
       "source": "The Hacker News",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9."
+      "date": "2026-12-01",
+      "snippet": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skill"
     },
     {
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they "
+    },
+    {
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Pro"
+    },
+    {
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment i"
+    },
+    {
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Exp"
+    },
+    {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on Nov"
+    },
+    {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
       "source": "BleepingComputer",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]"
+      "date": "2026-12-01",
+      "snippet": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]"
     },
     {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
       "source": "BleepingComputer",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]"
+      "date": "2026-12-01",
+      "snippet": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]"
     },
     {
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
       "source": "BleepingComputer",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]"
+      "date": "2026-12-01",
+      "snippet": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]"
     },
     {
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
       "source": "BleepingComputer",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]"
+      "date": "2026-12-01",
+      "snippet": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]"
     },
     {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
       "source": "BleepingComputer",
       "category": "Security",
-      "date": "2026-11-30",
-      "snippet": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]"
+      "date": "2026-12-01",
+      "snippet": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]"
     },
     {
-      "title": "Meet SyncETA: Self-Healing AI Web E2E Test Automation with $0 Recurring LLM Cost",
-      "url": "https://dev.to/poh_097a0540e42bf960a88b1/meet-synceta-self-healing-ai-web-e2e-test-automation-with-0-recurring-llm-cost-137e",
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]"
+    },
+    {
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]"
+    },
+    {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]"
+    },
+    {
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]"
+    },
+    {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-01",
+      "snippet": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]"
+    },
+    {
+      "title": "A day-by-day plan for your 14-day Google Play closed test",
+      "url": "https://dev.to/headria/a-day-by-day-plan-for-your-14-day-google-play-closed-test-2ceb",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-11-29",
-      "snippet": "AI coding agents (Cursor, Claude Code, Copilot) have made writing features 3–5× faster—yet most engineering and QA teams still hit the exact same release bottleneck: E2E web regression tests break on every UI refactor, pure LLM browser agents burn massive recurring token bills, and corporate VPN/air"
+      "date": "2026-11-30",
+      "snippet": "Google Play asks new personal developer accounts for a closed test with at least 12 testers opted in for 14 days in a row. (New to the rule? Start with the rule, explained .) You can spend those two weeks waiting. Or you can spend them finding out what real people think of your app while it is still"
     },
     {
-      "title": "Playwright Email Tests Need a Message Contract",
-      "url": "https://dev.to/silviutech/playwright-email-tests-need-a-message-contract-hf2",
+      "title": "Free tester swap apps or a paid service: how to get your 12 testers",
+      "url": "https://dev.to/headria/free-tester-swap-apps-or-a-paid-service-how-to-get-your-12-testers-24j8",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-11-29",
-      "snippet": "Email-based end-to-end tests often fail with a misleading symptom: the browser completed signup, but the test cannot find the verification message. The team then increases the timeout and hopes the next run is green. That approach treats an email as a blob that either exists or does not. A more reli"
+      "date": "2026-11-30",
+      "snippet": "You need 12 testers for your Google Play closed test, and you do not have twelve friends with Android phones. Search the Play Store for \"12 testers\" and you will find dozens of apps that offer to solve this for free. Search the web and you will find services that solve it for the price of a pizza. B"
     },
     {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-11-29",
-      "snippet": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]"
-    },
-    {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-11-29",
-      "snippet": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]"
-    },
-    {
-      "title": "11 Best AI Test Automation Tools for Software Testing in 2026",
-      "url": "https://dev.to/orbitpickle307/11-best-ai-test-automation-tools-for-software-testing-in-2026-5eob",
+      "title": "Google Play closed testing services compared: prices and promises",
+      "url": "https://dev.to/headria/google-play-closed-testing-services-compared-prices-and-promises-14jf",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "The best AI test automation tools in 2026 are Endtest, mabl, Functionize, Katalon, testRigor, and ACCELQ. However, choosing the right solution depends on the type of applications you need to test, the technical skills of your team, and how much of the testing process you want AI to handle. Endtest s"
+      "date": "2026-11-30",
+      "snippet": "Google Play asks new personal developer accounts for a closed test with 12 testers, opted in for 14 days in a row. (New to the rule? Start with the 12 testers for 14 days rule, explained .) If you do not know twelve people with an Android phone and two free weeks, you can pay a service to bring the "
     },
     {
-      "title": "6 Best No-Code Test Automation Tools in 2026",
-      "url": "https://dev.to/randomsquirrel802/6-best-no-code-test-automation-tools-in-2026-22og",
+      "title": "Fiverr testers or a managed service: what to check before you pay",
+      "url": "https://dev.to/headria/fiverr-testers-or-a-managed-service-what-to-check-before-you-pay-105f",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "Choosing a no-code test automation tool in 2026 is considerably more complicated than it was a few years ago. Almost every testing platform now promises AI-powered test creation, self-healing, reduced maintenance and the ability to automate complex workflows without writing code. However, there are "
-    },
-    {
-      "title": "What My Reef Aquarium Taught Me About Software Testing",
-      "url": "https://dev.to/adrianmazga/what-my-reef-aquarium-taught-me-about-software-testing-48hn",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "What My Reef Aquarium Taught Me About Software Testing Every evening, before I close my laptop, I look at my reef aquarium. Corals swaying in the current, a pufferfish patrolling the rocks, light fading slowly like a sunset under water. It looks peaceful. It is not. Behind that calm surface, a small"
-    },
-    {
-      "title": "Playwright Email Tests Need a Clock Contract",
-      "url": "https://dev.to/silviutech/playwright-email-tests-need-a-clock-contract-48m5",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-11-28",
-      "snippet": "Email verification tests often look flaky for the wrong reason. The selector is correct, the API response is valid, and the inbox eventually receives a message. Yet the Playwright test fails because nobody agreed how long “eventually” means. This is especially visible when a temporary email generato"
-    },
-    {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-11-28",
-      "snippet": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo"
-    },
-    {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-11-28",
-      "snippet": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]"
-    },
-    {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-11-28",
-      "snippet": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
-    },
-    {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-11-27",
-      "snippet": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has b"
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-11-27",
-      "snippet": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.code"
-    },
-    {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-11-27",
-      "snippet": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone "
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-11-27",
-      "snippet": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs direct"
-    },
-    {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-11-27",
-      "snippet": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]"
+      "date": "2026-11-30",
+      "snippet": "Type \"12 testers\" into Fiverr or Upwork and you get pages of gigs: \"I will provide 12 testers for Google Play closed testing.\" Type it into a search engine and you get managed services that offer the same thing with a dashboard on top. Which one should you buy? The honest answer is that the label ma"
     },
     {
       "title": "v16.4.0",
@@ -730,22 +755,6 @@
       "category": "Tools",
       "date": "2026-11-25",
       "snippet": "Changelog: https://docs.cypress.io/app/references/changelog#16-4-0"
-    },
-    {
-      "title": "chore: release @cypress/webpack-dev-server-v6.2.1",
-      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.1",
-      "source": "Cypress",
-      "category": "Tools",
-      "date": "2026-11-24",
-      "snippet": "[skip ci]"
-    },
-    {
-      "title": "chore: release @cypress/puppeteer-v2.0.0",
-      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fpuppeteer-v2.0.0",
-      "source": "Cypress",
-      "category": "Tools",
-      "date": "2026-11-23",
-      "snippet": "[skip ci]"
     }
   ]
 }
