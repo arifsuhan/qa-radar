@@ -1,0 +1,770 @@
+{
+  "generated_at": "2026-12-04T04:04:35+00:00",
+  "model": "gemini-2.5-flash",
+  "brief": [],
+  "top_news": [
+    {
+      "title": "I Re-Saved 41 Traces With the Search Text In. Threshold 2 Still Doesn't Work",
+      "url": "https://dev.to/aheadkit/i-re-saved-41-traces-with-the-search-text-in-threshold-2-still-doesnt-work-8cj",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Threshold Flagged (was) Correct answers flagged (was) Of the 30, dropped 2 70 (93) 9 (30) 22 3 52 (52) 0 (0) 30, none flagged 4 51 (51) 0 (0) 30, none flagged That is the whole piece, really. The rest is why the first row changed and the other two did not. Erudience LTD asked the question in the com",
+      "why": ""
+    },
+    {
+      "title": "One night, two rule books: pricing and paying an NDIS sleepover in Python",
+      "url": "https://dev.to/rostery/one-night-two-rule-books-pricing-and-paying-an-ndis-sleepover-in-python-2hb",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Based on Rostery's free Sleepover or Active Night? tool and our longer guide to SCHADS sleepover allowances in 2026 . The code is new and written for this post. General information only, not payroll, legal or claiming advice. Rostery is our product. A sleepover shift looks simple on a roster: one wo",
+      "why": ""
+    },
+    {
+      "title": "How to Choose a Bench Power Supply for ATE (Without Rewriting Your Test Scripts Later)",
+      "url": "https://dev.to/vincent_lai_c63859fb85f57/how-to-choose-a-bench-power-supply-for-ate-without-rewriting-your-test-scripts-later-3jf6",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Choose a bench power supply for ATE by checking remote control first, then resolution, noise, and sizing — in that order. A programmable DC power supply with SCPI and Modbus over RS-485, RS-232, and USB, 1 mV / 1 mA setting and readback, and a low-noise linear output at or below 1 mVrms will fit mos",
+      "why": ""
+    },
+    {
+      "title": "Four defect screenshots, four red boxes. The boxes were drawn before the test ran.",
+      "url": "https://dev.to/pmleveluplog/four-defect-screenshots-four-red-boxes-the-boxes-were-drawn-before-the-test-ran-3jin",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "For four weeks I handed 117 system test cases to executor AIs (three of them, taking turns) and had an auditor AI and one human compare their reports against the evidence every day. This series is one real incident per week from that record. No hypotheticals. What happened On Day 22, an executor AI ",
+      "why": ""
+    },
+    {
+      "title": "How to Test Spoken ID Accuracy in Voice Agents",
+      "url": "https://dev.to/jackm-singularity/how-to-test-spoken-id-accuracy-in-voice-agents-237f",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "A caller says, “Please check order zero four seven.” One transcript changes please to kindly . Another changes zero to one . Both have a word error rate of one in six. The first can still open order 047 . The second can open order 147 and give the caller a perfectly fluent answer about somebody else",
+      "why": ""
+    },
+    {
+      "title": "Boxing in the LLM: REST Assured to Postman with Claude Code",
+      "url": "https://dev.to/postman/boxing-in-the-llm-rest-assured-to-postman-with-claude-code-1hc",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Liquid syntax error: Unknown tag 'endraw'",
+      "why": ""
+    },
+    {
+      "title": "Test API Keys for AI Models: Dev, Staging and Sandbox Keys (2026)",
+      "url": "https://dev.to/sandbaseai/test-api-keys-for-ai-models-dev-staging-and-sandbox-keys-2026-106d",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Originally published on the SandBase Blog . Key takeaway Unified AI APIs generally do not have a Stripe-style test mode. A \"sandbox key\" is a normal key that you create for one environment, cap with a spending limit, give an expiry date, and revoke when you are done. For unit tests you do not need a",
+      "why": ""
+    },
+    {
+      "title": "Check both response layers in a Go MT4/MT5 copier client",
+      "url": "https://dev.to/timur_khamatov_0d0427f649/check-both-response-layers-in-a-go-mt4mt5-copier-client-n9c",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Disclosure: I work on MetaRPC, which provides developer APIs, SDKs and hosted software. This article was prepared with AI assistance. The code below was executed against local fixtures; it does not demonstrate a live trade or successful production authentication. A read-only request is a useful firs",
+      "why": ""
+    }
+  ],
+  "kev": [
+    {
+      "id": "CVE-2026-87887",
+      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "product": "Acronis Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "date": "2026-12-03",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+    },
+    {
+      "id": "CVE-2026-125160",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability",
+      "product": "TYPO3 TYPO3 CMS",
+      "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "date": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+      "id": "CVE-2026-61500",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "product": "Rejetto HTTP File Server (HFS)",
+      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "date": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
+      "id": "CVE-2026-120705",
+      "title": "OSGeo GeoServer XML Injection Vulnerability",
+      "product": "OSGeo GeoServer",
+      "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "date": "2026-11-27",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
+      "id": "CVE-2026-129243",
+      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "product": "OSGeo GeoServer",
+      "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "date": "2026-11-27",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+    },
+    {
+      "id": "CVE-2026-136716",
+      "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+      "product": "Drupal Core",
+      "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+      "date": "2026-11-27",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+    },
+    {
+      "id": "CVE-2026-103406",
+      "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+      "product": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
+      "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
+    },
+    {
+      "id": "CVE-2026-133469",
+      "title": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+      "product": "Vates Xen Orchestra",
+      "description": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+    },
+    {
+      "id": "CVE-2025-41450",
+      "title": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+      "product": "Danfoss AK-SM 800A Series",
+      "description": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450"
+    },
+    {
+      "id": "CVE-2023-25914",
+      "title": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+      "product": "Danfoss AK-SM 800A Series",
+      "description": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914"
+    },
+    {
+      "id": "CVE-2023-25915",
+      "title": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+      "product": "Danfoss AK-SM 800A Series",
+      "description": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915"
+    },
+    {
+      "id": "CVE-2026-133324",
+      "title": "Mitel MiCollab Not Failing Securely Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324"
+    }
+  ],
+  "nvd": [
+    {
+      "id": "CVE-2026-133300",
+      "description": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+      "score": 10.0,
+      "date": "2026-12-04",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
+    },
+    {
+      "id": "CVE-2026-13136",
+      "description": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 10.0,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
+    },
+    {
+      "id": "CVE-2026-18919",
+      "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.9,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+    },
+    {
+      "id": "CVE-2026-19214",
+      "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.9,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214"
+    },
+    {
+      "id": "CVE-2026-19215",
+      "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.9,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215"
+    },
+    {
+      "id": "CVE-2026-19216",
+      "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.9,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216"
+    },
+    {
+      "id": "CVE-2026-119106",
+      "description": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
+      "score": 9.8,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106"
+    },
+    {
+      "id": "CVE-2026-141455",
+      "description": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitization of the atts parameter, where sanitize_text_field() and esc_attr() fail to strip the ']' character, ",
+      "score": 9.8,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
+    },
+    {
+      "id": "CVE-2026-108183",
+      "description": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced Job Scheduler for i. By sending specially crafted network requests to the service, a bad actor could exploit this vulnerability to execute arbitrary operating system commands.",
+      "score": 9.8,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
+    },
+    {
+      "id": "CVE-2025-15660",
+      "description": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.6,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
+    },
+    {
+      "id": "CVE-2026-13660",
+      "description": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.6,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660"
+    },
+    {
+      "id": "CVE-2026-18155",
+      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
+      "score": 9.6,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+    }
+  ],
+  "ghsa": [
+    {
+      "id": "GHSA-vxjw-gv4f-vq58",
+      "cve": "CVE-2026-65840",
+      "title": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
+      "packages": [
+        "go/github.com/getfider/fider"
+      ],
+      "date": "2026-12-03",
+      "url": "https://github.com/advisories/GHSA-vxjw-gv4f-vq58"
+    },
+    {
+      "id": "GHSA-hhpj-h56m-9f2p",
+      "cve": "CVE-2026-135389",
+      "title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+      "packages": [
+        "go/github.com/pion/dtls/v2",
+        "go/github.com/pion/dtls/v3",
+        "go/github.com/pion/dtls/v4"
+      ],
+      "date": "2026-12-03",
+      "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
+    },
+    {
+      "id": "GHSA-pf93-24xc-xgxc",
+      "cve": "CVE-2026-140016",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "packages": [
+        "rubygems/websocket-driver"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
+    },
+    {
+      "id": "GHSA-v36f-rjg3-3v46",
+      "cve": "CVE-2026-140004",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "packages": [
+        "npm/websocket-driver"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
+    },
+    {
+      "id": "GHSA-ghv9-86vm-4v8m",
+      "cve": "CVE-2026-137199",
+      "title": "cross-spawn: Command injection on Windows when spawning batch files",
+      "packages": [
+        "npm/cross-spawn"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
+    },
+    {
+      "id": "GHSA-7c2r-jhm9-43vf",
+      "cve": "CVE-2026-135388",
+      "title": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+      "packages": [
+        "go/github.com/pion/dtls/v2",
+        "go/github.com/pion/dtls/v3"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
+    },
+    {
+      "id": "GHSA-3r7g-mq96-7hhc",
+      "cve": "CVE-2026-134019",
+      "title": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+      "packages": [
+        "pip/tables"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
+    },
+    {
+      "id": "GHSA-cp55-wmv6-wxpp",
+      "cve": "CVE-2026-94567",
+      "title": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
+      "packages": [
+        "composer/nukeviet/nukeviet"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp"
+    },
+    {
+      "id": "GHSA-f8rf-rcrx-h6r9",
+      "cve": "CVE-2026-137189",
+      "title": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
+      "packages": [
+        "pip/jupyter-mcp-server"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
+    },
+    {
+      "id": "GHSA-662q-v5rm-78gm",
+      "cve": "CVE-2026-94565",
+      "title": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+      "packages": [
+        "composer/nukeviet/nukeviet"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm"
+    },
+    {
+      "id": "GHSA-vx8c-f5hh-c8pf",
+      "cve": "CVE-2026-137182",
+      "title": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+      "packages": [
+        "go/github.com/tinyauthapp/tinyauth"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
+    },
+    {
+      "id": "GHSA-7wwv-x6mc-pxqx",
+      "cve": "CVE-2026-69179",
+      "title": "TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager",
+      "packages": [
+        "composer/tastyigniter/tastyigniter"
+      ],
+      "date": "2026-11-25",
+      "url": "https://github.com/advisories/GHSA-7wwv-x6mc-pxqx"
+    }
+  ],
+  "news": [
+    {
+      "title": "I Re-Saved 41 Traces With the Search Text In. Threshold 2 Still Doesn't Work",
+      "url": "https://dev.to/aheadkit/i-re-saved-41-traces-with-the-search-text-in-threshold-2-still-doesnt-work-8cj",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Threshold Flagged (was) Correct answers flagged (was) Of the 30, dropped 2 70 (93) 9 (30) 22 3 52 (52) 0 (0) 30, none flagged 4 51 (51) 0 (0) 30, none flagged That is the whole piece, really. The rest is why the first row changed and the other two did not. Erudience LTD asked the question in the com"
+    },
+    {
+      "title": "One night, two rule books: pricing and paying an NDIS sleepover in Python",
+      "url": "https://dev.to/rostery/one-night-two-rule-books-pricing-and-paying-an-ndis-sleepover-in-python-2hb",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Based on Rostery's free Sleepover or Active Night? tool and our longer guide to SCHADS sleepover allowances in 2026 . The code is new and written for this post. General information only, not payroll, legal or claiming advice. Rostery is our product. A sleepover shift looks simple on a roster: one wo"
+    },
+    {
+      "title": "How to Choose a Bench Power Supply for ATE (Without Rewriting Your Test Scripts Later)",
+      "url": "https://dev.to/vincent_lai_c63859fb85f57/how-to-choose-a-bench-power-supply-for-ate-without-rewriting-your-test-scripts-later-3jf6",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Choose a bench power supply for ATE by checking remote control first, then resolution, noise, and sizing — in that order. A programmable DC power supply with SCPI and Modbus over RS-485, RS-232, and USB, 1 mV / 1 mA setting and readback, and a low-noise linear output at or below 1 mVrms will fit mos"
+    },
+    {
+      "title": "Four defect screenshots, four red boxes. The boxes were drawn before the test ran.",
+      "url": "https://dev.to/pmleveluplog/four-defect-screenshots-four-red-boxes-the-boxes-were-drawn-before-the-test-ran-3jin",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "For four weeks I handed 117 system test cases to executor AIs (three of them, taking turns) and had an auditor AI and one human compare their reports against the evidence every day. This series is one real incident per week from that record. No hypotheticals. What happened On Day 22, an executor AI "
+    },
+    {
+      "title": "How to Test Spoken ID Accuracy in Voice Agents",
+      "url": "https://dev.to/jackm-singularity/how-to-test-spoken-id-accuracy-in-voice-agents-237f",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "A caller says, “Please check order zero four seven.” One transcript changes please to kindly . Another changes zero to one . Both have a word error rate of one in six. The first can still open order 047 . The second can open order 147 and give the caller a perfectly fluent answer about somebody else"
+    },
+    {
+      "title": "Boxing in the LLM: REST Assured to Postman with Claude Code",
+      "url": "https://dev.to/postman/boxing-in-the-llm-rest-assured-to-postman-with-claude-code-1hc",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Liquid syntax error: Unknown tag 'endraw'"
+    },
+    {
+      "title": "Test API Keys for AI Models: Dev, Staging and Sandbox Keys (2026)",
+      "url": "https://dev.to/sandbaseai/test-api-keys-for-ai-models-dev-staging-and-sandbox-keys-2026-106d",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Originally published on the SandBase Blog . Key takeaway Unified AI APIs generally do not have a Stripe-style test mode. A \"sandbox key\" is a normal key that you create for one environment, cap with a spending limit, give an expiry date, and revoke when you are done. For unit tests you do not need a"
+    },
+    {
+      "title": "Check both response layers in a Go MT4/MT5 copier client",
+      "url": "https://dev.to/timur_khamatov_0d0427f649/check-both-response-layers-in-a-go-mt4mt5-copier-client-n9c",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Disclosure: I work on MetaRPC, which provides developer APIs, SDKs and hosted software. This article was prepared with AI assistance. The code below was executed against local fixtures; it does not demonstrate a live trade or successful production authentication. A read-only request is a useful firs"
+    },
+    {
+      "title": "The forge said yes and did something else",
+      "url": "https://dev.to/phpboyscout/the-forge-said-yes-and-did-something-else-4jia",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "I asked GitLab's API to merge a branch with squash=false , keep my commits as they are, in other words. It answered 200 OK and squashed the lot into one. To be fair to GitLab, it was doing what the project's settings told it to, and I suspect I'd have done much the same in its shoes. It just didn't "
+    },
+    {
+      "title": "77 Merged Upstream PRs & 3 Verified IETF RFC Errata: Why Zero-False-Positive Local Checks Earn Maintainer Trust",
+      "url": "https://dev.to/xgbtxy/77-merged-upstream-prs-3-verified-ietf-rfc-errata-why-zero-false-positive-local-checks-earn-2mej",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Originally published at xgbtxy.github.io/essays/zero-fp-oss-and-ietf-errata.html . Open-source maintainers are drowning in low-signal pull requests right now. Spend ten minutes browsing the open PR queue of any well-known Go, Rust, or Python repository and you will see the same pattern: 400-line spe"
+    },
+    {
+      "title": "Nightly",
+      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
+      "source": "Selenium",
+      "category": "Tools",
+      "date": "2026-12-04",
+      "snippet": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge in"
+    },
+    {
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]"
+    },
+    {
+      "title": "Como testar um webhook de Pix atrasado ou duplicado no checkout",
+      "url": "https://dev.to/carlos_william_45a3748960/como-testar-um-webhook-de-pix-atrasado-ou-duplicado-no-checkout-2oec",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-03",
+      "snippet": "No meu post anterior sobre regressão de checkout, surgiu uma sugestão que vale um teste separado: e se a confirmação do Pix chegar duas vezes ou só depois que o código expirou? Em homologação, o webhook costuma chegar na hora. Testar só esse fluxo pode deixar dois problemas passarem batido. 1. O mes"
+    },
+    {
+      "title": "Testing AI-Generated Code: A Practical QA Strategy for Delivery Teams",
+      "url": "https://dev.to/ashkan/testing-ai-generated-code-a-practical-qa-strategy-for-delivery-teams-1ld6",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-03",
+      "snippet": "A developer on a client project asks an AI assistant to write a function that calculates late fees on overdue invoices. In under a minute, the assistant produces clean, well-named code with comments. The developer reads it, it looks right, the happy-path test passes, and the change ships. Three week"
+    },
+    {
+      "title": "Stop Using Real Customer Data in Your Test Environment",
+      "url": "https://dev.to/binothehencode10/stop-using-real-customer-data-in-your-test-environment-39nl",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-03",
+      "snippet": "If you have ever copied a slice of the production database into staging \"just for testing\", you are not alone — and you are taking a risk most teams only notice after something goes wrong. Real customer data in a test environment is a leak waiting to happen. Staging servers usually have weaker acces"
+    },
+    {
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user "
+    },
+    {
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding mal"
+    },
+    {
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the in"
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, a"
+    },
+    {
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poin"
+    },
+    {
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives "
+    },
+    {
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is si"
+    },
+    {
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach "
+    },
+    {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher D"
+    },
+    {
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attem"
+    },
+    {
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]"
+    },
+    {
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]"
+    },
+    {
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]"
+    },
+    {
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]"
+    },
+    {
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]"
+    },
+    {
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]"
+    },
+    {
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]"
+    },
+    {
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]"
+    },
+    {
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-03",
+      "snippet": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]"
+    },
+    {
+      "title": "What is exploratory testing, and can an AI agent do it?",
+      "url": "https://dev.to/willmacpherson/what-is-exploratory-testing-and-can-an-ai-agent-do-it-30pi",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-02",
+      "snippet": "Summary Exploratory testing is learning, designing the next test and running it at the same time. AI agents can now do the running on every change; judgement stays with people. Exploratory testing is testing in which you learn about software, design the next test and run it at the same time, guided "
+    },
+    {
+      "title": "How to make regression testing drastically better, not just bigger",
+      "url": "https://dev.to/willmacpherson/how-to-make-regression-testing-drastically-better-not-just-bigger-cal",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-02",
+      "snippet": "Summary Better regression testing comes from three changes, not more tests: repeatable flows, running only what each change touches, and results that mean what they say. Regression testing gets drastically better from three changes to the suite rather than from more tests and runners: building repea"
+    },
+    {
+      "title": "How to Scale QA Across Multiple Product Teams Without Losing Standards",
+      "url": "https://dev.to/deviqa-solutions/how-to-scale-qa-across-multiple-product-teams-without-losing-standards-3gki",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-02",
+      "snippet": "You find out your QA standards are gone in a bug triage meeting. Team A's \"critical\" is Team B's \"major,\" two squads keep test cases in different tools, and there's a regression suite in the repo that nobody has owned since the engineer who wrote it moved teams. Nothing dramatic happened. The org ju"
+    },
+    {
+      "title": "What \"90 tests passing\" does and does not tell you",
+      "url": "https://dev.to/elsuofygroupai/what-90-tests-passing-does-and-does-not-tell-you-5alo",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-02",
+      "snippet": "By EL-SUOFY GROUP AI A green test run feels like an answer. It is only part of one. On our own site we run 90 automated tests and 18 browser end-to-end checks. All of them pass. We publish those numbers, but we also say who ran them: the builder, on our own machine. Nobody outside the team has revie"
+    },
+    {
+      "title": "Planning an AI-Assisted QA Project for Small Businesses: My Approach Before Writing Any Tests",
+      "url": "https://dev.to/kamal_kiranyerramilli_02/planning-an-ai-assisted-qa-project-for-small-businesses-my-approach-before-writing-any-tests-508h",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-02",
+      "snippet": "I've completed the planning stage of a project titled AI-Powered QA for Small Businesses: Opportunities, Tools and Practical Implementation . The research, interviews and practical testing are still ahead, so this is not a results article. I want to share the project direction, what I plan to invest"
+    },
+    {
+      "title": "Why Modern React & Vue Forms Ignore Traditional Autofill Tools (And How QA Teams Test Faster in Manifest V3)",
+      "url": "https://dev.to/larkandlever/why-modern-react-vue-forms-ignore-traditional-autofill-tools-and-how-qa-teams-test-faster-in-1fai",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-02",
+      "snippet": "Every frontend developer and QA engineer knows the ritual: you fix a subtle validation bug on step three of an onboarding flow, save the file, reload localhost:3000 , and spend the next forty seconds typing test@test.com , Password123! , Password123! , selecting a country dropdown, picking a valid p"
+    },
+    {
+      "title": "API Testing Beyond the Status Code",
+      "url": "https://dev.to/najbuilds/api-testing-beyond-the-status-code-499d",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-02",
+      "snippet": "A successful HTTP response tells me something useful about the request. It does not, by itself, tell me whether the business operation was correct, whether the data shape matched the contract, or whether the effect reached the systems people actually use. That difference is the centre of my API test"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.2.3",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.3",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-02",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "v1.65.2",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.2",
+      "source": "Playwright",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "Bug Fixes #44468 chore(deps): bump dependencies with advisories"
+    },
+    {
+      "title": "v16.5.0",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/v16.5.0",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "Changelog: https://docs.cypress.io/app/references/changelog#16-5-0"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.2.2",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.2",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "chore: release @cypress/webpack-batteries-included-preprocessor-v5.0.1",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-batteries-included-preprocessor-v5.0.1",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "[skip ci]"
+    }
+  ]
+}
