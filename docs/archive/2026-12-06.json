@@ -1,0 +1,786 @@
+{
+  "generated_at": "2026-12-06T11:40:00+00:00",
+  "model": "gemini-2.5-flash",
+  "brief": [],
+  "top_news": [
+    {
+      "title": "Our demo organisation lives in the production database, and every address in it ends in .test",
+      "url": "https://dev.to/daniel_pertu/our-demo-organisation-lives-in-the-production-database-and-every-address-in-it-ends-in-test-4em2",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "CogniPrep Assess runs against a real production database, and I still need a demonstration organisation with roles, two dozen candidates and results in it, so I can build screens against something that looks alive. That is a dangerous combination: made-up people living next to real ones, with a mail",
+      "why": ""
+    },
+    {
+      "title": "Size CI Workers From cgroup cpu.max, Capped at 4",
+      "url": "https://dev.to/jeremy_longshore/size-ci-workers-from-cgroup-cpumax-capped-at-4-2lbc",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "A CI job that asks for four parallel workers is assuming four CPUs. When the container or runner it lands on is limited to fewer, the extra workers just wait for a turn on a smaller CPU budget. This post replaces a fixed worker count with a number computed when the job starts, and lists the cases wh",
+      "why": ""
+    },
+    {
+      "title": "When the Agent Says Done: Catching Hallucinated Success",
+      "url": "https://dev.to/aivlyn/when-the-agent-says-done-catching-hallucinated-success-298f",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "The trace looked perfect. A tool call fired at 17:22:01, and two seconds later the agent reported that it had read the requirement and written a full specification. The file on disk had not changed by a single byte. One developer who spent three weeks running local models through tool loops calls th",
+      "why": ""
+    },
+    {
+      "title": "Why the rejection codes come before the screens",
+      "url": "https://dev.to/obsidianstudio/why-the-rejection-codes-come-before-the-screens-23e3",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "A five-step approval flow goes live, and the first real rejection destroys the reporting. The screen shows a red message, the record sits in \"pending\", and nobody can say whether it was rejected for a missing document, a wrong amount, or a manager who clicked the wrong button. Three weeks of funnel ",
+      "why": ""
+    },
+    {
+      "title": "Idempotent Email Fixtures for REST API Tests",
+      "url": "https://dev.to/kevindev27/idempotent-email-fixtures-for-rest-api-tests-49p8",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Email verification tests often look simple: create an address, call the signup endpoint, wait for a message, and submit the token. The trouble starts when the REST API retries, the CI job runs in parallel, or the inbox provider answers slowly. A test can then read the wrong message and still report ",
+      "why": ""
+    },
+    {
+      "title": "\"Tests Pass\" Is a Claim, Not a Fact",
+      "url": "https://dev.to/grimicorn/tests-pass-is-a-claim-not-a-fact-393l",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Two of my agent workers made the same change on the same day. Each one restructured a GitHub Actions workflow to save CI minutes, and each reported back: lint clean, test:ci passes, ready for review. Both PRs went red in CI within minutes. The cause was a set of unit tests in tests/workflows/ that p",
+      "why": ""
+    },
+    {
+      "title": "The ASA is on 24 pages of our site and never spelled out, our CPM has a glossary entry and 3 of its 23 pages link to it",
+      "url": "https://dev.to/daniel_pertu/the-asa-is-on-24-pages-of-our-site-and-never-spelled-out-our-cpm-has-a-glossary-entry-and-3-of-its-3889",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "A few weeks ago I counted two regulators on 18 pages of Nakodo with no name written out, in a post about the glossary . The site has grown since, from 76 pages to 106, and I wanted to know whether the habit grew with it or got fixed. It grew. I fetched every URL in the sitemap , took the visible tex",
+      "why": ""
+    },
+    {
+      "title": "Every range on our site says \"to\", no percent sign has a space before it, and the only long numbers without a comma are a catalogue label and a company number",
+      "url": "https://dev.to/daniel_pertu/every-range-on-our-site-says-to-no-percent-sign-has-a-space-before-it-and-the-only-long-numbers-8ln",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Nakodo 's content test bans the em dash and the en dash. It was written to keep the voice consistent, and I never thought about what it would do to numbers. A range is where most people reach for an en dash: \"10-20\", \"10–20\". With both gone, what do the pages say instead? I fetched all 106 URLs in t",
+      "why": ""
+    }
+  ],
+  "kev": [
+    {
+      "id": "CVE-2026-139934",
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "product": "Microsoft Azure API Management (APIM)",
+      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "date": "2026-12-04",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+    },
+    {
+      "id": "CVE-2026-80325",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "product": "Ping Identity PingIDM",
+      "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "date": "2026-12-04",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+    },
+    {
+      "id": "CVE-2026-80326",
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "product": "Ping Identity PingIDM",
+      "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "date": "2026-12-04",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+    },
+    {
+      "id": "CVE-2026-87887",
+      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "product": "Acronis Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "date": "2026-12-03",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+    },
+    {
+      "id": "CVE-2026-125160",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability",
+      "product": "TYPO3 TYPO3 CMS",
+      "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "date": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+      "id": "CVE-2026-61500",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "product": "Rejetto HTTP File Server (HFS)",
+      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "date": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
+      "id": "CVE-2026-120705",
+      "title": "OSGeo GeoServer XML Injection Vulnerability",
+      "product": "OSGeo GeoServer",
+      "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "date": "2026-11-27",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
+      "id": "CVE-2026-129243",
+      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "product": "OSGeo GeoServer",
+      "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "date": "2026-11-27",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+    },
+    {
+      "id": "CVE-2026-136716",
+      "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+      "product": "Drupal Core",
+      "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+      "date": "2026-11-27",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+    },
+    {
+      "id": "CVE-2026-103406",
+      "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+      "product": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
+      "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
+    },
+    {
+      "id": "CVE-2026-133469",
+      "title": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+      "product": "Vates Xen Orchestra",
+      "description": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+    },
+    {
+      "id": "CVE-2025-41450",
+      "title": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+      "product": "Danfoss AK-SM 800A Series",
+      "description": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450"
+    }
+  ],
+  "nvd": [
+    {
+      "id": "CVE-2026-145650",
+      "description": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution.",
+      "score": 10.0,
+      "date": "2026-12-06",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+    },
+    {
+      "id": "CVE-2026-145672",
+      "description": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/s",
+      "score": 10.0,
+      "date": "2026-12-06",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
+    },
+    {
+      "id": "CVE-2026-13136",
+      "description": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 10.0,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
+    },
+    {
+      "id": "CVE-2026-18919",
+      "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.9,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+    },
+    {
+      "id": "CVE-2026-142640",
+      "description": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the a",
+      "score": 9.8,
+      "date": "2026-12-05",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
+    },
+    {
+      "id": "CVE-2026-142685",
+      "description": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `topic_count_scale_callback` shortcode attribute directly into the argument array passed to `wp_tag_cloud",
+      "score": 9.8,
+      "date": "2026-12-05",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
+    },
+    {
+      "id": "CVE-2026-141455",
+      "description": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitization of the atts parameter, where sanitize_text_field() and esc_attr() fail to strip the ']' character, ",
+      "score": 9.8,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
+    },
+    {
+      "id": "CVE-2025-15660",
+      "description": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.6,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
+    },
+    {
+      "id": "CVE-2026-18155",
+      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
+      "score": 9.6,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+    },
+    {
+      "id": "CVE-2026-18160",
+      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+      "score": 9.6,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+    },
+    {
+      "id": "CVE-2026-144937",
+      "description": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
+      "score": 9.4,
+      "date": "2026-12-05",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937"
+    },
+    {
+      "id": "CVE-2026-145654",
+      "description": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual server profiles, and API key scopes.",
+      "score": 9.3,
+      "date": "2026-12-06",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
+    }
+  ],
+  "ghsa": [
+    {
+      "id": "GHSA-vm84-8c4p-64hx",
+      "cve": "CVE-2026-68548",
+      "title": "Algernon: Authorization bypass on case-insensitive filesystems",
+      "packages": [
+        "go/github.com/xyproto/algernon"
+      ],
+      "date": "2026-12-04",
+      "url": "https://github.com/advisories/GHSA-vm84-8c4p-64hx"
+    },
+    {
+      "id": "GHSA-vxjw-gv4f-vq58",
+      "cve": "CVE-2026-65840",
+      "title": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
+      "packages": [
+        "go/github.com/getfider/fider"
+      ],
+      "date": "2026-12-03",
+      "url": "https://github.com/advisories/GHSA-vxjw-gv4f-vq58"
+    },
+    {
+      "id": "GHSA-hhpj-h56m-9f2p",
+      "cve": "CVE-2026-135389",
+      "title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+      "packages": [
+        "go/github.com/pion/dtls/v2",
+        "go/github.com/pion/dtls/v3",
+        "go/github.com/pion/dtls/v4"
+      ],
+      "date": "2026-12-03",
+      "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
+    },
+    {
+      "id": "GHSA-pf93-24xc-xgxc",
+      "cve": "CVE-2026-140016",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "packages": [
+        "rubygems/websocket-driver"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
+    },
+    {
+      "id": "GHSA-v36f-rjg3-3v46",
+      "cve": "CVE-2026-140004",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "packages": [
+        "npm/websocket-driver"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
+    },
+    {
+      "id": "GHSA-ghv9-86vm-4v8m",
+      "cve": "CVE-2026-137199",
+      "title": "cross-spawn: Command injection on Windows when spawning batch files",
+      "packages": [
+        "npm/cross-spawn"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
+    },
+    {
+      "id": "GHSA-7c2r-jhm9-43vf",
+      "cve": "CVE-2026-135388",
+      "title": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+      "packages": [
+        "go/github.com/pion/dtls/v2",
+        "go/github.com/pion/dtls/v3"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
+    },
+    {
+      "id": "GHSA-3r7g-mq96-7hhc",
+      "cve": "CVE-2026-134019",
+      "title": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+      "packages": [
+        "pip/tables"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
+    },
+    {
+      "id": "GHSA-cp55-wmv6-wxpp",
+      "cve": "CVE-2026-94567",
+      "title": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
+      "packages": [
+        "composer/nukeviet/nukeviet"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp"
+    },
+    {
+      "id": "GHSA-f8rf-rcrx-h6r9",
+      "cve": "CVE-2026-137189",
+      "title": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
+      "packages": [
+        "pip/jupyter-mcp-server"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
+    },
+    {
+      "id": "GHSA-662q-v5rm-78gm",
+      "cve": "CVE-2026-94565",
+      "title": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+      "packages": [
+        "composer/nukeviet/nukeviet"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm"
+    },
+    {
+      "id": "GHSA-vx8c-f5hh-c8pf",
+      "cve": "CVE-2026-137182",
+      "title": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+      "packages": [
+        "go/github.com/tinyauthapp/tinyauth"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
+    }
+  ],
+  "news": [
+    {
+      "title": "Our demo organisation lives in the production database, and every address in it ends in .test",
+      "url": "https://dev.to/daniel_pertu/our-demo-organisation-lives-in-the-production-database-and-every-address-in-it-ends-in-test-4em2",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "CogniPrep Assess runs against a real production database, and I still need a demonstration organisation with roles, two dozen candidates and results in it, so I can build screens against something that looks alive. That is a dangerous combination: made-up people living next to real ones, with a mail"
+    },
+    {
+      "title": "Size CI Workers From cgroup cpu.max, Capped at 4",
+      "url": "https://dev.to/jeremy_longshore/size-ci-workers-from-cgroup-cpumax-capped-at-4-2lbc",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "A CI job that asks for four parallel workers is assuming four CPUs. When the container or runner it lands on is limited to fewer, the extra workers just wait for a turn on a smaller CPU budget. This post replaces a fixed worker count with a number computed when the job starts, and lists the cases wh"
+    },
+    {
+      "title": "When the Agent Says Done: Catching Hallucinated Success",
+      "url": "https://dev.to/aivlyn/when-the-agent-says-done-catching-hallucinated-success-298f",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "The trace looked perfect. A tool call fired at 17:22:01, and two seconds later the agent reported that it had read the requirement and written a full specification. The file on disk had not changed by a single byte. One developer who spent three weeks running local models through tool loops calls th"
+    },
+    {
+      "title": "Why the rejection codes come before the screens",
+      "url": "https://dev.to/obsidianstudio/why-the-rejection-codes-come-before-the-screens-23e3",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "A five-step approval flow goes live, and the first real rejection destroys the reporting. The screen shows a red message, the record sits in \"pending\", and nobody can say whether it was rejected for a missing document, a wrong amount, or a manager who clicked the wrong button. Three weeks of funnel "
+    },
+    {
+      "title": "Idempotent Email Fixtures for REST API Tests",
+      "url": "https://dev.to/kevindev27/idempotent-email-fixtures-for-rest-api-tests-49p8",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Email verification tests often look simple: create an address, call the signup endpoint, wait for a message, and submit the token. The trouble starts when the REST API retries, the CI job runs in parallel, or the inbox provider answers slowly. A test can then read the wrong message and still report "
+    },
+    {
+      "title": "\"Tests Pass\" Is a Claim, Not a Fact",
+      "url": "https://dev.to/grimicorn/tests-pass-is-a-claim-not-a-fact-393l",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Two of my agent workers made the same change on the same day. Each one restructured a GitHub Actions workflow to save CI minutes, and each reported back: lint clean, test:ci passes, ready for review. Both PRs went red in CI within minutes. The cause was a set of unit tests in tests/workflows/ that p"
+    },
+    {
+      "title": "The ASA is on 24 pages of our site and never spelled out, our CPM has a glossary entry and 3 of its 23 pages link to it",
+      "url": "https://dev.to/daniel_pertu/the-asa-is-on-24-pages-of-our-site-and-never-spelled-out-our-cpm-has-a-glossary-entry-and-3-of-its-3889",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "A few weeks ago I counted two regulators on 18 pages of Nakodo with no name written out, in a post about the glossary . The site has grown since, from 76 pages to 106, and I wanted to know whether the habit grew with it or got fixed. It grew. I fetched every URL in the sitemap , took the visible tex"
+    },
+    {
+      "title": "Every range on our site says \"to\", no percent sign has a space before it, and the only long numbers without a comma are a catalogue label and a company number",
+      "url": "https://dev.to/daniel_pertu/every-range-on-our-site-says-to-no-percent-sign-has-a-space-before-it-and-the-only-long-numbers-8ln",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Nakodo 's content test bans the em dash and the en dash. It was written to keep the voice consistent, and I never thought about what it would do to numbers. A range is where most people reach for an en dash: \"10-20\", \"10–20\". With both gone, what do the pages say instead? I fetched all 106 URLs in t"
+    },
+    {
+      "title": "All 38 of our titles fit in 600 pixels, and 28 of our descriptions lose their last words, including the sentence that says where a rival wins",
+      "url": "https://dev.to/daniel_pertu/all-38-of-our-titles-fit-in-600-pixels-and-28-of-our-descriptions-lose-their-last-words-including-34in",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Every page on notifio.app has to pass a test before it ships: the meta title under 60 characters and the meta description under 160, counted after the layout's | Notifio suffix is added. That rule came from a standing instruction and it is enforced across every page and every entry in our data colle"
+    },
+    {
+      "title": "Our sitemap has 106 URLs and two dates, and the date on the page, in the markup and in the structured data never disagree",
+      "url": "https://dev.to/daniel_pertu/our-sitemap-has-106-urls-and-two-dates-and-the-date-on-the-page-in-the-markup-and-in-the-3c59",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Nakodo renders every guide, niche, template, alternative and feature page with one component, ContentPage in content-page.tsx . It prints a date under the headline, wraps it in a &lt;time&gt; element, and builds the Article structured data from the same object. One hand-typed field, updated , feeds "
+    },
+    {
+      "title": "5 Selenium Debugging Patterns That Save Me Hours",
+      "url": "https://dev.to/akhil_vijay_baaf761e59956/5-selenium-debugging-patterns-that-save-me-hours-23pm",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Flaky tests and \"element not found\" errors eat more QA time than writing the tests in the first place. After a lot of red builds, these are the patterns I reach for first. 1. Check the wait before the locator Most NoSuchElementException errors are timing problems, not wrong locators. Replace time.sl"
+    },
+    {
+      "title": "Playwright: Debug Email Tests With Event Evidence",
+      "url": "https://dev.to/silviutech/playwright-debug-email-tests-with-event-evidence-5789",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Email verification tests often fail in a confusing way. The browser submits the form, the UI shows a spinner, and the test waits for a message that may already have arrived, may have gone to another fixture, or may never have been accepted by the mail worker. The first reaction is usually to increas"
+    },
+    {
+      "title": "Nightly",
+      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
+      "source": "Selenium",
+      "category": "Tools",
+      "date": "2026-12-06",
+      "snippet": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge in"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.2.5",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.5",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-05",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weakness"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will se"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVS"
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on th"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,"
+    },
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
+    },
+    {
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]"
+    },
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "[...]"
+    },
+    {
+      "title": "Software Testing Process: A Guide to Methods and Stages",
+      "url": "https://dev.to/testdevlab/software-testing-process-a-guide-to-methods-and-stages-4jhp",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "The software testing process is the structured sequence of activities a team follows to check that software meets its requirements, from analyzing those requirements through to reporting on the results. It is also called the software testing life cycle (STLC). Learn the six phases of the STLC, how t"
+    },
+    {
+      "title": "The Five Waiver Rules: How to Ship With Known Defects Without Lying to Yourself",
+      "url": "https://dev.to/kareemabdelaziz92/the-five-waiver-rules-how-to-ship-with-known-defects-without-lying-to-yourself-1igm",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "Every release ships with known defects. That's not the scandal — pretending otherwise is. The scandal is the defect that everyone in the go-live meeting agreed \"we can live with\", which then caused the incident, at which point the room discovered that nobody had actually accepted the risk. It had ju"
+    },
+    {
+      "title": "How to Test International Forms With Fake Addresses and Phone Numbers in 100+ Countries",
+      "url": "https://dev.to/binothehencode10/how-to-test-international-forms-with-fake-addresses-and-phone-numbers-in-100-countries-42gg",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-04",
+      "snippet": "How to Test International Forms With Fake Addresses and Phone Numbers in 100+ Countries Your signup form works perfectly — in the US. Then a user from Japan enters a postal code and the whole thing falls apart. A German street name with an umlaut breaks your layout. A Pakistani mobile number gets re"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.2.4",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.4",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-04",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technic"
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to "
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the r"
+    },
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]"
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]"
+    },
+    {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]"
+    },
+    {
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]"
+    },
+    {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-04",
+      "snippet": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
+    },
+    {
+      "title": "Como testar um webhook de Pix atrasado ou duplicado no checkout",
+      "url": "https://dev.to/carlos_william_45a3748960/como-testar-um-webhook-de-pix-atrasado-ou-duplicado-no-checkout-2oec",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-03",
+      "snippet": "No meu post anterior sobre regressão de checkout, surgiu uma sugestão que vale um teste separado: e se a confirmação do Pix chegar duas vezes ou só depois que o código expirou? Em homologação, o webhook costuma chegar na hora. Testar só esse fluxo pode deixar dois problemas passarem batido. 1. O mes"
+    },
+    {
+      "title": "Testing AI-Generated Code: A Practical QA Strategy for Delivery Teams",
+      "url": "https://dev.to/ashkan/testing-ai-generated-code-a-practical-qa-strategy-for-delivery-teams-1ld6",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-03",
+      "snippet": "A developer on a client project asks an AI assistant to write a function that calculates late fees on overdue invoices. In under a minute, the assistant produces clean, well-named code with comments. The developer reads it, it looks right, the happy-path test passes, and the change ships. Three week"
+    },
+    {
+      "title": "Stop Using Real Customer Data in Your Test Environment",
+      "url": "https://dev.to/binothehencode10/stop-using-real-customer-data-in-your-test-environment-39nl",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-03",
+      "snippet": "If you have ever copied a slice of the production database into staging \"just for testing\", you are not alone — and you are taking a risk most teams only notice after something goes wrong. Real customer data in a test environment is a leak waiting to happen. Staging servers usually have weaker acces"
+    },
+    {
+      "title": "What is exploratory testing, and can an AI agent do it?",
+      "url": "https://dev.to/willmacpherson/what-is-exploratory-testing-and-can-an-ai-agent-do-it-30pi",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-02",
+      "snippet": "Summary Exploratory testing is learning, designing the next test and running it at the same time. AI agents can now do the running on every change; judgement stays with people. Exploratory testing is testing in which you learn about software, design the next test and run it at the same time, guided "
+    },
+    {
+      "title": "How to make regression testing drastically better, not just bigger",
+      "url": "https://dev.to/willmacpherson/how-to-make-regression-testing-drastically-better-not-just-bigger-cal",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-02",
+      "snippet": "Summary Better regression testing comes from three changes, not more tests: repeatable flows, running only what each change touches, and results that mean what they say. Regression testing gets drastically better from three changes to the suite rather than from more tests and runners: building repea"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.2.3",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.3",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-02",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "v1.65.2",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.2",
+      "source": "Playwright",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "Bug Fixes #44468 chore(deps): bump dependencies with advisories"
+    },
+    {
+      "title": "v16.5.0",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/v16.5.0",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "Changelog: https://docs.cypress.io/app/references/changelog#16-5-0"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.2.2",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.2",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "chore: release @cypress/webpack-batteries-included-preprocessor-v5.0.1",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-batteries-included-preprocessor-v5.0.1",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-01",
+      "snippet": "[skip ci]"
+    }
+  ]
+}

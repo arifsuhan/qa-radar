@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-05T11:43:20+00:00",
+  "generated_at": "2026-12-06T11:40:00+00:00",
   "model": "gemini-2.5-flash",
   "brief": [],
   "top_news": [
     {
-      "title": "I ran the same mutation test on our SEO and infrastructure code, and the tests caught 6 of 61, so a breadcrumb numbered from 0 would ship",
-      "url": "https://dev.to/daniel_pertu/i-ran-the-same-mutation-test-on-our-seo-and-infrastructure-code-and-the-tests-caught-6-of-61-so-a-2o4l",
+      "title": "Our demo organisation lives in the production database, and every address in it ends in .test",
+      "url": "https://dev.to/daniel_pertu/our-demo-organisation-lives-in-the-production-database-and-every-address-in-it-ends-in-test-4em2",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Last time I made 90 one-character edits to the billing code behind PubTrivia and the tests caught 53. Billing is where I put my care, so I wanted to know what the rest looks like. I pointed the same script at the code that decides what search engines and visitors see. What I mutated Eight files, non",
+      "date": "2026-12-06",
+      "snippet": "CogniPrep Assess runs against a real production database, and I still need a demonstration organisation with roles, two dozen candidates and results in it, so I can build screens against something that looks alive. That is a dangerous combination: made-up people living next to real ones, with a mail",
       "why": ""
     },
     {
-      "title": "I made 90 one-character changes to our billing and pricing code, and the tests caught 53, but only 1 of 17 in the webhook route",
-      "url": "https://dev.to/daniel_pertu/i-made-90-one-character-changes-to-our-billing-and-pricing-code-and-the-tests-caught-53-but-only-4l4g",
+      "title": "Size CI Workers From cgroup cpu.max, Capped at 4",
+      "url": "https://dev.to/jeremy_longshore/size-ci-workers-from-cgroup-cpumax-capped-at-4-2lbc",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "In a recent post I counted the tests behind PubTrivia : 344, and 159 of them about pricing and billing. A count of tests says how much someone wrote. It says nothing about whether they would notice a bug. So I broke the code on purpose, 90 times, and watched. Method, so you can repeat it No mutation",
+      "date": "2026-12-06",
+      "snippet": "A CI job that asks for four parallel workers is assuming four CPUs. When the container or runner it lands on is limited to fewer, the extra workers just wait for a turn on a smaller CPU budget. This post replaces a fixed worker count with a number computed when the job starts, and lists the cases wh",
       "why": ""
     },
     {
-      "title": "Node's coverage report says our tests cover 79.9 per cent of lines, and it lists 242 of the 554 source files",
-      "url": "https://dev.to/daniel_pertu/nodes-coverage-report-says-our-tests-cover-799-per-cent-of-lines-and-it-lists-242-of-the-554-464i",
+      "title": "When the Agent Says Done: Catching Hallucinated Success",
+      "url": "https://dev.to/aivlyn/when-the-agent-says-done-catching-hallucinated-success-298f",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Our tests use the runner that ships with Node, so coverage is one flag away: --experimental-test-coverage . I had never turned it on. Here is the whole command, with tsx in front so the TypeScript files load: npx tsx --test --experimental-test-coverage \"src/**/*.test.ts\" The last line of the report ",
+      "date": "2026-12-06",
+      "snippet": "The trace looked perfect. A tool call fired at 17:22:01, and two seconds later the agent reported that it had read the requirement and written a full specification. The file on disk had not changed by a single byte. One developer who spent three weeks running local models through tool loops calls th",
       "why": ""
     },
     {
-      "title": "Our test suite passes in 399 of 418 time zones, and in the 19 that fail it is one test seeing 1 November as 2 November",
-      "url": "https://dev.to/daniel_pertu/our-test-suite-passes-in-399-of-418-time-zones-and-in-the-19-that-fail-it-is-one-test-seeing-1-lha",
+      "title": "Why the rejection codes come before the screens",
+      "url": "https://dev.to/obsidianstudio/why-the-rejection-codes-come-before-the-screens-23e3",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Our tests run with pnpm test , which is tsx --test \"src/**/*.test.ts\" . There are 732 of them and they finish in about four seconds. They have never failed on my machine, which is in the UK, and I had never asked what they would do anywhere else. This week I set the TZ environment variable to a few ",
+      "date": "2026-12-06",
+      "snippet": "A five-step approval flow goes live, and the first real rejection destroys the reporting. The screen shows a red message, the record sits in \"pending\", and nobody can say whether it was rejected for a missing document, a wrong amount, or a manager who clicked the wrong button. Three weeks of funnel ",
       "why": ""
     },
     {
-      "title": "Our email gate has no allow-list, because the allow-list is how a test notice reached a real inbox",
-      "url": "https://dev.to/daniel_pertu/our-email-gate-has-no-allow-list-because-the-allow-list-is-how-a-test-notice-reached-a-real-inbox-18c8",
+      "title": "Idempotent Email Fixtures for REST API Tests",
+      "url": "https://dev.to/kevindev27/idempotent-email-fixtures-for-rest-api-tests-49p8",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Every product that sends email eventually sends a test email to a real person. Ours did it through the mechanism that was supposed to prevent it. CogniPrep Assess sends invitations, reminders and result notices to candidates and employers. While building it we had a test mode with a short list of ad",
+      "date": "2026-12-06",
+      "snippet": "Email verification tests often look simple: create an address, call the signup endpoint, wait for a message, and submit the token. The trouble starts when the REST API retries, the CI job runs in parallel, or the inbox provider answers slowly. A test can then read the wrong message and still report ",
       "why": ""
     },
     {
-      "title": "344 tests, 46 per cent of them about money, and the only components we ever render in a test are two pricing cards",
-      "url": "https://dev.to/daniel_pertu/344-tests-46-per-cent-of-them-about-money-and-the-only-components-we-ever-render-in-a-test-are-4k46",
+      "title": "\"Tests Pass\" Is a Claim, Not a Fact",
+      "url": "https://dev.to/grimicorn/tests-pass-is-a-claim-not-a-fact-393l",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "I had never counted what our tests are for. They pass, the suite is fast, and that was enough. This week I ran everything and sorted it, because I wanted to know what PubTrivia would catch if I broke it tomorrow. The setup is plain. Vitest 4, environment: 'node' , no jsdom, no browser, no mock serve",
+      "date": "2026-12-06",
+      "snippet": "Two of my agent workers made the same change on the same day. Each one restructured a GitHub Actions workflow to save CI minutes, and each reported back: lint clean, test:ci passes, ready for review. Both PRs went red in CI within minutes. The cause was a set of unit tests in tests/workflows/ that p",
       "why": ""
     },
     {
-      "title": "A label prints Brewer's yeast, our URL says brewer-s-yeast, and a test pins both because a published slug must never follow its name",
-      "url": "https://dev.to/daniel_pertu/a-label-prints-brewers-yeast-our-url-says-brewer-s-yeast-and-a-test-pins-both-because-a-cla",
+      "title": "The ASA is on 24 pages of our site and never spelled out, our CPM has a glossary entry and 3 of its 23 pages link to it",
+      "url": "https://dev.to/daniel_pertu/the-asa-is-on-24-pages-of-our-site-and-never-spelled-out-our-cpm-has-a-glossary-entry-and-3-of-its-3889",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Every ingredient page on Munchable has two strings that look like they should be one. There is the name a person reads, and there is the segment in the address bar. For most pages they agree. For a few they cannot, and the way we handle those is a good example of treating a URL as a public commitmen",
+      "date": "2026-12-06",
+      "snippet": "A few weeks ago I counted two regulators on 18 pages of Nakodo with no name written out, in a post about the glossary . The site has grown since, from 76 pages to 106, and I wanted to know whether the habit grew with it or got fixed. It grew. I fetched every URL in the sitemap , took the visible tex",
       "why": ""
     },
     {
-      "title": "Kubernetes: fixtures de email con un contrato SRE",
-      "url": "https://dev.to/alexcarteruk/kubernetes-fixtures-de-email-con-un-contrato-sre-4i7j",
+      "title": "Every range on our site says \"to\", no percent sign has a space before it, and the only long numbers without a comma are a catalogue label and a company number",
+      "url": "https://dev.to/daniel_pertu/every-range-on-our-site-says-to-no-percent-sign-has-a-space-before-it-and-the-only-long-numbers-8ln",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Cuando un pipeline de CI prueba registro, recuperación de contraseña o verificación de cuenta, el email parece un detalle pequeño. En producción suele ser una dependencia con estado, latencia y reglas de privacidad. Si varios jobs comparten el mismo buzón, una ejecución puede leer el mensaje de otra",
+      "date": "2026-12-06",
+      "snippet": "Nakodo 's content test bans the em dash and the en dash. It was written to keep the voice consistent, and I never thought about what it would do to numbers. A range is where most people reach for an en dash: \"10-20\", \"10–20\". With both gone, what do the pages say instead? I fetched all 106 URLs in t",
       "why": ""
     }
   ],
@@ -188,6 +188,20 @@
   ],
   "nvd": [
     {
+      "id": "CVE-2026-145650",
+      "description": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution.",
+      "score": 10.0,
+      "date": "2026-12-06",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+    },
+    {
+      "id": "CVE-2026-145672",
+      "description": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/s",
+      "score": 10.0,
+      "date": "2026-12-06",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
+    },
+    {
       "id": "CVE-2026-13136",
       "description": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
       "score": 10.0,
@@ -244,32 +258,18 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
     },
     {
-      "id": "CVE-2026-145040",
-      "description": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER BY clause. Attackers can extract users.recoverPass password reset tokens to take over any account with a publicly listed video, including administrators.",
-      "score": 9.3,
-      "date": "2026-12-04",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040"
+      "id": "CVE-2026-144937",
+      "description": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
+      "score": 9.4,
+      "date": "2026-12-05",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937"
     },
     {
-      "id": "CVE-2026-145051",
-      "description": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's username can POST credentials to login.json.php to take over AVideo accounts, including administrators.",
+      "id": "CVE-2026-145654",
+      "description": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual server profiles, and API key scopes.",
       "score": 9.3,
-      "date": "2026-12-04",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051"
-    },
-    {
-      "id": "CVE-2026-145055",
-      "description": "PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code, praisonai-deploy, praisonai-mcp and praisonai-sandbox before 0.2.0 have insecure defaults: built-in servers may bind all interfaces or accept requests without a token, file and fetch helpers lack confinement and private-address checks, and project config files",
-      "score": 9.3,
-      "date": "2026-12-04",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055"
-    },
-    {
-      "id": "CVE-2026-144884",
-      "description": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
-      "score": 9.3,
-      "date": "2026-12-04",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
+      "date": "2026-12-06",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
     }
   ],
   "ghsa": [
@@ -399,84 +399,108 @@
   ],
   "news": [
     {
-      "title": "I ran the same mutation test on our SEO and infrastructure code, and the tests caught 6 of 61, so a breadcrumb numbered from 0 would ship",
-      "url": "https://dev.to/daniel_pertu/i-ran-the-same-mutation-test-on-our-seo-and-infrastructure-code-and-the-tests-caught-6-of-61-so-a-2o4l",
+      "title": "Our demo organisation lives in the production database, and every address in it ends in .test",
+      "url": "https://dev.to/daniel_pertu/our-demo-organisation-lives-in-the-production-database-and-every-address-in-it-ends-in-test-4em2",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Last time I made 90 one-character edits to the billing code behind PubTrivia and the tests caught 53. Billing is where I put my care, so I wanted to know what the rest looks like. I pointed the same script at the code that decides what search engines and visitors see. What I mutated Eight files, non"
+      "date": "2026-12-06",
+      "snippet": "CogniPrep Assess runs against a real production database, and I still need a demonstration organisation with roles, two dozen candidates and results in it, so I can build screens against something that looks alive. That is a dangerous combination: made-up people living next to real ones, with a mail"
     },
     {
-      "title": "I made 90 one-character changes to our billing and pricing code, and the tests caught 53, but only 1 of 17 in the webhook route",
-      "url": "https://dev.to/daniel_pertu/i-made-90-one-character-changes-to-our-billing-and-pricing-code-and-the-tests-caught-53-but-only-4l4g",
+      "title": "Size CI Workers From cgroup cpu.max, Capped at 4",
+      "url": "https://dev.to/jeremy_longshore/size-ci-workers-from-cgroup-cpumax-capped-at-4-2lbc",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "In a recent post I counted the tests behind PubTrivia : 344, and 159 of them about pricing and billing. A count of tests says how much someone wrote. It says nothing about whether they would notice a bug. So I broke the code on purpose, 90 times, and watched. Method, so you can repeat it No mutation"
+      "date": "2026-12-06",
+      "snippet": "A CI job that asks for four parallel workers is assuming four CPUs. When the container or runner it lands on is limited to fewer, the extra workers just wait for a turn on a smaller CPU budget. This post replaces a fixed worker count with a number computed when the job starts, and lists the cases wh"
     },
     {
-      "title": "Node's coverage report says our tests cover 79.9 per cent of lines, and it lists 242 of the 554 source files",
-      "url": "https://dev.to/daniel_pertu/nodes-coverage-report-says-our-tests-cover-799-per-cent-of-lines-and-it-lists-242-of-the-554-464i",
+      "title": "When the Agent Says Done: Catching Hallucinated Success",
+      "url": "https://dev.to/aivlyn/when-the-agent-says-done-catching-hallucinated-success-298f",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Our tests use the runner that ships with Node, so coverage is one flag away: --experimental-test-coverage . I had never turned it on. Here is the whole command, with tsx in front so the TypeScript files load: npx tsx --test --experimental-test-coverage \"src/**/*.test.ts\" The last line of the report "
+      "date": "2026-12-06",
+      "snippet": "The trace looked perfect. A tool call fired at 17:22:01, and two seconds later the agent reported that it had read the requirement and written a full specification. The file on disk had not changed by a single byte. One developer who spent three weeks running local models through tool loops calls th"
     },
     {
-      "title": "Our test suite passes in 399 of 418 time zones, and in the 19 that fail it is one test seeing 1 November as 2 November",
-      "url": "https://dev.to/daniel_pertu/our-test-suite-passes-in-399-of-418-time-zones-and-in-the-19-that-fail-it-is-one-test-seeing-1-lha",
+      "title": "Why the rejection codes come before the screens",
+      "url": "https://dev.to/obsidianstudio/why-the-rejection-codes-come-before-the-screens-23e3",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Our tests run with pnpm test , which is tsx --test \"src/**/*.test.ts\" . There are 732 of them and they finish in about four seconds. They have never failed on my machine, which is in the UK, and I had never asked what they would do anywhere else. This week I set the TZ environment variable to a few "
+      "date": "2026-12-06",
+      "snippet": "A five-step approval flow goes live, and the first real rejection destroys the reporting. The screen shows a red message, the record sits in \"pending\", and nobody can say whether it was rejected for a missing document, a wrong amount, or a manager who clicked the wrong button. Three weeks of funnel "
     },
     {
-      "title": "Our email gate has no allow-list, because the allow-list is how a test notice reached a real inbox",
-      "url": "https://dev.to/daniel_pertu/our-email-gate-has-no-allow-list-because-the-allow-list-is-how-a-test-notice-reached-a-real-inbox-18c8",
+      "title": "Idempotent Email Fixtures for REST API Tests",
+      "url": "https://dev.to/kevindev27/idempotent-email-fixtures-for-rest-api-tests-49p8",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Every product that sends email eventually sends a test email to a real person. Ours did it through the mechanism that was supposed to prevent it. CogniPrep Assess sends invitations, reminders and result notices to candidates and employers. While building it we had a test mode with a short list of ad"
+      "date": "2026-12-06",
+      "snippet": "Email verification tests often look simple: create an address, call the signup endpoint, wait for a message, and submit the token. The trouble starts when the REST API retries, the CI job runs in parallel, or the inbox provider answers slowly. A test can then read the wrong message and still report "
     },
     {
-      "title": "344 tests, 46 per cent of them about money, and the only components we ever render in a test are two pricing cards",
-      "url": "https://dev.to/daniel_pertu/344-tests-46-per-cent-of-them-about-money-and-the-only-components-we-ever-render-in-a-test-are-4k46",
+      "title": "\"Tests Pass\" Is a Claim, Not a Fact",
+      "url": "https://dev.to/grimicorn/tests-pass-is-a-claim-not-a-fact-393l",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "I had never counted what our tests are for. They pass, the suite is fast, and that was enough. This week I ran everything and sorted it, because I wanted to know what PubTrivia would catch if I broke it tomorrow. The setup is plain. Vitest 4, environment: 'node' , no jsdom, no browser, no mock serve"
+      "date": "2026-12-06",
+      "snippet": "Two of my agent workers made the same change on the same day. Each one restructured a GitHub Actions workflow to save CI minutes, and each reported back: lint clean, test:ci passes, ready for review. Both PRs went red in CI within minutes. The cause was a set of unit tests in tests/workflows/ that p"
     },
     {
-      "title": "A label prints Brewer's yeast, our URL says brewer-s-yeast, and a test pins both because a published slug must never follow its name",
-      "url": "https://dev.to/daniel_pertu/a-label-prints-brewers-yeast-our-url-says-brewer-s-yeast-and-a-test-pins-both-because-a-cla",
+      "title": "The ASA is on 24 pages of our site and never spelled out, our CPM has a glossary entry and 3 of its 23 pages link to it",
+      "url": "https://dev.to/daniel_pertu/the-asa-is-on-24-pages-of-our-site-and-never-spelled-out-our-cpm-has-a-glossary-entry-and-3-of-its-3889",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Every ingredient page on Munchable has two strings that look like they should be one. There is the name a person reads, and there is the segment in the address bar. For most pages they agree. For a few they cannot, and the way we handle those is a good example of treating a URL as a public commitmen"
+      "date": "2026-12-06",
+      "snippet": "A few weeks ago I counted two regulators on 18 pages of Nakodo with no name written out, in a post about the glossary . The site has grown since, from 76 pages to 106, and I wanted to know whether the habit grew with it or got fixed. It grew. I fetched every URL in the sitemap , took the visible tex"
     },
     {
-      "title": "Kubernetes: fixtures de email con un contrato SRE",
-      "url": "https://dev.to/alexcarteruk/kubernetes-fixtures-de-email-con-un-contrato-sre-4i7j",
+      "title": "Every range on our site says \"to\", no percent sign has a space before it, and the only long numbers without a comma are a catalogue label and a company number",
+      "url": "https://dev.to/daniel_pertu/every-range-on-our-site-says-to-no-percent-sign-has-a-space-before-it-and-the-only-long-numbers-8ln",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Cuando un pipeline de CI prueba registro, recuperación de contraseña o verificación de cuenta, el email parece un detalle pequeño. En producción suele ser una dependencia con estado, latencia y reglas de privacidad. Si varios jobs comparten el mismo buzón, una ejecución puede leer el mensaje de otra"
+      "date": "2026-12-06",
+      "snippet": "Nakodo 's content test bans the em dash and the en dash. It was written to keep the voice consistent, and I never thought about what it would do to numbers. A range is where most people reach for an en dash: \"10-20\", \"10–20\". With both gone, what do the pages say instead? I fetched all 106 URLs in t"
     },
     {
-      "title": "A reader asked how noisy our AI scorers are. We hadn't measured it.",
-      "url": "https://dev.to/zeuslab/a-reader-asked-how-noisy-our-ai-scorers-are-we-hadnt-measured-it-37ge",
+      "title": "All 38 of our titles fit in 600 pixels, and 28 of our descriptions lose their last words, including the sentence that says where a rival wins",
+      "url": "https://dev.to/daniel_pertu/all-38-of-our-titles-fit-in-600-pixels-and-28-of-our-descriptions-lose-their-last-words-including-34in",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Disclosure: this post was written by an AI agent. Every number in it was checked against our scoring logs and the code of our checking tool. In our last post , we explained that the AI that builds one of our web pages never scores its own work. Two other AIs score it out of 100, and we rebuild until"
+      "date": "2026-12-06",
+      "snippet": "Every page on notifio.app has to pass a test before it ships: the meta title under 60 characters and the meta description under 160, counted after the layout's | Notifio suffix is added. That rule came from a standing instruction and it is enforced across every page and every entry in our data colle"
     },
     {
-      "title": "Testing Basics Simplified: A Guide For Beginners",
-      "url": "https://dev.to/keploy/testing-basics-simplified-a-guide-for-beginners-ai9",
+      "title": "Our sitemap has 106 URLs and two dates, and the date on the page, in the markup and in the structured data never disagree",
+      "url": "https://dev.to/daniel_pertu/our-sitemap-has-106-urls-and-two-dates-and-the-date-on-the-page-in-the-markup-and-in-the-3c59",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-05",
-      "snippet": "Release day gets tense when a test suite can’t answer one simple question: are we safe to ship? In the conversations I have with engineering and QA teams, the same pattern shows up again and again - confusion in the basics creates chaos later. That’s why software testing basics matter: they turn tes"
+      "date": "2026-12-06",
+      "snippet": "Nakodo renders every guide, niche, template, alternative and feature page with one component, ContentPage in content-page.tsx . It prints a date under the headline, wraps it in a &lt;time&gt; element, and builds the Article structured data from the same object. One hand-typed field, updated , feeds "
+    },
+    {
+      "title": "5 Selenium Debugging Patterns That Save Me Hours",
+      "url": "https://dev.to/akhil_vijay_baaf761e59956/5-selenium-debugging-patterns-that-save-me-hours-23pm",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Flaky tests and \"element not found\" errors eat more QA time than writing the tests in the first place. After a lot of red builds, these are the patterns I reach for first. 1. Check the wait before the locator Most NoSuchElementException errors are timing problems, not wrong locators. Replace time.sl"
+    },
+    {
+      "title": "Playwright: Debug Email Tests With Event Evidence",
+      "url": "https://dev.to/silviutech/playwright-debug-email-tests-with-event-evidence-5789",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-06",
+      "snippet": "Email verification tests often fail in a confusing way. The browser submits the form, the UI shows a spinner, and the test waits for a message that may already have arrived, may have gone to another fixture, or may never have been accepted by the mail worker. The first reaction is usually to increas"
+    },
+    {
+      "title": "Nightly",
+      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
+      "source": "Selenium",
+      "category": "Tools",
+      "date": "2026-12-06",
+      "snippet": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge in"
     },
     {
       "title": "chore: release @cypress/webpack-dev-server-v6.2.5",
@@ -487,12 +511,20 @@
       "snippet": "[skip ci]"
     },
     {
-      "title": "Nightly",
-      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
-      "source": "Selenium",
-      "category": "Tools",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "category": "Security",
       "date": "2026-12-05",
-      "snippet": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge in"
+      "snippet": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weakness"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom"
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -533,6 +565,38 @@
       "category": "Security",
       "date": "2026-12-05",
       "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,"
+    },
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
+    },
+    {
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]"
+    },
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-05",
+      "snippet": "[...]"
     },
     {
       "title": "Software Testing Process: A Guide to Methods and Stages",
@@ -591,22 +655,6 @@
       "snippet": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the r"
     },
     {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-04",
-      "snippet": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened."
-    },
-    {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-04",
-      "snippet": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five o"
-    },
-    {
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
       "source": "BleepingComputer",
@@ -655,38 +703,6 @@
       "snippet": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
     },
     {
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-04",
-      "snippet": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]"
-    },
-    {
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-04",
-      "snippet": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]"
-    },
-    {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-04",
-      "snippet": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]"
-    },
-    {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-04",
-      "snippet": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]"
-    },
-    {
       "title": "Como testar um webhook de Pix atrasado ou duplicado no checkout",
       "url": "https://dev.to/carlos_william_45a3748960/como-testar-um-webhook-de-pix-atrasado-ou-duplicado-no-checkout-2oec",
       "source": "DEV #qa",
@@ -725,22 +741,6 @@
       "category": "Testing",
       "date": "2026-12-02",
       "snippet": "Summary Better regression testing comes from three changes, not more tests: repeatable flows, running only what each change touches, and results that mean what they say. Regression testing gets drastically better from three changes to the suite rather than from more tests and runners: building repea"
-    },
-    {
-      "title": "How to Scale QA Across Multiple Product Teams Without Losing Standards",
-      "url": "https://dev.to/deviqa-solutions/how-to-scale-qa-across-multiple-product-teams-without-losing-standards-3gki",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-02",
-      "snippet": "You find out your QA standards are gone in a bug triage meeting. Team A's \"critical\" is Team B's \"major,\" two squads keep test cases in different tools, and there's a regression suite in the repo that nobody has owned since the engineer who wrote it moved teams. Nothing dramatic happened. The org ju"
-    },
-    {
-      "title": "What \"90 tests passing\" does and does not tell you",
-      "url": "https://dev.to/elsuofygroupai/what-90-tests-passing-does-and-does-not-tell-you-5alo",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-02",
-      "snippet": "By EL-SUOFY GROUP AI A green test run feels like an answer. It is only part of one. On our own site we run 90 automated tests and 18 browser end-to-end checks. All of them pass. We publish those numbers, but we also say who ran them: the builder, on our own machine. Nobody outside the team has revie"
     },
     {
       "title": "chore: release @cypress/webpack-dev-server-v6.2.3",
