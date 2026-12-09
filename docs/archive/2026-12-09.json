@@ -1,0 +1,779 @@
+{
+  "generated_at": "2026-12-09T16:18:36+00:00",
+  "model": "gemini-2.5-flash",
+  "brief": [],
+  "top_news": [
+    {
+      "title": "[AI in Practice] Optimizing linebot-namecard-go with pstack: /correct, TLA+ & verify to Prevent Bugs—2 Concurrency Bugs Caught",
+      "url": "https://dev.to/evanlin/ai-in-practice-optimizing-linebot-namecard-go-with-pstack-correct-tla-verify-to-prevent-53gb",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "Background My previous post, Using Herdr to Make Claude Code a Master Agent / PM: Directing agy to Write Code, Tester to Run Tests, and Deployer to Ship to Cloud Run , documented how I used a pipeline with \"Claude Code as PM, and agy (Gemini) as coder / tester / deployer\" to build kkdai/linebot-name",
+      "why": ""
+    },
+    {
+      "title": "Ten things I got wrong building five scientific tools",
+      "url": "https://dev.to/beicidev/ten-things-i-got-wrong-building-five-scientific-tools-53fp",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "Over a few days I built five small scientific tools. Every one of them was wrong at least once, and most of the errors were interesting enough to be worth writing down. Here they are, with the number that exposed each one. The tools are at https://beici-dev.github.io/beici-dev/ if you want to see th",
+      "why": ""
+    },
+    {
+      "title": "Your Agent Doesn't Need More Evidence. It Needs to Be Told Where It Is.",
+      "url": "https://dev.to/aheadkit/your-agent-doesnt-need-more-evidence-it-needs-to-be-told-where-it-is-2ln1",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "5 of 5. 1 of 5. Those are the two numbers this piece comes down to. Give a fresh agent a contradiction plus the path to the record that settles it, and it answers right five times out of five. Give the same agent the same contradiction with the record sitting in the same folder but unnamed, and it a",
+      "why": ""
+    },
+    {
+      "title": "A Python test for the sale that disappears after a stock count",
+      "url": "https://dev.to/bokeping_dev/a-python-test-for-the-sale-that-disappears-after-a-stock-count-21hf",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "A shop counts 13 oil filters at 10:00 and sells one at 10:05. The clerk enters the count at 10:10. A save handler that does on_hand = counted quietly puts the filter back. A test written on a quiet morning, with no sales during the count, would pass. The count sheet gives us both a quantity and a ti",
+      "why": ""
+    },
+    {
+      "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+      "url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "I wrapped a fetch() in use() , added a nice skeleton fallback, and opened the page. The skeleton never left. No error. No warning. A perfectly calm console. So I did the only thing I could think of and counted requests. With a fake API that answers in 100ms, my test component triggered about 100 API",
+      "why": ""
+    },
+    {
+      "title": "Catch horizontal overflow with Playwright when screenshots match",
+      "url": "https://dev.to/marshlw/catch-horizontal-overflow-with-playwright-when-screenshots-match-24a1",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "I set a shipping banner to width: 510px on a page with a 390 px viewport. The before and after screenshots were byte-for-byte identical. VisTest passed. Then I scrolled right and watched the page header slide away. The page already had a 510 px table inside an overflow-x: auto wrapper. That was inte",
+      "why": ""
+    },
+    {
+      "title": "Your Data Contract Passed Validation. Did Your Data?",
+      "url": "https://dev.to/anum20/your-data-contract-passed-validation-did-your-data-6gk",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "Suppose you're generating data contracts for a BigQuery dataset. You've discovered a set of quality rules, converted them into YAML and validated the result against the Open Data Contract Standard (ODCS). Everything passes. Then someone points out that your quality query doesn't count records with m",
+      "why": ""
+    },
+    {
+      "title": "How to review a translated technical PDF before sharing it",
+      "url": "https://dev.to/kolmopdf/how-to-review-a-translated-technical-pdf-before-sharing-it-286b",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "A translated technical PDF can read smoothly and still change the meaning of a requirement. A missing “not,” a shifted unit, or an equation label attached to the wrong paragraph can survive a quick visual skim. Review those points before distributing the translated file. KolmoPDF's PDF translation t",
+      "why": ""
+    }
+  ],
+  "kev": [
+    {
+      "id": "CVE-2026-145693",
+      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "product": "Microsoft Exchange Server",
+      "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "date": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+    },
+    {
+      "id": "CVE-2026-139934",
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "product": "Microsoft Azure API Management (APIM)",
+      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "date": "2026-12-04",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+    },
+    {
+      "id": "CVE-2026-80325",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "product": "Ping Identity PingIDM",
+      "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "date": "2026-12-04",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+    },
+    {
+      "id": "CVE-2026-80326",
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "product": "Ping Identity PingIDM",
+      "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "date": "2026-12-04",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+    },
+    {
+      "id": "CVE-2026-87887",
+      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "product": "Acronis Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "date": "2026-12-03",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+    },
+    {
+      "id": "CVE-2026-125160",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability",
+      "product": "TYPO3 TYPO3 CMS",
+      "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "date": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+      "id": "CVE-2026-61500",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "product": "Rejetto HTTP File Server (HFS)",
+      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "date": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
+      "id": "CVE-2026-120705",
+      "title": "OSGeo GeoServer XML Injection Vulnerability",
+      "product": "OSGeo GeoServer",
+      "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "date": "2026-11-27",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
+      "id": "CVE-2026-129243",
+      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "product": "OSGeo GeoServer",
+      "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "date": "2026-11-27",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+    },
+    {
+      "id": "CVE-2026-136716",
+      "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+      "product": "Drupal Core",
+      "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+      "date": "2026-11-27",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+    },
+    {
+      "id": "CVE-2026-103406",
+      "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+      "product": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
+      "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
+    },
+    {
+      "id": "CVE-2026-133469",
+      "title": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+      "product": "Vates Xen Orchestra",
+      "description": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
+      "date": "2026-11-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+    }
+  ],
+  "nvd": [
+    {
+      "id": "CVE-2026-120171",
+      "description": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
+      "score": 10.0,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
+    },
+    {
+      "id": "CVE-2026-145650",
+      "description": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution.",
+      "score": 10.0,
+      "date": "2026-12-06",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+    },
+    {
+      "id": "CVE-2026-141501",
+      "description": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+      "score": 9.9,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501"
+    },
+    {
+      "id": "CVE-2026-118158",
+      "description": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158"
+    },
+    {
+      "id": "CVE-2026-128173",
+      "description": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
+    },
+    {
+      "id": "CVE-2026-145700",
+      "description": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700"
+    },
+    {
+      "id": "CVE-2026-109470",
+      "description": "Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
+      "score": 9.6,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109470"
+    },
+    {
+      "id": "CVE-2026-141165",
+      "description": "Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result in arbitrary code execution. An attacker could exploit this vulnerability over the network. Exploitation of this issue requires user interaction. Scope is changed.",
+      "score": 9.6,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141165"
+    },
+    {
+      "id": "CVE-2026-132874",
+      "description": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitation of this issue does not require user interaction. Scope is changed.",
+      "score": 9.6,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874"
+    },
+    {
+      "id": "CVE-2026-18160",
+      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+      "score": 9.6,
+      "date": "2026-12-03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+    },
+    {
+      "id": "CVE-2026-147356",
+      "description": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results in stack-based buffer overflow. The attack can be initiated remotely.",
+      "score": 9.4,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147356"
+    },
+    {
+      "id": "CVE-2026-147357",
+      "description": "A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. Executing a manipulation of the argument pskValue can lead to stack-based buffer overflow. The attack can be launched remotely.",
+      "score": 9.4,
+      "date": "2026-12-08",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147357"
+    }
+  ],
+  "ghsa": [
+    {
+      "id": "GHSA-qmhq-mh7j-xr7c",
+      "cve": "CVE-2026-126837",
+      "title": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+      "packages": [
+        "npm/mongodb"
+      ],
+      "date": "2026-12-08",
+      "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"
+    },
+    {
+      "id": "GHSA-2grc-qr7q-6m36",
+      "cve": "CVE-2026-82401",
+      "title": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+      "packages": [
+        "go/gogs.io/gogs"
+      ],
+      "date": "2026-12-08",
+      "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
+    },
+    {
+      "id": "GHSA-h9jm-vfr6-ppcp",
+      "cve": "CVE-2026-64854",
+      "title": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
+      "packages": [
+        "go/github.com/versity/versitygw"
+      ],
+      "date": "2026-12-07",
+      "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp"
+    },
+    {
+      "id": "GHSA-rh46-vc3j-w2w3",
+      "cve": "CVE-2026-104088",
+      "title": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+      "packages": [
+        "go/github.com/openbao/openbao",
+        "go/github.com/openbao/openbao/v2"
+      ],
+      "date": "2026-12-07",
+      "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
+    },
+    {
+      "id": "GHSA-vm84-8c4p-64hx",
+      "cve": "CVE-2026-68548",
+      "title": "Algernon: Authorization bypass on case-insensitive filesystems",
+      "packages": [
+        "go/github.com/xyproto/algernon"
+      ],
+      "date": "2026-12-04",
+      "url": "https://github.com/advisories/GHSA-vm84-8c4p-64hx"
+    },
+    {
+      "id": "GHSA-vxjw-gv4f-vq58",
+      "cve": "CVE-2026-65840",
+      "title": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
+      "packages": [
+        "go/github.com/getfider/fider"
+      ],
+      "date": "2026-12-03",
+      "url": "https://github.com/advisories/GHSA-vxjw-gv4f-vq58"
+    },
+    {
+      "id": "GHSA-hhpj-h56m-9f2p",
+      "cve": "CVE-2026-135389",
+      "title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+      "packages": [
+        "go/github.com/pion/dtls/v2",
+        "go/github.com/pion/dtls/v3",
+        "go/github.com/pion/dtls/v4"
+      ],
+      "date": "2026-12-03",
+      "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
+    },
+    {
+      "id": "GHSA-pf93-24xc-xgxc",
+      "cve": "CVE-2026-140016",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "packages": [
+        "rubygems/websocket-driver"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
+    },
+    {
+      "id": "GHSA-v36f-rjg3-3v46",
+      "cve": "CVE-2026-140004",
+      "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "packages": [
+        "npm/websocket-driver"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
+    },
+    {
+      "id": "GHSA-ghv9-86vm-4v8m",
+      "cve": "CVE-2026-137199",
+      "title": "cross-spawn: Command injection on Windows when spawning batch files",
+      "packages": [
+        "npm/cross-spawn"
+      ],
+      "date": "2026-12-01",
+      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
+    },
+    {
+      "id": "GHSA-7c2r-jhm9-43vf",
+      "cve": "CVE-2026-135388",
+      "title": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+      "packages": [
+        "go/github.com/pion/dtls/v2",
+        "go/github.com/pion/dtls/v3"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
+    },
+    {
+      "id": "GHSA-3r7g-mq96-7hhc",
+      "cve": "CVE-2026-134019",
+      "title": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+      "packages": [
+        "pip/tables"
+      ],
+      "date": "2026-11-30",
+      "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
+    }
+  ],
+  "news": [
+    {
+      "title": "[AI in Practice] Optimizing linebot-namecard-go with pstack: /correct, TLA+ & verify to Prevent Bugs—2 Concurrency Bugs Caught",
+      "url": "https://dev.to/evanlin/ai-in-practice-optimizing-linebot-namecard-go-with-pstack-correct-tla-verify-to-prevent-53gb",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "Background My previous post, Using Herdr to Make Claude Code a Master Agent / PM: Directing agy to Write Code, Tester to Run Tests, and Deployer to Ship to Cloud Run , documented how I used a pipeline with \"Claude Code as PM, and agy (Gemini) as coder / tester / deployer\" to build kkdai/linebot-name"
+    },
+    {
+      "title": "Ten things I got wrong building five scientific tools",
+      "url": "https://dev.to/beicidev/ten-things-i-got-wrong-building-five-scientific-tools-53fp",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "Over a few days I built five small scientific tools. Every one of them was wrong at least once, and most of the errors were interesting enough to be worth writing down. Here they are, with the number that exposed each one. The tools are at https://beici-dev.github.io/beici-dev/ if you want to see th"
+    },
+    {
+      "title": "Your Agent Doesn't Need More Evidence. It Needs to Be Told Where It Is.",
+      "url": "https://dev.to/aheadkit/your-agent-doesnt-need-more-evidence-it-needs-to-be-told-where-it-is-2ln1",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "5 of 5. 1 of 5. Those are the two numbers this piece comes down to. Give a fresh agent a contradiction plus the path to the record that settles it, and it answers right five times out of five. Give the same agent the same contradiction with the record sitting in the same folder but unnamed, and it a"
+    },
+    {
+      "title": "A Python test for the sale that disappears after a stock count",
+      "url": "https://dev.to/bokeping_dev/a-python-test-for-the-sale-that-disappears-after-a-stock-count-21hf",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "A shop counts 13 oil filters at 10:00 and sells one at 10:05. The clerk enters the count at 10:10. A save handler that does on_hand = counted quietly puts the filter back. A test written on a quiet morning, with no sales during the count, would pass. The count sheet gives us both a quantity and a ti"
+    },
+    {
+      "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+      "url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "I wrapped a fetch() in use() , added a nice skeleton fallback, and opened the page. The skeleton never left. No error. No warning. A perfectly calm console. So I did the only thing I could think of and counted requests. With a fake API that answers in 100ms, my test component triggered about 100 API"
+    },
+    {
+      "title": "Catch horizontal overflow with Playwright when screenshots match",
+      "url": "https://dev.to/marshlw/catch-horizontal-overflow-with-playwright-when-screenshots-match-24a1",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "I set a shipping banner to width: 510px on a page with a 390 px viewport. The before and after screenshots were byte-for-byte identical. VisTest passed. Then I scrolled right and watched the page header slide away. The page already had a 510 px table inside an overflow-x: auto wrapper. That was inte"
+    },
+    {
+      "title": "Your Data Contract Passed Validation. Did Your Data?",
+      "url": "https://dev.to/anum20/your-data-contract-passed-validation-did-your-data-6gk",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "Suppose you're generating data contracts for a BigQuery dataset. You've discovered a set of quality rules, converted them into YAML and validated the result against the Open Data Contract Standard (ODCS). Everything passes. Then someone points out that your quality query doesn't count records with m"
+    },
+    {
+      "title": "How to review a translated technical PDF before sharing it",
+      "url": "https://dev.to/kolmopdf/how-to-review-a-translated-technical-pdf-before-sharing-it-286b",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "A translated technical PDF can read smoothly and still change the meaning of a requirement. A missing “not,” a shifted unit, or an equation label attached to the wrong paragraph can survive a quick visual skim. Review those points before distributing the translated file. KolmoPDF's PDF translation t"
+    },
+    {
+      "title": "Score the Normalizer, Not the Access Claim",
+      "url": "https://dev.to/apppro_5726/score-the-normalizer-not-the-access-claim-1i36",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "A visibility benchmark that scores an admin console's editor state as if it were an access decision produces a number that is hard to defend. The repair is smaller than the benchmark: record the normalizer outputs, quote the source rule, and state the denominator. Everything below is a hand-worked p"
+    },
+    {
+      "title": "My Base58 encoder turned one zero byte into \\\"11\\\". Starting the digit array at [0] broke every all-zero input",
+      "url": "https://dev.to/takahiro_hashito_a1f3f0dc/my-base58-encoder-turned-one-zero-byte-into-11-starting-the-digit-array-at-0-broke-every-eea",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "Background I run a small set of browser tools, and one of them is a Base58 encoder and decoder that uses the Bitcoin alphabet. It is here, and it runs entirely in the browser: Base58 Encoder / Decoder . Base58 is a way to write bytes using 58 characters: digits and letters, minus 0 , O , I and l , w"
+    },
+    {
+      "title": "Your E2E tests aren't flaky. Your selectors are. 🫠",
+      "url": "https://dev.to/quariteai/your-e2e-tests-arent-flaky-your-selectors-are-1k29",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "1 renamed CSS class. 12 red tests. 0 real bugs. If you've maintained a Selenium or Cypress suite, you've lived this Monday morning. The checkout still works. The login still works. A developer renamed a CSS class, wrapped a button in a new div , or moved a menu, and now a dozen end-to-end tests fail"
+    },
+    {
+      "title": "What One QA Engineer Should Fix in the First 90 Days",
+      "url": "https://dev.to/deviqa-solutions/what-one-qa-engineer-should-fix-in-the-first-90-days-1al2",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "First Monday as the only QA engineer on the team. The tracker has 40 open tickets, half of them one-liners like \"checkout broken?\". There are no test cases. A release ships Thursday, and the CTO's onboarding message ends with \"just start testing everything.\" Don't. \"Test everything\" is the trap that"
+    },
+    {
+      "title": "AI can write the tests. Someone still has to vouch for them",
+      "url": "https://dev.to/vivek_itp/ai-can-write-the-tests-someone-still-has-to-vouch-for-them-34pd",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "People keep asking me how much of QA the tooling can take over. I don't think that's the interesting question. Producing tests was never the hard part of testing. The hard part is that a passing test is supposed to mean something, and that meaning depends entirely on what's behind it. What teams are"
+    },
+    {
+      "title": "How to Load-Test Your App With Fake Data Before Real Users Break It",
+      "url": "https://dev.to/binothehencode10/how-to-load-test-your-app-with-fake-data-before-real-users-break-it-5cf",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-09",
+      "snippet": "Your app works perfectly with ten test users. Then real users arrive, the database grows to 50,000 rows, and suddenly the user list takes eight seconds to load, search times out, and pagination shows the same ten people on every page. That is the moment most developers discover they never actually l"
+    },
+    {
+      "title": "Nightly",
+      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
+      "source": "Selenium",
+      "category": "Tools",
+      "date": "2026-12-09",
+      "snippet": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge in"
+    },
+    {
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configur"
+    },
+    {
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micro"
+    },
+    {
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugi"
+    },
+    {
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, a"
+    },
+    {
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS"
+    },
+    {
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78"
+    },
+    {
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) serv"
+    },
+    {
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved "
+    },
+    {
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]"
+    },
+    {
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]"
+    },
+    {
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]"
+    },
+    {
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]"
+    },
+    {
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]"
+    },
+    {
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]"
+    },
+    {
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote acce"
+    },
+    {
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-09",
+      "snippet": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]"
+    },
+    {
+      "title": "Why AI Didn't Kill Test Automation",
+      "url": "https://dev.to/asmaa-almadhoun/why-ai-didnt-kill-test-automation-2jp2",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-08",
+      "snippet": "\"If Claude can write tests in seconds, does Cypress still have a job?\" 🤔 At first glance, it looks like a rivalry. On one side, Claude generates test scenarios , page objects, fixtures, selectors, and assertions faster than any developer can type. On the other side, Cypress opens a real browser, cli"
+    },
+    {
+      "title": "\"We tested everything\": what it really means and how to check a vendor",
+      "url": "https://dev.to/kzsaleshub/we-tested-everything-what-it-really-means-and-how-to-check-a-vendor-2occ",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-08",
+      "snippet": "TL;DR. \"We tested everything\" means nothing until someone says what was tested and how. Ask what share of checks runs automatically on every change, not what the coverage percentage is. Tests make the first version more expensive and every later one cheaper, and it's better to tell the client that y"
+    },
+    {
+      "title": "Website Accessibility Testing Checklist: Keyboard, Screen Reader, Contrast and Forms",
+      "url": "https://dev.to/testers_hub/website-accessibility-testing-checklist-keyboard-screen-reader-contrast-and-forms-41fn",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-08",
+      "snippet": "What should you check when testing website accessibility? Check five areas against WCAG 2.2: keyboard use, screen reader output, colour contrast, zoom and reflow, and forms. Run an automated scan first for quick wins, then test the main user journeys by hand. Use this as a release checklist. It is a"
+    },
+    {
+      "title": "How to Test Search, Filters and Sorting With Fake Names and Addresses",
+      "url": "https://dev.to/binothehencode10/how-to-test-search-filters-and-sorting-with-fake-names-and-addresses-1ohg",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-08",
+      "snippet": "Almost every app has a list somewhere — users, customers, orders, contacts — and wherever there is a list, there is search, a filter or a sort button. These features look simple, but they break in quiet ways: a search that misses \"O'Brien\" because of the apostrophe, a sort that puts \"zoe\" after \"Zar"
+    },
+    {
+      "title": "v16.5.1",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/v16.5.1",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-08",
+      "snippet": "Changelog: https://docs.cypress.io/app/references/changelog#16-5-1"
+    },
+    {
+      "title": "chore: release @cypress/vue-v7.0.2",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fvue-v7.0.2",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-08",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "chore: release @cypress/react-v10.0.2",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Freact-v10.0.2",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-08",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-08",
+      "snippet": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git se"
+    },
+    {
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-08",
+      "snippet": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]"
+    },
+    {
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-08",
+      "snippet": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]"
+    },
+    {
+      "title": "Simulator vs Real iPhone Testing: What Each One Misses",
+      "url": "https://dev.to/testers_hub/simulator-vs-real-iphone-testing-what-each-one-misses-5cgc",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-07",
+      "snippet": "Should you test on a simulator or a real iPhone? Use both. The simulator is fast and good for early checks of layout and logic. A real iPhone is needed for anything that depends on hardware, the network, the battery or the way a real person uses the phone. Release testing should always include real "
+    },
+    {
+      "title": "Why Emulators Miss Android Bugs: Real Device Testing Explained",
+      "url": "https://dev.to/testers_hub/why-emulators-miss-android-bugs-real-device-testing-explained-3h8g",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-07",
+      "snippet": "Why do emulators miss Android bugs? An emulator copies a phone on a computer. It does not copy the real hardware, the phone maker's changes to Android, the battery, the weak network or the way a real user holds and uses the phone. So bugs that depend on these things only show up on a real device. Wh"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.2.5",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.5",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-05",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.2.4",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.4",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-04",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.2.3",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.2.3",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-02",
+      "snippet": "[skip ci]"
+    }
+  ]
+}
