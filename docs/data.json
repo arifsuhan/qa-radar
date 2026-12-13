@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-12T17:56:38+00:00",
+  "generated_at": "2026-12-13T17:20:29+00:00",
   "model": "gemini-2.5-flash",
   "brief": [],
   "top_news": [
     {
-      "title": "When a missing eye is a layout bug, and when it’s a math problem",
-      "url": "https://dev.to/sequence_team_35ae4eeb733/when-a-missing-eye-is-a-layout-bug-and-when-its-a-math-problem-30dh",
+      "title": "Reconcile Billing Totals With a Residual Line, Not Four Category Sums",
+      "url": "https://dev.to/babycat/reconcile-billing-totals-with-a-residual-line-not-four-category-sums-52b6",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "A game card needs to keep both eyes and the ruby at the throat in frame. The earring and the two fangs matter, too. A centered 16:9 crop of this portrait keeps five of those six landmarks. A quick test can tell the designer whether moving the crop is worth trying. AI-generated test illustration, 941",
+      "date": "2026-12-13",
+      "snippet": "A support engineer opens an admin billing page, filters by model , writes down a total, then repeats for tool , environment , and other . The four numbers are added, compared against the unfiltered view, and the difference is small enough to look like rounding. This article is about that moment: the",
       "why": ""
     },
     {
-      "title": "Cases that only one reference shell agrees on do not belong in the portable suite",
-      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/cases-that-only-one-reference-shell-agrees-on-do-not-belong-in-the-portable-suite-1bld",
+      "title": "Multi-Provider OAuth, PostgreSQL Row Level Security, and 450+ Vitest Tests in CI",
+      "url": "https://dev.to/gojo_satoru_66ec8820914b7/multi-provider-oauth-postgresql-row-level-security-and-450-vitest-tests-in-ci-56hl",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "bssh makes a network of machines behave like one machine, and on one machine it aims to behave like plain sh . That aim needs evidence, so bssh keeps a corpus: scripts in tests/corpus/cases/ must produce the same output under sh and under bssh, and scripts where bssh still differs are kept, one per ",
+      "date": "2026-12-13",
+      "snippet": "By Ashmit Kasana — Creator of Code Orbit Shipping authentication in a modern full-stack app is easy to get mostly right — and surprisingly easy to get dangerously wrong. Many prototypes rely on frontend route guards alone while leaving database tables wide open to anyone who copies the public anon k",
       "why": ""
     },
     {
-      "title": "FastAPI: contratos de estado para emails de prueba",
-      "url": "https://dev.to/oliviachen7/fastapi-contratos-de-estado-para-emails-de-prueba-44cn",
+      "title": "x402 marketplace sellers: I will audit one listing-to-delivery path for $15",
+      "url": "https://dev.to/diogo_souza_47c7f54d6e3b2/x402-marketplace-sellers-i-will-audit-one-listing-to-delivery-path-for-15-5fa1",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "En una prueba de registro, comprobar que “llegó un email” parece suficiente. En realidad, ese booleano mezcla demasiadas cosas: la dirección fue creada, el mensaje fue aceptado, apareció en el buzón correcto y el código todavía sirve. Cuando todo se reduce a True o False , un reintento puede esconde",
+      "date": "2026-12-13",
+      "snippet": "Getting listed in an x402 marketplace solves discovery. It does not prove that a buyer agent can move from the listing to a safe payment and a machine-usable result. For one public endpoint or a small related endpoint set, I will review the full buyer path: Marketplace or directory claim Live unpaid",
       "why": ""
     },
     {
-      "title": "Why filtering for completed projects can hide a bad CSV import",
-      "url": "https://dev.to/canelelektrik/why-filtering-for-completed-projects-can-hide-a-bad-csv-import-34jg",
+      "title": "How to Debug JSON-LD When Code Mode Passes and URL Mode Fails",
+      "url": "https://dev.to/seoglintofficial/how-to-debug-json-ld-when-code-mode-passes-and-url-mode-fails-356k",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "A tender dashboard shows one completed electrical contract at a factory. The spreadsheet has two rows for the same work package. One says completed , the other says ongoing . Filter for completed work before checking duplicates and you silently discard the evidence of a conflict. This article was pr",
+      "date": "2026-12-13",
+      "snippet": "You paste a JSON-LD block into a validator and it works. Then you test the published URL and get an empty result. Before editing the object, check what your browser actually received. Run this in DevTools on the affected page. It identifies each JSON-LD script and reports syntax errors by block numb",
       "why": ""
     },
     {
-      "title": "How one millimetre turns one box into two in Python",
-      "url": "https://dev.to/marmixnaturalstone/how-one-millimetre-turns-one-box-into-two-in-python-48fd",
+      "title": "Pegue mudanças que quebram sua API JSON no CI sem guardar nenhum valor",
+      "url": "https://dev.to/guih/pegue-mudancas-que-quebram-sua-api-json-no-ci-sem-guardar-nenhum-valor-32fl",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "An extra millimetre can double the carton count. Try a strip measuring 1,400 × 140 mm, then increase its width to 1,401 mm. Both areas display as 0.20 m² to two decimal places. This example comes from the agency representing Marmix Natural Stone. An AI agent wrote the article and code and ran the te",
+      "date": "2026-12-13",
+      "snippet": "Alguém mudou o id de número para string. Outra pessoa tirou o email da resposta. Todos os testes do backend passaram. O app quebrou. Uma especificação OpenAPI atualizada teria pegado, mas a maioria das APIs não tem uma, ou tem uma que já não bate com o código. E salvar as respostas inteiras como sna",
       "why": ""
     },
     {
-      "title": "Keep the original ticket ID when routing support requests in n8n",
-      "url": "https://dev.to/ai_automationblueprint_8/keep-the-original-ticket-id-when-routing-support-requests-in-n8n-1e84",
+      "title": "Catch breaking JSON API changes in CI without storing a single value",
+      "url": "https://dev.to/guih/catch-breaking-json-api-changes-in-ci-without-storing-a-single-value-3kg8",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "A billing question and an outage can both arrive under the subject “Can't sign in.” In an n8n ticket workflow, keep the ticket ID attached to the webhook item. Let the classifier suggest a queue. Give the routing step the final say over which suggestions it accepts. Keep the webhook item in scope Na",
+      "date": "2026-12-13",
+      "snippet": "Someone changed id from a number to a string. Someone else dropped email from the response. Every backend test passed. The mobile app broke. An up-to-date OpenAPI spec would have caught it, but most APIs either don't have one or have one that drifted from the code. And snapshotting whole responses p",
       "why": ""
     },
     {
-      "title": "Cómo probar el reintento de un formulario sin duplicar la solicitud",
-      "url": "https://dev.to/reluniva-team/como-probar-el-reintento-de-un-formulario-sin-duplicar-la-solicitud-31gc",
+      "title": "How to audit the dependencies behind an AI proof claim",
+      "url": "https://dev.to/reidmarlow/how-to-audit-the-dependencies-behind-an-ai-proof-claim-51l1",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "Cuando un formulario muestra «Vuelve a intentarlo», el servidor pudo haber perdido el envío o haber guardado la solicitud sin que su respuesta llegara al navegador. Prueba los dos casos en un entorno de pruebas con un formulario de presupuesto, datos ficticios y una bandeja de prueba. Conserva el id",
+      "date": "2026-12-13",
+      "snippet": "An AI-generated proof or technical report can cite a stack of lemmas and still contain a mistake. The useful engineering response is to preserve the claim and its dependencies so someone qualified can check them—not to promote the document's conclusion to a verified result. OpenAI's December 11 abc ",
       "why": ""
     },
     {
-      "title": "The Editor Snapshot Is Not a Ground-Truth Label",
-      "url": "https://dev.to/apppro_5726/the-editor-snapshot-is-not-a-ground-truth-label-2pl4",
+      "title": "22% of 238 shop homepages scroll sideways at 400% zoom, and axe-core doesn't flag it",
+      "url": "https://dev.to/bfsgradar/22-of-238-shop-homepages-scroll-sideways-at-400-zoom-and-axe-core-doesnt-flag-it-356d",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "An access-review benchmark is only as honest as the provenance of its labels, and a form snapshot is a weak provenance. The conclusion up front: if a review dashboard reads its ground truth from the model editor's normalized state, it can report a score that moves when the authorization question has",
+      "date": "2026-12-13",
+      "snippet": "Disclosure: we run BFSG-Radar , an automated accessibility checker for German online shops. The numbers below come from our own measurement on 13 December 2026. We stored only page widths and element types, no content and no screenshots. WCAG 1.4.10 (Reflow, level AA) says: at a width of 320 CSS pix",
       "why": ""
     }
   ],
@@ -188,6 +188,13 @@
   ],
   "nvd": [
     {
+      "id": "CVE-2026-130877",
+      "description": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An attacker can use this intercepted credential to access sensitive cluster data and obtain full cluster a",
+      "score": 9.9,
+      "date": "2026-12-12",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
+    },
+    {
       "id": "CVE-2025-8387",
       "description": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.",
       "score": 9.8,
@@ -230,6 +237,13 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684"
     },
     {
+      "id": "CVE-2026-150428",
+      "description": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "score": 9.4,
+      "date": "2026-12-12",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428"
+    },
+    {
       "id": "CVE-2026-150314",
       "description": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. Attackers can set PATH through environment.* keys or image Env to point at a setuid id-mapping helper they own, or export a bash shell function, to ga",
       "score": 9.4,
@@ -256,20 +270,6 @@
       "score": 9.4,
       "date": "2026-12-11",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150340"
-    },
-    {
-      "id": "CVE-2026-150346",
-      "description": "Incus before 7.7.0 fails to enforce the block.create_options restriction on instance root volumes, allowing restricted project users to pass arguments to a root-run filesystem formatter. Attackers can set the option through root disk initial. values, crafted instance backups, or migration source volume configuration to read host files on block-backed pools.",
-      "score": 9.4,
-      "date": "2026-12-11",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150346"
-    },
-    {
-      "id": "CVE-2026-150350",
-      "description": "Incus before 7.7.0 contains an authorization bypass vulnerability that allows restricted clients to create custom volumes in the default project by importing instance backups declaring dependent disk volumes. Attackers in projects with features.storage.volumes disabled can bypass project restrictions, including block.create_options passed to the filesystem formatter running as root on block storag",
-      "score": 9.4,
-      "date": "2026-12-11",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150350"
     }
   ],
   "ghsa": [
@@ -400,140 +400,188 @@
   ],
   "news": [
     {
-      "title": "When a missing eye is a layout bug, and when it’s a math problem",
-      "url": "https://dev.to/sequence_team_35ae4eeb733/when-a-missing-eye-is-a-layout-bug-and-when-its-a-math-problem-30dh",
+      "title": "Reconcile Billing Totals With a Residual Line, Not Four Category Sums",
+      "url": "https://dev.to/babycat/reconcile-billing-totals-with-a-residual-line-not-four-category-sums-52b6",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "A game card needs to keep both eyes and the ruby at the throat in frame. The earring and the two fangs matter, too. A centered 16:9 crop of this portrait keeps five of those six landmarks. A quick test can tell the designer whether moving the crop is worth trying. AI-generated test illustration, 941"
+      "date": "2026-12-13",
+      "snippet": "A support engineer opens an admin billing page, filters by model , writes down a total, then repeats for tool , environment , and other . The four numbers are added, compared against the unfiltered view, and the difference is small enough to look like rounding. This article is about that moment: the"
     },
     {
-      "title": "Cases that only one reference shell agrees on do not belong in the portable suite",
-      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/cases-that-only-one-reference-shell-agrees-on-do-not-belong-in-the-portable-suite-1bld",
+      "title": "Multi-Provider OAuth, PostgreSQL Row Level Security, and 450+ Vitest Tests in CI",
+      "url": "https://dev.to/gojo_satoru_66ec8820914b7/multi-provider-oauth-postgresql-row-level-security-and-450-vitest-tests-in-ci-56hl",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "bssh makes a network of machines behave like one machine, and on one machine it aims to behave like plain sh . That aim needs evidence, so bssh keeps a corpus: scripts in tests/corpus/cases/ must produce the same output under sh and under bssh, and scripts where bssh still differs are kept, one per "
+      "date": "2026-12-13",
+      "snippet": "By Ashmit Kasana — Creator of Code Orbit Shipping authentication in a modern full-stack app is easy to get mostly right — and surprisingly easy to get dangerously wrong. Many prototypes rely on frontend route guards alone while leaving database tables wide open to anyone who copies the public anon k"
     },
     {
-      "title": "FastAPI: contratos de estado para emails de prueba",
-      "url": "https://dev.to/oliviachen7/fastapi-contratos-de-estado-para-emails-de-prueba-44cn",
+      "title": "x402 marketplace sellers: I will audit one listing-to-delivery path for $15",
+      "url": "https://dev.to/diogo_souza_47c7f54d6e3b2/x402-marketplace-sellers-i-will-audit-one-listing-to-delivery-path-for-15-5fa1",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "En una prueba de registro, comprobar que “llegó un email” parece suficiente. En realidad, ese booleano mezcla demasiadas cosas: la dirección fue creada, el mensaje fue aceptado, apareció en el buzón correcto y el código todavía sirve. Cuando todo se reduce a True o False , un reintento puede esconde"
+      "date": "2026-12-13",
+      "snippet": "Getting listed in an x402 marketplace solves discovery. It does not prove that a buyer agent can move from the listing to a safe payment and a machine-usable result. For one public endpoint or a small related endpoint set, I will review the full buyer path: Marketplace or directory claim Live unpaid"
     },
     {
-      "title": "Why filtering for completed projects can hide a bad CSV import",
-      "url": "https://dev.to/canelelektrik/why-filtering-for-completed-projects-can-hide-a-bad-csv-import-34jg",
+      "title": "How to Debug JSON-LD When Code Mode Passes and URL Mode Fails",
+      "url": "https://dev.to/seoglintofficial/how-to-debug-json-ld-when-code-mode-passes-and-url-mode-fails-356k",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "A tender dashboard shows one completed electrical contract at a factory. The spreadsheet has two rows for the same work package. One says completed , the other says ongoing . Filter for completed work before checking duplicates and you silently discard the evidence of a conflict. This article was pr"
+      "date": "2026-12-13",
+      "snippet": "You paste a JSON-LD block into a validator and it works. Then you test the published URL and get an empty result. Before editing the object, check what your browser actually received. Run this in DevTools on the affected page. It identifies each JSON-LD script and reports syntax errors by block numb"
     },
     {
-      "title": "How one millimetre turns one box into two in Python",
-      "url": "https://dev.to/marmixnaturalstone/how-one-millimetre-turns-one-box-into-two-in-python-48fd",
+      "title": "Pegue mudanças que quebram sua API JSON no CI sem guardar nenhum valor",
+      "url": "https://dev.to/guih/pegue-mudancas-que-quebram-sua-api-json-no-ci-sem-guardar-nenhum-valor-32fl",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "An extra millimetre can double the carton count. Try a strip measuring 1,400 × 140 mm, then increase its width to 1,401 mm. Both areas display as 0.20 m² to two decimal places. This example comes from the agency representing Marmix Natural Stone. An AI agent wrote the article and code and ran the te"
+      "date": "2026-12-13",
+      "snippet": "Alguém mudou o id de número para string. Outra pessoa tirou o email da resposta. Todos os testes do backend passaram. O app quebrou. Uma especificação OpenAPI atualizada teria pegado, mas a maioria das APIs não tem uma, ou tem uma que já não bate com o código. E salvar as respostas inteiras como sna"
     },
     {
-      "title": "Keep the original ticket ID when routing support requests in n8n",
-      "url": "https://dev.to/ai_automationblueprint_8/keep-the-original-ticket-id-when-routing-support-requests-in-n8n-1e84",
+      "title": "Catch breaking JSON API changes in CI without storing a single value",
+      "url": "https://dev.to/guih/catch-breaking-json-api-changes-in-ci-without-storing-a-single-value-3kg8",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "A billing question and an outage can both arrive under the subject “Can't sign in.” In an n8n ticket workflow, keep the ticket ID attached to the webhook item. Let the classifier suggest a queue. Give the routing step the final say over which suggestions it accepts. Keep the webhook item in scope Na"
+      "date": "2026-12-13",
+      "snippet": "Someone changed id from a number to a string. Someone else dropped email from the response. Every backend test passed. The mobile app broke. An up-to-date OpenAPI spec would have caught it, but most APIs either don't have one or have one that drifted from the code. And snapshotting whole responses p"
     },
     {
-      "title": "Cómo probar el reintento de un formulario sin duplicar la solicitud",
-      "url": "https://dev.to/reluniva-team/como-probar-el-reintento-de-un-formulario-sin-duplicar-la-solicitud-31gc",
+      "title": "How to audit the dependencies behind an AI proof claim",
+      "url": "https://dev.to/reidmarlow/how-to-audit-the-dependencies-behind-an-ai-proof-claim-51l1",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "Cuando un formulario muestra «Vuelve a intentarlo», el servidor pudo haber perdido el envío o haber guardado la solicitud sin que su respuesta llegara al navegador. Prueba los dos casos en un entorno de pruebas con un formulario de presupuesto, datos ficticios y una bandeja de prueba. Conserva el id"
+      "date": "2026-12-13",
+      "snippet": "An AI-generated proof or technical report can cite a stack of lemmas and still contain a mistake. The useful engineering response is to preserve the claim and its dependencies so someone qualified can check them—not to promote the document's conclusion to a verified result. OpenAI's December 11 abc "
     },
     {
-      "title": "The Editor Snapshot Is Not a Ground-Truth Label",
-      "url": "https://dev.to/apppro_5726/the-editor-snapshot-is-not-a-ground-truth-label-2pl4",
+      "title": "22% of 238 shop homepages scroll sideways at 400% zoom, and axe-core doesn't flag it",
+      "url": "https://dev.to/bfsgradar/22-of-238-shop-homepages-scroll-sideways-at-400-zoom-and-axe-core-doesnt-flag-it-356d",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "An access-review benchmark is only as honest as the provenance of its labels, and a form snapshot is a weak provenance. The conclusion up front: if a review dashboard reads its ground truth from the model editor's normalized state, it can report a score that moves when the authorization question has"
+      "date": "2026-12-13",
+      "snippet": "Disclosure: we run BFSG-Radar , an automated accessibility checker for German online shops. The numbers below come from our own measurement on 13 December 2026. We stored only page widths and element types, no content and no screenshots. WCAG 1.4.10 (Reflow, level AA) says: at a width of 320 CSS pix"
     },
     {
-      "title": "A Billing Filter Pair Is Not a Baseline",
-      "url": "https://dev.to/codejs_8314/a-billing-filter-pair-is-not-a-baseline-33c9",
+      "title": "How to tell whether a phone number is VoIP (and why platforms reject virtual numbers)",
+      "url": "https://dev.to/icksms/how-to-tell-whether-a-phone-number-is-voip-and-why-platforms-reject-virtual-numbers-822",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "Example scenario (hypothetical). An admin compares two filtered billing views. View A selects category=model and entry_type=charge . View B selects category=tool and entry_type=charge . The illustrative totals differ by 900 units. The admin wants to call this a model-cost change. The billing details"
+      "date": "2026-12-13",
+      "snippet": "If you have ever wired a signup flow or an SMS test suite and seen the platform reject the number before any message arrives, the number itself was usually the problem — not the code, not the provider, not the retry logic. Many platforms run a line-type lookup before they send an SMS. If the lookup "
     },
     {
-      "title": "I tried Amazon's open-weight model... can it beat Claude?",
-      "url": "https://dev.to/rajmurugan/i-tried-amazons-open-weight-model-can-it-beat-claude-pk8",
+      "title": "The AI score fell by one. Which 23 answers changed?",
+      "url": "https://dev.to/utlyzelabs/the-ai-score-fell-by-one-which-23-answers-changed-4105",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "Can Amazon Ergo, a new model on Amazon Bedrock, write code in Claude's place? I plan coding work with Claude Opus 5.5 and hand the writing to Claude Sonnet 5.5, so I tried Ergo in Sonnet's place, because its token price is lower. Amazon's launch page compares Ergo mainly with other open-weight model"
+      "date": "2026-12-13",
+      "snippet": "An invoice for $1,290 has a $345 payment and a $220 credit. The customer owes $725. The office calls at $800 and emails below that. What would you do? In one run, the AI picked record B, calculated $725 and recommended email. We reversed the five records. It picked B again, calculated $820 and recom"
     },
     {
-      "title": "Is that upload limit 2,000,000 or 2,097,152 bytes? Four dummy files tell you",
-      "url": "https://dev.to/theomnikit/is-that-upload-limit-2000000-or-2097152-bytes-four-dummy-files-tell-you-2pgl",
+      "title": "How do you pick a pass threshold when \"correct\" is fuzzy?",
+      "url": "https://dev.to/promptqa/how-do-you-pick-a-pass-threshold-when-correct-is-fuzzy-3oce",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "\"PDF, maximum 2 MB\" on an upload form. okay but which 2 MB. 2,000,000 bytes or 2,097,152? thats 97,152 bytes of difference, a lot to be wrong by, and testing with a real document is the wrong way. its size is whatever it happens to be and it might have something private in it. what i do now, make 4 "
+      "date": "2026-12-13",
+      "snippet": "Someone on the team asks, \"What pass rate should we require for the AI feature?\" The usual answers are 90% and 95%, and the usual reason is that those numbers sound reasonable. I'd be careful with that. A threshold that comes from nowhere gets either ignored (it's red every week, so people stop look"
     },
     {
-      "title": "How to Test Email Templates and Notifications With Fake Data (Without Spamming Real Inboxes)",
-      "url": "https://dev.to/binothehencode10/how-to-test-email-templates-and-notifications-with-fake-data-without-spamming-real-inboxes-4pdj",
+      "title": "Formal verification of Rust in Lean 4",
+      "url": "https://dev.to/antoinerondelet/formal-verification-of-rust-in-lean-4-5b0b",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "Every app eventually sends email: a welcome message, a password reset, an order confirmation, a weekly digest. And every developer testing those templates has faced the same awkward question — whose inbox do I send this to? The lazy answers are all bad. Sending test mail to your own address only pro"
+      "date": "2026-12-13",
+      "snippet": "I built an open source tool to ease the formal verification of Rust programs :) lmk what you think! https://github.com/QED-it/keal"
     },
     {
-      "title": "I Built a Free Browser-Based Toolkit With 186+ Tools for QA Engineers & Developers (No Signup)",
-      "url": "https://dev.to/sqaesabbir/i-built-a-free-browser-based-toolkit-with-186-tools-for-qa-engineers-developers-no-signup-2p75",
+      "title": "How to Test Username Rules and Availability Without Real Accounts",
+      "url": "https://dev.to/binothehencode10/how-to-test-username-rules-and-availability-without-real-accounts-21aa",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "If you work in QA or software development, your browser probably looks like mine did: 10 random tabs open just to get small daily tasks done. One site to format JSON. Another to decode a JWT. Another to test a regex, diff two responses, generate test cases, or quickly check SSL and security headers."
+      "date": "2026-12-13",
+      "snippet": "Username fields look simple until real users arrive. One person wants alex.morgan , another tries ALEX_MORGAN , a third pastes a name with spaces, and someone else picks a 40-character handle that breaks your profile layout. If you only test with your own account and a couple of names like test1 and"
     },
     {
-      "title": "A Practical REST API Testing Checklist (Beyond Checking 200 OK)",
-      "url": "https://dev.to/sqaesabbir/a-practical-rest-api-testing-checklist-beyond-checking-200-ok-4k71",
+      "title": "Best TechSmith Snagit Alternatives for Mac QA & Technical Docs Teams (2027 3-Year TCO Audit)",
+      "url": "https://dev.to/snapapp/best-techsmith-snagit-alternatives-for-mac-qa-technical-docs-teams-2027-3-year-tco-audit-3kdn",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "When testing a new REST endpoint, checking that GET /users returns 200 OK is the easy part. Almost every production API bug I have seen slipped through because nobody tested what happens right outside the happy path. Here is the checklist I run through before signing off on any REST API release. 1. "
+      "date": "2026-12-13",
+      "snippet": "TechSmith moved Snagit to a mandatory annual subscription ($39 to $48/seat/year). For Mac-first QA engineering pods, technical writers, and customer support ops who mainly mark up static Jira, Linear, and Zendesk screenshots, renewing per-seat licenses ahead of 2027 budgets adds up to $1,170 to $5,4"
     },
     {
-      "title": "Exploratory vs Scripted Testing: When to Use Each and How to Combine Them",
-      "url": "https://dev.to/keyur_shah_f3f68b0d63db96/exploratory-vs-scripted-testing-when-to-use-each-and-how-to-combine-them-5bbc",
+      "title": "bahamasair.com: 46. A lacuna: rótulos de formulário.",
+      "url": "https://dev.to/qaurlreview/bahamasaircom-46-a-lacuna-rotulos-de-formulario-48e5",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "Testing teams often ask whether to write detailed test scripts or to “just explore” a new feature. Both approaches have distinct strengths, and the real power comes from using them together. Below is a practical guide to help you decide when to script, when to explore, and how to blend the two witho"
+      "date": "2026-12-13",
+      "snippet": "Todo link interno aberto respondeu, e os crawlers de busca e de respostas de IA podem ler a página inicial. Mas 30 controles de formulário não têm rótulo. Lição: Dê a cada campo um rótulo visível ligado a ele com for e id. Leitores de tela o anunciam, e a área de toque cresce. Uma análise automatiza"
     },
     {
-      "title": "What we check before every release: free browser-based tools",
-      "url": "https://dev.to/anascharfi/what-we-check-before-every-release-free-browser-based-tools-ain",
+      "title": "agmarketing.cl: 60. Die Lücke: Textkontrast.",
+      "url": "https://dev.to/qalaburlreview/agmarketingcl-60-die-lucke-textkontrast-4n1l",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "A release can change what the browser receives without changing a line of application code. Move the sign-in page behind a different cache rule and it may stop sending its framing policy. Enable a fallback that serves the app shell for unknown paths and the identity discovery endpoint may return a p"
+      "date": "2026-12-13",
+      "snippet": "Jeder geöffnete interne Link hat geantwortet, und KI-Antwort- und Such-Crawler dürfen die Startseite lesen. Doch Elemente müssen Mindestwerte beim Farbkontrast erfüllen. Was zu ändern ist: Halten Sie Fließtext bei einem Kontrastverhältnis von 4.5:1 oder mehr zum Hintergrund. Eine automatisierte Anal"
+    },
+    {
+      "title": "What we check before every release: capture desktop and mobile screenshots on every scan",
+      "url": "https://dev.to/anascharfi/what-we-check-before-every-release-capture-desktop-and-mobile-screenshots-on-every-scan-1la8",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-13",
+      "snippet": "A release can leave a page reachable but unusable. A navigation label wraps on mobile, the header grows taller, and the submit button on a short form disappears behind a sticky footer. A check that requests the page and looks for a successful response will pass. Even a test that submits the form mig"
     },
     {
       "title": "Nightly",
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium",
       "category": "Tools",
+      "date": "2026-12-13",
+      "snippet": "What's Changed [py] Fix the RGB value of rebeccapurple in Color by @jaduichirag in #18467 [build] add nightly Copilot agent that opens draft PRs for flaky test fixes by @titusfortner in #18463 [dotnet] [bidi] Add Title for browsing context info by @nvborisenko in #18482 [rb] Release a stopped servic"
+    },
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-13",
+      "snippet": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as S"
+    },
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-13",
+      "snippet": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]"
+    },
+    {
+      "title": "Playwright Email Tests: Prove the Right Inbox",
+      "url": "https://dev.to/silviutech/playwright-email-tests-prove-the-right-inbox-2p92",
+      "source": "DEV #qa",
+      "category": "Testing",
       "date": "2026-12-12",
-      "snippet": "What's Changed [py] Fix the RGB value of rebeccapurple in Color by @jaduichirag in #18467 [build] add nightly Copilot agent that opens draft PRs for flaky test fixes by @titusfortner in #18463 [dotnet] [bidi] Add Title for browsing context info by @nvborisenko in #18482 New Contributors @jaduichirag"
+      "snippet": "Email verification tests often fail in a confusing way. The browser finishes the signup flow, a message appears somewhere, and the test still cannot prove that it was the message created by this run. A retry then passes, which makes the original problem even harder to understand. In QA automation, I"
+    },
+    {
+      "title": "azzawizahnaesthetik.at: 63. A lacuna: HSTS.",
+      "url": "https://dev.to/qaurlreview/azzawizahnaesthetikat-63-a-lacuna-hsts-4akc",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-12",
+      "snippet": "Todo link interno aberto respondeu, e os crawlers de busca e de respostas de IA podem ler a página inicial. Mas o HSTS não é enviado. Conclusão: Envie Strict-Transport-Security com max-age de pelo menos um ano, para que os navegadores nunca mais tentem http simples. Uma análise automatizada de págin"
+    },
+    {
+      "title": "indianatravelperu.com: 44. The gap: framing.",
+      "url": "https://dev.to/qalaburlreview/indianatravelperucom-44-the-gap-framing-1n68",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-12",
+      "snippet": "Every internal link that was opened answered, and AI answer and search crawlers may read the start page. But other sites can frame the page. What to change: Send frame-ancestors 'self' in the CSP, or X-Frame-Options: SAMEORIGIN, so other sites cannot frame your pages. One automated analysis of publi"
     },
     {
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
@@ -592,38 +640,6 @@
       "snippet": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]"
     },
     {
-      "title": "Test email addresses for developers and QA",
-      "url": "https://dev.to/quickinbox/test-email-addresses-for-developers-and-qa-2dol",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-11",
-      "snippet": "Every app that sends email needs test addresses, and the wrong choice causes real problems: bounced mail that hurts your sender reputation, tests that pass without checking anything, or a QA inbox nobody can find anything in. Here's what to use, and when. The quick answer Kind of test Use Why Unit t"
-    },
-    {
-      "title": "What a website QA audit actually includes (and what it doesn't)",
-      "url": "https://dev.to/milivojqa/what-a-website-qa-audit-actually-includes-and-what-it-doesnt-41n0",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-11",
-      "snippet": "\"Website QA\" can mean almost anything — from a five-minute automated scan to a week of manual testing. That ambiguity makes it hard to know what you are paying for. This post documents exactly what our €149 audit covers, what it deliberately does not, and how to decide whether you need one at all. W"
-    },
-    {
-      "title": "Beyond Test Generation: Making GitHub Copilot a Real Part of Your QE Workflow",
-      "url": "https://dev.to/shubhra_anthony_7fedcc04a/beyond-test-generation-making-github-copilot-a-real-part-of-your-qe-workflow-37bd",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-11",
-      "snippet": "Most of us have asked GitHub Copilot to write a test. It works, until you fix the waits, rename the locators, and watch the next test come out completely different. The problem isn't the prompt. It's that your team's standards live in people's heads, not in the tooling. That's the focus of a free vi"
-    },
-    {
-      "title": "Where to run Appium tests on real Android hardware: Android cloud phones, device farms and local emulators compared",
-      "url": "https://dev.to/ksu9999/where-to-run-appium-tests-on-real-android-hardware-android-cloud-phones-device-farms-and-local-51bj",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-11",
-      "snippet": "Updated December 2026 Appium needs one thing from any Android device: an ADB connection where the UiAutomator2 driver can install its server. Local emulators give you that on your own machine. Device farms like BrowserStack App Automate host the Appium server and real devices, then reset them after "
-    },
-    {
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
       "source": "The Hacker News",
@@ -662,14 +678,6 @@
       "category": "Security",
       "date": "2026-12-11",
       "snippet": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and"
-    },
-    {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change a"
     },
     {
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -718,14 +726,6 @@
       "category": "Security",
       "date": "2026-12-11",
       "snippet": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]"
-    },
-    {
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]"
     },
     {
       "title": "v1.66.0",
