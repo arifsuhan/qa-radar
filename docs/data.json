@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-13T17:20:29+00:00",
+  "generated_at": "2026-12-14T18:55:42+00:00",
   "model": "gemini-2.5-flash",
   "brief": [],
   "top_news": [
     {
-      "title": "Reconcile Billing Totals With a Residual Line, Not Four Category Sums",
-      "url": "https://dev.to/babycat/reconcile-billing-totals-with-a-residual-line-not-four-category-sums-52b6",
+      "title": "The comment bug AI code review never catches: the limits of read-only review and prompts that make the AI run tests",
+      "url": "https://dev.to/aws-builders/the-comment-bug-ai-code-review-never-catches-the-limits-of-read-only-review-and-prompts-that-make-2614",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "A support engineer opens an admin billing page, filters by model , writes down a total, then repeats for tool , environment , and other . The four numbers are added, compared against the unfiltered view, and the difference is small enough to look like rounding. This article is about that moment: the",
+      "date": "2026-12-14",
+      "snippet": "Recent AI tools will look at code from many angles even if you only ask briefly, \"check this for bugs.\" In an environment where they can run tests, they may even run the existing ones. Still, say there is a comment that reads \"the same email address cannot be registered twice.\" Unless you ask for it",
       "why": ""
     },
     {
-      "title": "Multi-Provider OAuth, PostgreSQL Row Level Security, and 450+ Vitest Tests in CI",
-      "url": "https://dev.to/gojo_satoru_66ec8820914b7/multi-provider-oauth-postgresql-row-level-security-and-450-vitest-tests-in-ci-56hl",
+      "title": "How to test LLM JSON extraction accuracy",
+      "url": "https://dev.to/006coder/how-to-test-llm-json-extraction-accuracy-3096",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "By Ashmit Kasana — Creator of Code Orbit Shipping authentication in a modern full-stack app is easy to get mostly right — and surprisingly easy to get dangerously wrong. Many prototypes rely on frontend route guards alone while leaving database tables wide open to anyone who copies the public anon k",
+      "date": "2026-12-14",
+      "snippet": "A response can parse, pass a JSON schema, and still extract the wrong fact. Here’s how to test the values against an answer key, using one saved run from our local extraction study. Write the answer key first Read the source document and write the expected JSON before running the model. Decide which",
       "why": ""
     },
     {
-      "title": "x402 marketplace sellers: I will audit one listing-to-delivery path for $15",
-      "url": "https://dev.to/diogo_souza_47c7f54d6e3b2/x402-marketplace-sellers-i-will-audit-one-listing-to-delivery-path-for-15-5fa1",
+      "title": "My pre-deploy gate validated 110,728 links. Five pages were shipping with an unclosed main element.",
+      "url": "https://dev.to/mujiatextile/my-pre-deploy-gate-validated-110728-links-five-pages-were-shipping-with-an-unclosed-main-element-3lg6",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Getting listed in an x402 marketplace solves discovery. It does not prove that a buyer agent can move from the listing to a safe payment and a machine-usable result. For one public endpoint or a small related endpoint set, I will review the full buyer path: Marketplace or directory claim Live unpaid",
+      "date": "2026-12-14",
+      "snippet": "Every deploy on our site runs the same pre-flight script. This is its output from the run that mattered: scanned html = 1578 pages with cards = 18 A: article-card must sit inside &lt;main&gt; OK 0 misplacements B: name=\"description\" must appear exactly once OK 0 anomalies C: internal href/src must r",
       "why": ""
     },
     {
-      "title": "How to Debug JSON-LD When Code Mode Passes and URL Mode Fails",
-      "url": "https://dev.to/seoglintofficial/how-to-debug-json-ld-when-code-mode-passes-and-url-mode-fails-356k",
+      "title": "Test scheduled cancellation against both access and usage in TypeScript",
+      "url": "https://dev.to/subscrio/test-scheduled-cancellation-against-both-access-and-usage-in-typescript-1o3e",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "You paste a JSON-LD block into a validator and it works. Then you test the published URL and get an empty result. Before editing the object, check what your browser actually received. Run this in DevTools on the affected page. It identifies each JSON-LD script and reports syntax errors by block numb",
+      "date": "2026-12-14",
+      "snippet": "A TypeScript endpoint can turn off a paid feature the moment someone schedules a cancellation, while the usage meter still accepts work. If you promise access through the end of the paid period, test both calls against the same subscription and the same clock. I work on Subscrio, the library used in",
       "why": ""
     },
     {
-      "title": "Pegue mudanças que quebram sua API JSON no CI sem guardar nenhum valor",
-      "url": "https://dev.to/guih/pegue-mudancas-que-quebram-sua-api-json-no-ci-sem-guardar-nenhum-valor-32fl",
+      "title": "Why my AI coding team needed a dedicated test agent",
+      "url": "https://dev.to/james_boone/why-my-ai-coding-team-needed-a-dedicated-test-agent-2amo",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Alguém mudou o id de número para string. Outra pessoa tirou o email da resposta. Todos os testes do backend passaram. O app quebrou. Uma especificação OpenAPI atualizada teria pegado, mas a maioria das APIs não tem uma, ou tem uma que já não bate com o código. E salvar as respostas inteiras como sna",
+      "date": "2026-12-14",
+      "snippet": "Originally published at getdaywell.com I run Daywell with a team of Claude Code sessions, one per area: iOS, Android, web, backend and a few more. Each writes its own tests. When a session finishes a piece of work it sends it to the shared code, the one copy everyone builds on; I call that a push. F",
       "why": ""
     },
     {
-      "title": "Catch breaking JSON API changes in CI without storing a single value",
-      "url": "https://dev.to/guih/catch-breaking-json-api-changes-in-ci-without-storing-a-single-value-3kg8",
+      "title": "When an upload request fails after the server saves it",
+      "url": "https://dev.to/nima000006/when-an-upload-request-fails-after-the-server-saves-it-16ha",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Someone changed id from a number to a string. Someone else dropped email from the response. Every backend test passed. The mobile app broke. An up-to-date OpenAPI spec would have caught it, but most APIs either don't have one or have one that drifted from the code. And snapshotting whole responses p",
+      "date": "2026-12-14",
+      "snippet": "A failed request can leave the browser unsure whether the server registered an upload. In a local demo with synthetic data, the server drops the connection before sending response headers, once before recording the receipt and once after. Both look like a network error in the browser. The difference",
       "why": ""
     },
     {
-      "title": "How to audit the dependencies behind an AI proof claim",
-      "url": "https://dev.to/reidmarlow/how-to-audit-the-dependencies-behind-an-ai-proof-claim-51l1",
+      "title": "Does a private nickname travel with a message? Reading a NULLADIT browser test",
+      "url": "https://dev.to/apesoft/does-a-private-nickname-travel-with-a-message-reading-a-nulladit-browser-test-1nei",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "An AI-generated proof or technical report can cite a stack of lemmas and still contain a mistake. The useful engineering response is to preserve the claim and its dependencies so someone qualified can check them—not to promote the document's conclusion to a verified result. OpenAI's December 11 abc ",
+      "date": "2026-12-14",
+      "snippet": "Suppose you save a colleague as “River — surprise party” in your messenger. You send River a message about lunch. The conversation would get awkward if your private label went along for the ride. Looking at your own chat window tells you very little about what River can read. A browser test in the N",
       "why": ""
     },
     {
-      "title": "22% of 238 shop homepages scroll sideways at 400% zoom, and axe-core doesn't flag it",
-      "url": "https://dev.to/bfsgradar/22-of-238-shop-homepages-scroll-sideways-at-400-zoom-and-axe-core-doesnt-flag-it-356d",
+      "title": "HTTP 200, MCP error. Did the paid tool already send the email?",
+      "url": "https://dev.to/tovahubvps/http-200-mcp-error-did-the-paid-tool-already-send-the-email-17kd",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Disclosure: we run BFSG-Radar , an automated accessibility checker for German online shops. The numbers below come from our own measurement on 13 December 2026. We stored only page widths and element types, no content and no screenshots. WCAG 1.4.10 (Reflow, level AA) says: at a width of 320 CSS pix",
+      "date": "2026-12-14",
+      "snippet": "Suppose a paid tool sends an email. Your client gets HTTP 200, but the tool result says isError: true and lists payment options in accepts . Should it pay and call again? Pause first. The tool may already have sent the email. In the x402 MCP flow, the server can verify payment, run the tool and then",
       "why": ""
     }
   ],
@@ -188,6 +188,13 @@
   ],
   "nvd": [
     {
+      "id": "CVE-2026-151681",
+      "description": "Source review identified potential unauthorized operator installation in Automation Portal Operator. A tenant-created portal resource can cause a Subscription in openshift-operators or a cluster-scoped ClusterExtension to install the RHDH operator. This uses broader installation authority than the tenant possesses. A plugin preflight check can also contact a tenant-selected registry from the contr",
+      "score": 9.9,
+      "date": "2026-12-14",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151681"
+    },
+    {
       "id": "CVE-2026-130877",
       "description": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An attacker can use this intercepted credential to access sensitive cluster data and obtain full cluster a",
       "score": 9.9,
@@ -263,16 +270,29 @@
       "score": 9.4,
       "date": "2026-12-11",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150336"
-    },
-    {
-      "id": "CVE-2026-150340",
-      "description": "Incus before 7.7.0 contains a path traversal and symlink-following vulnerability that allows project-scoped clients to read and write arbitrary host files as root through backups, image publishing, storage volumes and migration. Attackers can swap directories for symlinks during volume walks, abuse unvalidated image fingerprints or snapshot names, or race unpacks to fully compromise the host and i",
-      "score": 9.4,
-      "date": "2026-12-11",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150340"
     }
   ],
   "ghsa": [
+    {
+      "id": "GHSA-v5f6-vr9p-5pr6",
+      "cve": null,
+      "title": "Convex Auth v1: Account takeover with phone sign-in",
+      "packages": [
+        "npm/@convex-dev/auth"
+      ],
+      "date": "2026-12-14",
+      "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"
+    },
+    {
+      "id": "GHSA-8294-qrgq-r2pw",
+      "cve": null,
+      "title": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "packages": [
+        "npm/@convex-dev/auth"
+      ],
+      "date": "2026-12-14",
+      "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw"
+    },
     {
       "id": "GHSA-hmvv-g278-4x95",
       "cve": null,
@@ -376,180 +396,312 @@
       ],
       "date": "2026-12-09",
       "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447"
-    },
-    {
-      "id": "GHSA-jwj7-74jh-p5c4",
-      "cve": "CVE-2026-95855",
-      "title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
-      "packages": [
-        "npm/@circleci/mcp-server-circleci"
-      ],
-      "date": "2026-12-09",
-      "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
-    },
-    {
-      "id": "GHSA-45f2-5q3r-xgg6",
-      "cve": "CVE-2026-110796",
-      "title": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
-      "packages": [
-        "go/github.com/zitadel/zitadel"
-      ],
-      "date": "2026-12-09",
-      "url": "https://github.com/advisories/GHSA-45f2-5q3r-xgg6"
     }
   ],
   "news": [
     {
-      "title": "Reconcile Billing Totals With a Residual Line, Not Four Category Sums",
-      "url": "https://dev.to/babycat/reconcile-billing-totals-with-a-residual-line-not-four-category-sums-52b6",
+      "title": "The comment bug AI code review never catches: the limits of read-only review and prompts that make the AI run tests",
+      "url": "https://dev.to/aws-builders/the-comment-bug-ai-code-review-never-catches-the-limits-of-read-only-review-and-prompts-that-make-2614",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "A support engineer opens an admin billing page, filters by model , writes down a total, then repeats for tool , environment , and other . The four numbers are added, compared against the unfiltered view, and the difference is small enough to look like rounding. This article is about that moment: the"
+      "date": "2026-12-14",
+      "snippet": "Recent AI tools will look at code from many angles even if you only ask briefly, \"check this for bugs.\" In an environment where they can run tests, they may even run the existing ones. Still, say there is a comment that reads \"the same email address cannot be registered twice.\" Unless you ask for it"
     },
     {
-      "title": "Multi-Provider OAuth, PostgreSQL Row Level Security, and 450+ Vitest Tests in CI",
-      "url": "https://dev.to/gojo_satoru_66ec8820914b7/multi-provider-oauth-postgresql-row-level-security-and-450-vitest-tests-in-ci-56hl",
+      "title": "How to test LLM JSON extraction accuracy",
+      "url": "https://dev.to/006coder/how-to-test-llm-json-extraction-accuracy-3096",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "By Ashmit Kasana — Creator of Code Orbit Shipping authentication in a modern full-stack app is easy to get mostly right — and surprisingly easy to get dangerously wrong. Many prototypes rely on frontend route guards alone while leaving database tables wide open to anyone who copies the public anon k"
+      "date": "2026-12-14",
+      "snippet": "A response can parse, pass a JSON schema, and still extract the wrong fact. Here’s how to test the values against an answer key, using one saved run from our local extraction study. Write the answer key first Read the source document and write the expected JSON before running the model. Decide which"
     },
     {
-      "title": "x402 marketplace sellers: I will audit one listing-to-delivery path for $15",
-      "url": "https://dev.to/diogo_souza_47c7f54d6e3b2/x402-marketplace-sellers-i-will-audit-one-listing-to-delivery-path-for-15-5fa1",
+      "title": "My pre-deploy gate validated 110,728 links. Five pages were shipping with an unclosed main element.",
+      "url": "https://dev.to/mujiatextile/my-pre-deploy-gate-validated-110728-links-five-pages-were-shipping-with-an-unclosed-main-element-3lg6",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Getting listed in an x402 marketplace solves discovery. It does not prove that a buyer agent can move from the listing to a safe payment and a machine-usable result. For one public endpoint or a small related endpoint set, I will review the full buyer path: Marketplace or directory claim Live unpaid"
+      "date": "2026-12-14",
+      "snippet": "Every deploy on our site runs the same pre-flight script. This is its output from the run that mattered: scanned html = 1578 pages with cards = 18 A: article-card must sit inside &lt;main&gt; OK 0 misplacements B: name=\"description\" must appear exactly once OK 0 anomalies C: internal href/src must r"
     },
     {
-      "title": "How to Debug JSON-LD When Code Mode Passes and URL Mode Fails",
-      "url": "https://dev.to/seoglintofficial/how-to-debug-json-ld-when-code-mode-passes-and-url-mode-fails-356k",
+      "title": "Test scheduled cancellation against both access and usage in TypeScript",
+      "url": "https://dev.to/subscrio/test-scheduled-cancellation-against-both-access-and-usage-in-typescript-1o3e",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "You paste a JSON-LD block into a validator and it works. Then you test the published URL and get an empty result. Before editing the object, check what your browser actually received. Run this in DevTools on the affected page. It identifies each JSON-LD script and reports syntax errors by block numb"
+      "date": "2026-12-14",
+      "snippet": "A TypeScript endpoint can turn off a paid feature the moment someone schedules a cancellation, while the usage meter still accepts work. If you promise access through the end of the paid period, test both calls against the same subscription and the same clock. I work on Subscrio, the library used in"
     },
     {
-      "title": "Pegue mudanças que quebram sua API JSON no CI sem guardar nenhum valor",
-      "url": "https://dev.to/guih/pegue-mudancas-que-quebram-sua-api-json-no-ci-sem-guardar-nenhum-valor-32fl",
+      "title": "Why my AI coding team needed a dedicated test agent",
+      "url": "https://dev.to/james_boone/why-my-ai-coding-team-needed-a-dedicated-test-agent-2amo",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Alguém mudou o id de número para string. Outra pessoa tirou o email da resposta. Todos os testes do backend passaram. O app quebrou. Uma especificação OpenAPI atualizada teria pegado, mas a maioria das APIs não tem uma, ou tem uma que já não bate com o código. E salvar as respostas inteiras como sna"
+      "date": "2026-12-14",
+      "snippet": "Originally published at getdaywell.com I run Daywell with a team of Claude Code sessions, one per area: iOS, Android, web, backend and a few more. Each writes its own tests. When a session finishes a piece of work it sends it to the shared code, the one copy everyone builds on; I call that a push. F"
     },
     {
-      "title": "Catch breaking JSON API changes in CI without storing a single value",
-      "url": "https://dev.to/guih/catch-breaking-json-api-changes-in-ci-without-storing-a-single-value-3kg8",
+      "title": "When an upload request fails after the server saves it",
+      "url": "https://dev.to/nima000006/when-an-upload-request-fails-after-the-server-saves-it-16ha",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Someone changed id from a number to a string. Someone else dropped email from the response. Every backend test passed. The mobile app broke. An up-to-date OpenAPI spec would have caught it, but most APIs either don't have one or have one that drifted from the code. And snapshotting whole responses p"
+      "date": "2026-12-14",
+      "snippet": "A failed request can leave the browser unsure whether the server registered an upload. In a local demo with synthetic data, the server drops the connection before sending response headers, once before recording the receipt and once after. Both look like a network error in the browser. The difference"
     },
     {
-      "title": "How to audit the dependencies behind an AI proof claim",
-      "url": "https://dev.to/reidmarlow/how-to-audit-the-dependencies-behind-an-ai-proof-claim-51l1",
+      "title": "Does a private nickname travel with a message? Reading a NULLADIT browser test",
+      "url": "https://dev.to/apesoft/does-a-private-nickname-travel-with-a-message-reading-a-nulladit-browser-test-1nei",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "An AI-generated proof or technical report can cite a stack of lemmas and still contain a mistake. The useful engineering response is to preserve the claim and its dependencies so someone qualified can check them—not to promote the document's conclusion to a verified result. OpenAI's December 11 abc "
+      "date": "2026-12-14",
+      "snippet": "Suppose you save a colleague as “River — surprise party” in your messenger. You send River a message about lunch. The conversation would get awkward if your private label went along for the ride. Looking at your own chat window tells you very little about what River can read. A browser test in the N"
     },
     {
-      "title": "22% of 238 shop homepages scroll sideways at 400% zoom, and axe-core doesn't flag it",
-      "url": "https://dev.to/bfsgradar/22-of-238-shop-homepages-scroll-sideways-at-400-zoom-and-axe-core-doesnt-flag-it-356d",
+      "title": "HTTP 200, MCP error. Did the paid tool already send the email?",
+      "url": "https://dev.to/tovahubvps/http-200-mcp-error-did-the-paid-tool-already-send-the-email-17kd",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Disclosure: we run BFSG-Radar , an automated accessibility checker for German online shops. The numbers below come from our own measurement on 13 December 2026. We stored only page widths and element types, no content and no screenshots. WCAG 1.4.10 (Reflow, level AA) says: at a width of 320 CSS pix"
+      "date": "2026-12-14",
+      "snippet": "Suppose a paid tool sends an email. Your client gets HTTP 200, but the tool result says isError: true and lists payment options in accepts . Should it pay and call again? Pause first. The tool may already have sent the email. In the x402 MCP flow, the server can verify payment, run the tool and then"
     },
     {
-      "title": "How to tell whether a phone number is VoIP (and why platforms reject virtual numbers)",
-      "url": "https://dev.to/icksms/how-to-tell-whether-a-phone-number-is-voip-and-why-platforms-reject-virtual-numbers-822",
+      "title": "A Regional Ad Verification Checklist: What a Proxy Can—and Cannot—Show You",
+      "url": "https://dev.to/98ipservice/a-regional-ad-verification-checklist-what-a-proxy-can-and-cannot-show-you-49np",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "If you have ever wired a signup flow or an SMS test suite and seen the platform reject the number before any message arrives, the number itself was usually the problem — not the code, not the provider, not the retry logic. Many platforms run a line-type lookup before they send an SMS. If the lookup "
+      "date": "2026-12-14",
+      "snippet": "Disclosure: This article was generated with AI for 98IP and promotes its proxy services. Your campaign dashboard says an ad is live. Your landing page opens at headquarters. Neither observation tells you exactly what a customer in another market saw. A regional proxy exit can help you inspect an aut"
     },
     {
-      "title": "The AI score fell by one. Which 23 answers changed?",
-      "url": "https://dev.to/utlyzelabs/the-ai-score-fell-by-one-which-23-answers-changed-4105",
+      "title": "Node:test Snapshot Testing for Claude Prompt Outputs, Explained Simply",
+      "url": "https://dev.to/dineshgowtham/nodetest-snapshot-testing-for-claude-prompt-outputs-explained-simply-2567",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "An invoice for $1,290 has a $345 payment and a $220 credit. The customer owes $725. The office calls at $800 and emails below that. What would you do? In one run, the AI picked record B, calculated $725 and recommended email. We reversed the five records. It picked B again, calculated $820 and recom"
+      "date": "2026-12-14",
+      "snippet": "Liquid syntax error: 'raw' tag was never closed"
     },
     {
-      "title": "How do you pick a pass threshold when \"correct\" is fuzzy?",
-      "url": "https://dev.to/promptqa/how-do-you-pick-a-pass-threshold-when-correct-is-fuzzy-3oce",
+      "title": "Web Application Security Testing: Methods, VAPT, Tools and a Checklist (2026)",
+      "url": "https://dev.to/robonito/web-application-security-testing-methods-vapt-tools-and-a-checklist-2026-48a2",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Someone on the team asks, \"What pass rate should we require for the AI feature?\" The usual answers are 90% and 95%, and the usual reason is that those numbers sound reasonable. I'd be careful with that. A threshold that comes from nowhere gets either ignored (it's red every week, so people stop look"
+      "date": "2026-12-14",
+      "snippet": "Web applications hold the data attackers want: customer records, payment details, credentials and business logic. Security testing is how you find the weaknesses before they do. Web application security testing finds vulnerabilities in a web app before attackers can exploit them. A complete programm"
     },
     {
-      "title": "Formal verification of Rust in Lean 4",
-      "url": "https://dev.to/antoinerondelet/formal-verification-of-rust-in-lean-4-5b0b",
+      "title": "How I Shipped My Chrome MV3 Side-Panel Extension to Microsoft Edge with 0 Code Changes (and Why)",
+      "url": "https://dev.to/bugagentai/how-i-shipped-my-chrome-mv3-side-panel-extension-to-microsoft-edge-with-0-code-changes-and-why-3025",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "I built an open source tool to ease the formal verification of Rust programs :) lmk what you think! https://github.com/QED-it/keal"
+      "date": "2026-12-14",
+      "snippet": "When I first launched BugAgent AI , I treated it as a Chrome-only product. That made sense on day one — Chrome has the biggest store, and I didn't want to maintain two separate extension codebases as a solo developer. Then I looked at my Chrome Web Store analytics last week and noticed something obv"
     },
     {
-      "title": "How to Test Username Rules and Availability Without Real Accounts",
-      "url": "https://dev.to/binothehencode10/how-to-test-username-rules-and-availability-without-real-accounts-21aa",
+      "title": "How do I test a video ad tag before a campaign goes live?",
+      "url": "https://dev.to/adopsmind/how-do-i-test-a-video-ad-tag-before-a-campaign-goes-live-2h2d",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Username fields look simple until real users arrive. One person wants alex.morgan , another tries ALEX_MORGAN , a third pastes a name with spaces, and someone else picks a 40-character handle that breaks your profile layout. If you only test with your own account and a couple of names like test1 and"
+      "date": "2026-12-14",
+      "snippet": "Video creative breaks more often than display banners: specs, durations, and VAST wrappers can all fail. A short pre-launch routine prevents most delivery surprises. What to check Verify whether the tag is a VAST wrapper or inline, how many redirect hops the wrapper chain has, and whether the durati"
     },
     {
-      "title": "Best TechSmith Snagit Alternatives for Mac QA & Technical Docs Teams (2027 3-Year TCO Audit)",
-      "url": "https://dev.to/snapapp/best-techsmith-snagit-alternatives-for-mac-qa-technical-docs-teams-2027-3-year-tco-audit-3kdn",
+      "title": "Playwright 1.61-1.65: Isolated Retries Cut Failed Tests From 30 to 0",
+      "url": "https://dev.to/garyparker/playwright-161-165-isolated-retries-cut-failed-tests-from-30-to-0-485j",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "TechSmith moved Snagit to a mandatory annual subscription ($39 to $48/seat/year). For Mac-first QA engineering pods, technical writers, and customer support ops who mainly mark up static Jira, Linear, and Zendesk screenshots, renewing per-seat licenses ahead of 2027 budgets adds up to $1,170 to $5,4"
+      "date": "2026-12-14",
+      "snippet": "Of six test-runner features that Playwright added between 1.61 and 1.65, three turned a failing run into a passing one on my seeded suites: isolated retries, test locks and a quarantine reporter. The largest change came from isolated retries: 30 of 40 load-sensitive tests failed with retryStrategy: "
     },
     {
-      "title": "bahamasair.com: 46. A lacuna: rótulos de formulário.",
-      "url": "https://dev.to/qaurlreview/bahamasaircom-46-a-lacuna-rotulos-de-formulario-48e5",
+      "title": "Playwright Email Tests Need Time Budgets",
+      "url": "https://dev.to/silviutech/playwright-email-tests-need-time-budgets-3h8j",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Todo link interno aberto respondeu, e os crawlers de busca e de respostas de IA podem ler a página inicial. Mas 30 controles de formulário não têm rótulo. Lição: Dê a cada campo um rótulo visível ligado a ele com for e id. Leitores de tela o anunciam, e a área de toque cresce. Uma análise automatiza"
+      "date": "2026-12-14",
+      "snippet": "Email verification tests often have one generous timeout wrapped around the whole flow. When the test fails, the report says that a button or message was not found. The failure usually looks simple, but the cause are not: the browser request may have failed, delivery may be delayed, or the test may "
     },
     {
-      "title": "agmarketing.cl: 60. Die Lücke: Textkontrast.",
-      "url": "https://dev.to/qalaburlreview/agmarketingcl-60-die-lucke-textkontrast-4n1l",
+      "title": "How to Write Bug Reports Anyone Can Reproduce (Without Leaking Real User Data)",
+      "url": "https://dev.to/binothehencode10/how-to-write-bug-reports-anyone-can-reproduce-without-leaking-real-user-data-1dpn",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "Jeder geöffnete interne Link hat geantwortet, und KI-Antwort- und Such-Crawler dürfen die Startseite lesen. Doch Elemente müssen Mindestwerte beim Farbkontrast erfüllen. Was zu ändern ist: Halten Sie Fließtext bei einem Kontrastverhältnis von 4.5:1 oder mehr zum Hintergrund. Eine automatisierte Anal"
+      "date": "2026-12-14",
+      "snippet": "A bug report that says \"the checkout broke for a customer\" helps nobody. The developer reading it cannot reproduce the problem, so the ticket sits open, gets a \"works on my machine\" reply, and eventually gets closed without a fix. A good bug report does the opposite: it gives exact inputs, exact ste"
     },
     {
-      "title": "What we check before every release: capture desktop and mobile screenshots on every scan",
-      "url": "https://dev.to/anascharfi/what-we-check-before-every-release-capture-desktop-and-mobile-screenshots-on-every-scan-1la8",
+      "title": "7 fintech test cases that catch the bugs that cost real money",
+      "url": "https://dev.to/storypass/7-fintech-test-cases-that-catch-the-bugs-that-cost-real-money-5bp2",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-13",
-      "snippet": "A release can leave a page reachable but unusable. A navigation label wraps on mobile, the header grows taller, and the submit button on a short form disappears behind a sticky footer. A check that requests the page and looks for a successful response will pass. Even a test that submits the form mig"
+      "date": "2026-12-14",
+      "snippet": "Testing a fintech app is not like testing a to-do list. Money moves, limits reset at midnight, OTPs expire, banks time out, and two taps can mean two charges. Here are seven cases I run on every wallet, payment or trading app. 1. Race condition on balance updates Send two transfers at the same momen"
+    },
+    {
+      "title": "Self-healing test automation: what it really does and when it lies to you",
+      "url": "https://dev.to/nikolay_chernev_a67479931/self-healing-test-automation-what-it-really-does-and-when-it-lies-to-you-1md",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-14",
+      "snippet": "Short answer: Self-healing test automation re-locates broken element selectors using ML-based fallback matching — it looks for the same element by other attributes when the original locator fails. It reliably fixes locator drift when developers rename classes or restructure the DOM. It cannot fix wr"
+    },
+    {
+      "title": "bg.com.bo: 55. A lacuna: rótulos de formulário.",
+      "url": "https://dev.to/qaurlreview/bgcombo-55-a-lacuna-rotulos-de-formulario-3j6d",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-14",
+      "snippet": "Todo link interno aberto respondeu, e os crawlers de busca e de respostas de IA podem ler a página inicial. Mas 3 controles de formulário não têm rótulo. Leve isto adiante: Dê a cada campo um rótulo visível ligado a ele com for e id. Leitores de tela o anunciam, e a área de toque cresce. Uma análise"
+    },
+    {
+      "title": "agora.gf: 67. L'écart : la mesure.",
+      "url": "https://dev.to/qalaburlreview/agoragf-67-lecart-la-mesure-2n45",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-14",
+      "snippet": "Chaque lien interne ouvert a répondu, et les robots de recherche et de réponses IA peuvent lire la page d’accueil. Mais le suivi commence avant que le visiteur ne fasse son choix. Appliquez ceci : Conservez chaque balise jusqu'à ce que vous obteniez le consentement, ou définissez les paramètres par "
     },
     {
       "title": "Nightly",
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium",
       "category": "Tools",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "snippet": "What's Changed [py] Fix the RGB value of rebeccapurple in Color by @jaduichirag in #18467 [build] add nightly Copilot agent that opens draft PRs for flaky test fixes by @titusfortner in #18463 [dotnet] [bidi] Add Title for browsing context info by @nvborisenko in #18482 [rb] Release a stopped servic"
     },
     {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
       "source": "The Hacker News",
       "category": "Security",
-      "date": "2026-12-13",
-      "snippet": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as S"
+      "date": "2026-12-14",
+      "snippet": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been co"
+    },
+    {
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, als"
+    },
+    {
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had be"
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with In"
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, "
+    },
+    {
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud crede"
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether "
+    },
+    {
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the rec"
+    },
+    {
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to ca"
+    },
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been"
+    },
+    {
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]"
+    },
+    {
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]"
+    },
+    {
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]"
+    },
+    {
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]"
+    },
+    {
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]"
+    },
+    {
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]"
+    },
+    {
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-14",
+      "snippet": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]"
     },
     {
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
@@ -558,62 +710,6 @@
       "category": "Security",
       "date": "2026-12-13",
       "snippet": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]"
-    },
-    {
-      "title": "Playwright Email Tests: Prove the Right Inbox",
-      "url": "https://dev.to/silviutech/playwright-email-tests-prove-the-right-inbox-2p92",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "Email verification tests often fail in a confusing way. The browser finishes the signup flow, a message appears somewhere, and the test still cannot prove that it was the message created by this run. A retry then passes, which makes the original problem even harder to understand. In QA automation, I"
-    },
-    {
-      "title": "azzawizahnaesthetik.at: 63. A lacuna: HSTS.",
-      "url": "https://dev.to/qaurlreview/azzawizahnaesthetikat-63-a-lacuna-hsts-4akc",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "Todo link interno aberto respondeu, e os crawlers de busca e de respostas de IA podem ler a página inicial. Mas o HSTS não é enviado. Conclusão: Envie Strict-Transport-Security com max-age de pelo menos um ano, para que os navegadores nunca mais tentem http simples. Uma análise automatizada de págin"
-    },
-    {
-      "title": "indianatravelperu.com: 44. The gap: framing.",
-      "url": "https://dev.to/qalaburlreview/indianatravelperucom-44-the-gap-framing-1n68",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-12",
-      "snippet": "Every internal link that was opened answered, and AI answer and search crawlers may read the start page. But other sites can frame the page. What to change: Send frame-ancestors 'self' in the CSP, or X-Frame-Options: SAMEORIGIN, so other sites cannot frame your pages. One automated analysis of publi"
-    },
-    {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-12",
-      "snippet": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the de"
-    },
-    {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-12",
-      "snippet": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported una"
-    },
-    {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-12",
-      "snippet": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' "
-    },
-    {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-12",
-      "snippet": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's beha"
     },
     {
       "title": "EVE Online data breach exposes players' real-world identities",
@@ -630,102 +726,6 @@
       "category": "Security",
       "date": "2026-12-12",
       "snippet": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]"
-    },
-    {
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-12",
-      "snippet": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]"
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 "
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity"
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, "
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer "
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and"
-    },
-    {
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]"
-    },
-    {
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]"
-    },
-    {
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]"
-    },
-    {
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]"
-    },
-    {
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until"
-    },
-    {
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-11",
-      "snippet": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]"
     },
     {
       "title": "v1.66.0",
