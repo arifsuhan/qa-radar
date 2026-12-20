@@ -1,0 +1,748 @@
+{
+  "generated_at": "2026-12-20T09:12:23+00:00",
+  "model": "gemini-2.5-flash",
+  "brief": [],
+  "top_news": [
+    {
+      "title": "I cut 30 policies down to 3. How much did that save on model calls?",
+      "url": "https://dev.to/wangguode/i-cut-30-policies-down-to-3-how-much-did-that-save-on-model-calls-3ai7",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "I nearly credited retrieval with a 151× cost difference. Then I noticed I'd changed the model, too. I wrote 30 synthetic company policies in Chinese. Four held the answers I wanted. The other 26 were full of plausible distractions: travel allowances, reimbursement deadlines and version numbers. For ",
+      "why": ""
+    },
+    {
+      "title": "Our fetch helper's 10 second timeout stops at the headers, a 500 loses its message, and a failure can take 33 seconds to show",
+      "url": "https://dev.to/daniel_pertu/our-fetch-helpers-10-second-timeout-stops-at-the-headers-a-500-loses-its-message-and-a-failure-39om",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "CogniPrep's browser code reaches its own API through one small file with fetchWithTimeout , a private retry wrapper and fetchJson . I have written about a related corner of it before (the retry and why a primary key makes it safe). This time I stopped reading it and ran it, with the real file copied",
+      "why": ""
+    },
+    {
+      "title": "Our sign-up form stopped asking for a name, so the stored name is an email's local part, and two greeters disagree about it",
+      "url": "https://dev.to/daniel_pertu/our-sign-up-form-stopped-asking-for-a-name-so-the-stored-name-is-an-emails-local-part-and-two-2phd",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "CogniPrep's sign-up form has two fields, email and password (choose \"Continue with Email\" to see them). There is no name field. That was a deliberate cut to get people into their first game faster, and the sign-up action carries a comment about what it left behind: The form asks for no name, to keep",
+      "why": ""
+    },
+    {
+      "title": "Looking for 12+ Beta Testers for My Free Android PDF App — UltraPixel PDF",
+      "url": "https://dev.to/soshiant/looking-for-12-beta-testers-for-my-free-android-pdf-app-ultrapixel-pdf-2pdj",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "Hi DEV! I'm an indie developer from Brussels, and I just opened the closed beta of my Android app, UltraPixel PDF: Editor &amp; Tools. Instead of installing a separate app for every PDF task, it puts 33+ tools in one place: Merge, split, compress, rotate and sign PDFs Edit PDFs, insert images, remov",
+      "why": ""
+    },
+    {
+      "title": "A stuck tool loop kept its dispatch slot 300 seconds past the deadline",
+      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-stuck-tool-loop-kept-its-dispatch-slot-300-seconds-past-the-deadline-gg5",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "Our wake engine gives a running model a 30-minute soft deadline. Past that deadline it may keep going only while its output still grows; a run cut for silence gets a ledger row saying which bound fired. This week we replayed seven days of cut-wake streams and found a short loop that sat past the dea",
+      "why": ""
+    },
+    {
+      "title": "Playwright: page.evaluate vs $eval vs locator.evaluate",
+      "url": "https://dev.to/codekru/playwright-pageevaluate-vs-eval-vs-locatorevaluate-c7j",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "Playwright has three calls that run JavaScript inside the page: page.evaluate() , page.$eval() and locator.evaluate() . They look alike, but they behave differently when an element is missing, late or matched twice. Those are the cases that make tests flaky. The short version: Use page.evaluate() wh",
+      "why": ""
+    },
+    {
+      "title": "Test the Model Editor Mapping, Not Server Access",
+      "url": "https://dev.to/tariqhassan494/test-the-model-editor-mapping-not-server-access-4j91",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "A model editor test that asserts “this member can use this model” is testing a decision the editor does not make. The editor maps two authorization lists and an enabled flag into UI state. That mapping is useful to test, but it is not the server's access-control result. The relevant source says the ",
+      "why": ""
+    },
+    {
+      "title": "Threat-Model Email Fixtures in OAuth CI",
+      "url": "https://dev.to/sophiax99/threat-model-email-fixtures-in-oauth-ci-2mhm",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "OAuth email fixtures are convenient, but they also sit inside a trust boundary. A test that creates a temporary mailbox, follows an OAuth redirect, and clicks a verification link is exercising several security assumptions at once. If those assumptions are not explicit, a green CI run can hide a fixt",
+      "why": ""
+    }
+  ],
+  "kev": [
+    {
+      "id": "CVE-2026-152070",
+      "title": "Acronis Backup Improper Authorization Vulnerability",
+      "product": "Acronis Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "id": "CVE-2026-152079",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "product": "Acronis Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+      "id": "CVE-2026-146888",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    },
+    {
+      "id": "CVE-2026-146879",
+      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+    },
+    {
+      "id": "CVE-2026-146868",
+      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "product": "Mitel MiCollab and MiVoice",
+      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+    },
+    {
+      "id": "CVE-2026-146859",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    },
+    {
+      "id": "CVE-2026-146857",
+      "title": "Mitel MiCollab SQL Injection Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+    },
+    {
+      "id": "CVE-2026-155117",
+      "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+    },
+    {
+      "id": "CVE-2026-155111",
+      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+    },
+    {
+      "id": "CVE-2026-155112",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+    },
+    {
+      "id": "CVE-2026-151754",
+      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "product": "Barracuda Networks Email Security Gateway (ESG)",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "date": "2026-12-17",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+      "id": "CVE-2026-154269",
+      "title": "Drupal Core Missing Authorization Vulnerability",
+      "product": "Drupal Core",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "date": "2026-12-17",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    }
+  ],
+  "nvd": [
+    {
+      "id": "CVE-2026-154329",
+      "description": "A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using its own cluster-wide privileges without verifying that the creator is authorized: it binds the cluster-wide metadata-reader ClusterRole (get, ",
+      "score": 9.9,
+      "date": "2026-12-16",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329"
+    },
+    {
+      "id": "CVE-2026-154632",
+      "description": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration. Other audit paths involve restore ServiceAccounts with Secret and Pod-exec permissions, backup references and workload i",
+      "score": 9.9,
+      "date": "2026-12-16",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632"
+    },
+    {
+      "id": "CVE-2026-152749",
+      "description": "A privilege escalation flaw was found in the Security Profiles Operator (SPO) when installed through Operator Lifecycle Manager v0 (OLMv0) on clusters where OLMv0 role aggregation is enabled. Through the role-aggregation behavior described in CVE-2026-133354, a user holding namespace-scoped edit or admin permissions inherits write access to SPO custom resources that was never explicitly granted to",
+      "score": 9.9,
+      "date": "2026-12-15",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152749"
+    },
+    {
+      "id": "CVE-2026-127430",
+      "description": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise Service Delivery Platform.  While the vulnerability is in Service Delivery Platform, attacks may signifi",
+      "score": 9.9,
+      "date": "2026-12-15",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
+    },
+    {
+      "id": "CVE-2026-127470",
+      "description": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Forms.  While the vulnerability is in Oracle Forms, attacks may significantly impact additional produ",
+      "score": 9.9,
+      "date": "2026-12-15",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
+    },
+    {
+      "id": "CVE-2026-127506",
+      "description": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text.  While the vulnerability is in Oracle Text, attacks may significantly impact additi",
+      "score": 9.9,
+      "date": "2026-12-15",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
+    },
+    {
+      "id": "CVE-2026-127583",
+      "description": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation Manager.  While the vulnerability is in Oracle Hyperion Calculation Manager, attacks may significantly impac",
+      "score": 9.9,
+      "date": "2026-12-15",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
+    },
+    {
+      "id": "CVE-2026-128891",
+      "description": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded '%s' placeholder.",
+      "score": 9.8,
+      "date": "2026-12-18",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891"
+    },
+    {
+      "id": "CVE-2026-125148",
+      "description": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+      "score": 9.8,
+      "date": "2026-12-17",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148"
+    },
+    {
+      "id": "CVE-2026-127434",
+      "description": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via SOAP to compromise Oracle Business Process Management Suite.  While the vulnerability is in Oracle Business Process",
+      "score": 9.6,
+      "date": "2026-12-15",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434"
+    },
+    {
+      "id": "CVE-2026-133146",
+      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gai",
+      "score": 9.5,
+      "date": "2026-12-17",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
+    {
+      "id": "CVE-2026-155295",
+      "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
+      "score": 9.3,
+      "date": "2026-12-18",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295"
+    }
+  ],
+  "ghsa": [
+    {
+      "id": "GHSA-x786-6gw9-p85p",
+      "cve": "CVE-2026-143945",
+      "title": "Node.js: V8's JSON parser has a use-after-free",
+      "packages": [
+        "npm/node"
+      ],
+      "date": "2026-12-17",
+      "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p"
+    },
+    {
+      "id": "GHSA-qc22-rmgc-vg94",
+      "cve": "CVE-2026-133968",
+      "title": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+      "packages": [
+        "pip/monailabel"
+      ],
+      "date": "2026-12-16",
+      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
+    },
+    {
+      "id": "GHSA-p4f5-76q4-ffq7",
+      "cve": "CVE-2026-140097",
+      "title": "Vite: Network-exposed development server permits remote code execution",
+      "packages": [
+        "npm/vite",
+        "npm/vite-plus"
+      ],
+      "date": "2026-12-16",
+      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
+    },
+    {
+      "id": "GHSA-v5f6-vr9p-5pr6",
+      "cve": null,
+      "title": "Convex Auth v1: Account takeover with phone sign-in",
+      "packages": [
+        "npm/@convex-dev/auth"
+      ],
+      "date": "2026-12-14",
+      "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"
+    },
+    {
+      "id": "GHSA-8294-qrgq-r2pw",
+      "cve": null,
+      "title": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "packages": [
+        "npm/@convex-dev/auth"
+      ],
+      "date": "2026-12-14",
+      "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw"
+    },
+    {
+      "id": "GHSA-hmvv-g278-4x95",
+      "cve": null,
+      "title": "Convex-dev/auth: Account takeover via verification-code brute force",
+      "packages": [
+        "npm/@convex-dev/auth"
+      ],
+      "date": "2026-12-12",
+      "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95"
+    },
+    {
+      "id": "GHSA-xgmw-vgg5-rr4v",
+      "cve": null,
+      "title": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+      "packages": [
+        "nuget/Microsoft.NETCore.App.Runtime.win-arm64",
+        "nuget/Microsoft.NETCore.App.Runtime.win-x64",
+        "nuget/Microsoft.NETCore.App.Runtime.win-x86"
+      ],
+      "date": "2026-12-11",
+      "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"
+    },
+    {
+      "id": "GHSA-4jrm-58g5-fxfv",
+      "cve": "CVE-2026-135352",
+      "title": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
+      "packages": [
+        "nuget/microsoft.native.quic.msquic.openssl",
+        "nuget/microsoft.native.quic.msquic.schannel"
+      ],
+      "date": "2026-12-11",
+      "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv"
+    },
+    {
+      "id": "GHSA-xv5j-cwgj-22r4",
+      "cve": "CVE-2026-95858",
+      "title": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+      "packages": [
+        "npm/@circleci/mcp-server-circleci"
+      ],
+      "date": "2026-12-11",
+      "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
+    },
+    {
+      "id": "GHSA-r7g8-78wq-m666",
+      "cve": "CVE-2026-63631",
+      "title": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+      "packages": [
+        "go/github.com/kubeflow/hub"
+      ],
+      "date": "2026-12-11",
+      "url": "https://github.com/advisories/GHSA-r7g8-78wq-m666"
+    },
+    {
+      "id": "GHSA-c84m-p8px-4wpx",
+      "cve": "CVE-2026-77402",
+      "title": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+      "packages": [
+        "composer/spiral/framework",
+        "composer/spiral/session"
+      ],
+      "date": "2026-12-11",
+      "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx"
+    },
+    {
+      "id": "GHSA-xx8h-gw9m-m95p",
+      "cve": "CVE-2026-77624",
+      "title": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+      "packages": [
+        "go/github.com/akuity/kargo"
+      ],
+      "date": "2026-12-11",
+      "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p"
+    }
+  ],
+  "news": [
+    {
+      "title": "I cut 30 policies down to 3. How much did that save on model calls?",
+      "url": "https://dev.to/wangguode/i-cut-30-policies-down-to-3-how-much-did-that-save-on-model-calls-3ai7",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "I nearly credited retrieval with a 151× cost difference. Then I noticed I'd changed the model, too. I wrote 30 synthetic company policies in Chinese. Four held the answers I wanted. The other 26 were full of plausible distractions: travel allowances, reimbursement deadlines and version numbers. For "
+    },
+    {
+      "title": "Our fetch helper's 10 second timeout stops at the headers, a 500 loses its message, and a failure can take 33 seconds to show",
+      "url": "https://dev.to/daniel_pertu/our-fetch-helpers-10-second-timeout-stops-at-the-headers-a-500-loses-its-message-and-a-failure-39om",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "CogniPrep's browser code reaches its own API through one small file with fetchWithTimeout , a private retry wrapper and fetchJson . I have written about a related corner of it before (the retry and why a primary key makes it safe). This time I stopped reading it and ran it, with the real file copied"
+    },
+    {
+      "title": "Our sign-up form stopped asking for a name, so the stored name is an email's local part, and two greeters disagree about it",
+      "url": "https://dev.to/daniel_pertu/our-sign-up-form-stopped-asking-for-a-name-so-the-stored-name-is-an-emails-local-part-and-two-2phd",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "CogniPrep's sign-up form has two fields, email and password (choose \"Continue with Email\" to see them). There is no name field. That was a deliberate cut to get people into their first game faster, and the sign-up action carries a comment about what it left behind: The form asks for no name, to keep"
+    },
+    {
+      "title": "Looking for 12+ Beta Testers for My Free Android PDF App — UltraPixel PDF",
+      "url": "https://dev.to/soshiant/looking-for-12-beta-testers-for-my-free-android-pdf-app-ultrapixel-pdf-2pdj",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "Hi DEV! I'm an indie developer from Brussels, and I just opened the closed beta of my Android app, UltraPixel PDF: Editor &amp; Tools. Instead of installing a separate app for every PDF task, it puts 33+ tools in one place: Merge, split, compress, rotate and sign PDFs Edit PDFs, insert images, remov"
+    },
+    {
+      "title": "A stuck tool loop kept its dispatch slot 300 seconds past the deadline",
+      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-stuck-tool-loop-kept-its-dispatch-slot-300-seconds-past-the-deadline-gg5",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "Our wake engine gives a running model a 30-minute soft deadline. Past that deadline it may keep going only while its output still grows; a run cut for silence gets a ledger row saying which bound fired. This week we replayed seven days of cut-wake streams and found a short loop that sat past the dea"
+    },
+    {
+      "title": "Playwright: page.evaluate vs $eval vs locator.evaluate",
+      "url": "https://dev.to/codekru/playwright-pageevaluate-vs-eval-vs-locatorevaluate-c7j",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "Playwright has three calls that run JavaScript inside the page: page.evaluate() , page.$eval() and locator.evaluate() . They look alike, but they behave differently when an element is missing, late or matched twice. Those are the cases that make tests flaky. The short version: Use page.evaluate() wh"
+    },
+    {
+      "title": "Test the Model Editor Mapping, Not Server Access",
+      "url": "https://dev.to/tariqhassan494/test-the-model-editor-mapping-not-server-access-4j91",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "A model editor test that asserts “this member can use this model” is testing a decision the editor does not make. The editor maps two authorization lists and an enabled flag into UI state. That mapping is useful to test, but it is not the server's access-control result. The relevant source says the "
+    },
+    {
+      "title": "Threat-Model Email Fixtures in OAuth CI",
+      "url": "https://dev.to/sophiax99/threat-model-email-fixtures-in-oauth-ci-2mhm",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "OAuth email fixtures are convenient, but they also sit inside a trust boundary. A test that creates a temporary mailbox, follows an OAuth redirect, and clicks a verification link is exercising several security assumptions at once. If those assumptions are not explicit, a green CI run can hide a fixt"
+    },
+    {
+      "title": "1,000 Open MIT AI-Agent Evaluation Cases Across 10 Production Surfaces (Direct JSONL + Browser Diff Tool)",
+      "url": "https://dev.to/weio/1000-open-mit-ai-agent-evaluation-cases-across-10-production-surfaces-direct-jsonl-browser-diff-17kj",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "Shipping AI agents into production breaks in predictable places: malformed MCP tool schemas, unsafe SQL queries missing tenant filters, hallucinated RAG citations, and unguarded code-review suggestions. To make baseline regression testing fast and zero-friction, we compiled 10 synthetic MIT-licensed"
+    },
+    {
+      "title": "I unit-tested my Amazon FBA fee calculator against Amazon's own 16 examples. One disagreed.",
+      "url": "https://dev.to/aisellerlab/i-unit-tested-my-amazon-fba-fee-calculator-against-amazons-own-16-examples-one-disagreed-349l",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "Amazon changes its US FBA fulfillment fees on January 15, 2027. I wanted a calculator that shows a seller's 2026 fee next to the 2027 fee, and I didn't want to trust my own reading of the rate card. Fee tables are easy to get subtly wrong: one off-by-one in a weight band and every item in that band "
+    },
+    {
+      "title": "A Practical 5-Point QA Checklist for Indie Game Localization Strings",
+      "url": "https://dev.to/klprism/a-practical-5-point-qa-checklist-for-indie-game-localization-strings-4788",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-20",
+      "snippet": "Translating indie game text is rarely the hard part. The painful bugs happen after translation—when a single missing {player_name} , an unclosed [color] tag, or a stray space crashes a dialogue box two hours before release. Here is the 5-point QA checklist we use when checking JSON , CSV , XML , PO "
+    },
+    {
+      "title": "Nightly",
+      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
+      "source": "Selenium",
+      "category": "Tools",
+      "date": "2026-12-20",
+      "snippet": "What's Changed [py] Fix the RGB value of rebeccapurple in Color by @jaduichirag in #18467 [build] add nightly Copilot agent that opens draft PRs for flaky test fixes by @titusfortner in #18463 [dotnet] [bidi] Add Title for browsing context info by @nvborisenko in #18482 [rb] Release a stopped servic"
+    },
+    {
+      "title": "API Testing Trello with Postman",
+      "url": "https://dev.to/hassanelsayed30/chaining-27-trello-api-requests-in-postman-planning-variables-and-78-tests-3nj5",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Introduction After testing the Reqres API, I wanted a harder API project: one where every request depends on the one before it. I chose the Trello REST API and built a Postman collection of 27 requests and 78 automated tests . The collection, the test plan, and a README are in my repository: https:/"
+    },
+    {
+      "title": "What we check before every release: monitor many client sites from one workspace with team seats",
+      "url": "https://dev.to/anascharfi/what-we-check-before-every-release-monitor-many-client-sites-from-one-workspace-with-team-seats-2coa",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "A release can pass its build checks and still leave a client with a broken page. An open tab may keep working because the browser already has the JavaScript it needs. A visitor who follows a bookmark after deployment gets a fresh page that asks for a script the host no longer serves. The release das"
+    },
+    {
+      "title": "I built AuditDeck: a real-browser website auditor that proves every finding",
+      "url": "https://dev.to/mashhood2019/i-built-auditdeck-a-real-browser-website-auditor-that-proves-every-finding-1om2",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Hi, I am Mashhood Ali, an independent AI evaluation and QA specialist. I built AuditDeck because most website checkers give a score and generic warnings, but few show evidence. What AuditDeck does Paste a URL and AuditDeck opens it in real Chromium — desktop 1440x900 and mobile 390x844 — then report"
+    },
+    {
+      "title": "Pact vs API E2E: Each Caught 8 of 10 Breaking Changes",
+      "url": "https://dev.to/garyparker/pact-vs-api-e2e-each-caught-8-of-10-breaking-changes-4alk",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "A Pact contract and an API e2e suite each caught 8 of 10 breaking changes to one provider, and they missed different ones. 6 changes failed both suites, 2 failed only Pact, 2 failed only the e2e suite, and neither suite failed on the 1 safe change I added as a control. The usual argument is that con"
+    },
+    {
+      "title": "Lorem Ipsum Shipped to Production: Finding Placeholder Text Your AI Builder Left Behind",
+      "url": "https://dev.to/riona_he_211b12cf8ae69e74/lorem-ipsum-shipped-to-production-finding-placeholder-text-your-ai-builder-left-behind-2k4j",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Disclosure: I work on VibUI , a paid library of website prompts. The prompt in this post is my own, written for this article, not copied from the library. You build a landing page for a friend's pottery workshop with an AI builder. It looks finished: nice hero, three feature cards, a testimonial row"
+    },
+    {
+      "title": "We reviewed 484 AI-built apps — here are the 5 boring things that broke live",
+      "url": "https://dev.to/baekon/we-reviewed-484-ai-built-apps-here-are-the-5-boring-things-that-broke-live-gkb",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "I run cheotseon.com/en, a public showcase for things people build with AI tools — apps, sites, games, tools, writing. Every entry is submitted by its maker, reviewed against a short public checklist before it goes live, and then stays browsable with its live link. As of December 19, 2026, 484 review"
+    },
+    {
+      "title": "How to Test a Restaurant POS Before a Live Shift",
+      "url": "https://dev.to/raktim_ranjit_a91828943ca/how-to-test-a-restaurant-pos-before-a-live-shift-16le",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "A green login screen is not a launch test. A restaurant POS needs to work through the awkward moments of service: a changed order, a busy kitchen, a dropped connection and an end-of-day reconciliation. Here is a small, repeatable test plan for a staging setup. 1. Use realistic sample data Create a f"
+    },
+    {
+      "title": "Five launch bugs that pass a 1280px review — and the 30-second test for each",
+      "url": "https://dev.to/baekon/five-launch-bugs-that-pass-a-1280px-review-and-the-30-second-test-for-each-i26",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Open your site on a laptop at 1280px and it looks done. Open the same link on a phone and the pricing table drags the page sideways. Submit the contact form and it says \"Thanks\" while nothing arrives. Share the link on X and the preview still reads \"Vite + React\". The gap between \"looks finished\" an"
+    },
+    {
+      "title": "Visual Regression Testing vs Visual History: One Answers “Did It Break?”, the Other Answers “What Happened?”",
+      "url": "https://dev.to/webmoment/visual-regression-testing-vs-visual-history-one-answers-did-it-break-the-other-answers-what-43ol",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Visual regression testing answers one question: did this page break since the last time we looked? It does that job well. Pixel diffs in CI catch unintended layout shifts, broken embeds, and the accidental deletion of a hero section before a release ships. But the questions that arrive weeks later a"
+    },
+    {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-19",
+      "snippet": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel"
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-19",
+      "snippet": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads an"
+    },
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-19",
+      "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation."
+    },
+    {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-19",
+      "snippet": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-19",
+      "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
+    },
+    {
+      "title": "v1.66.1",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.1",
+      "source": "Playwright",
+      "category": "Tools",
+      "date": "2026-12-18",
+      "snippet": "Bug Fixes #44630 [Bug]: WebKit on macOS: navigator.language doesn't match Accept-Language for some locales (ja-JP becomes ja) #44707 feat(firefox): roll to r1587 #44796 feat(firefox): roll to r1588 #44837 feat(chromium): roll to 161.0.8219.4 #44844 feat(firefox): roll to r1589 #44692 feat(webkit): r"
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV"
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs"
+    },
+    {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured,"
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules"
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerabilit"
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]"
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
+    },
+    {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]"
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]"
+    },
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-18",
+      "snippet": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]"
+    },
+    {
+      "title": "v16.6.0",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/v16.6.0",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-15",
+      "snippet": "Changelog: https://docs.cypress.io/app/references/changelog#16-6-0"
+    }
+  ]
+}

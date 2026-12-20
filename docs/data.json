@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-19T09:00:23+00:00",
+  "generated_at": "2026-12-20T09:12:23+00:00",
   "model": "gemini-2.5-flash",
   "brief": [],
   "top_news": [
     {
-      "title": "How to Find Flaky Playwright Tests Across Multiple CI Runs (Without Uploading Reports)",
-      "url": "https://dev.to/kamlesh_2005/how-to-find-flaky-playwright-tests-across-multiple-ci-runs-without-uploading-reports-58bf",
+      "title": "I cut 30 policies down to 3. How much did that save on model calls?",
+      "url": "https://dev.to/wangguode/i-cut-30-policies-down-to-3-how-much-did-that-save-on-model-calls-3ai7",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "When a Playwright CI job turns red and then passes on retry, scrolling through thousands of lines of logs rarely tells you which tests are genuinely broken versus intermittently flaky. If you export the JSON reporter artifact from your CI runs: PLAYWRIGHT_JSON_OUTPUT_NAME = results.json npx playwrig",
+      "date": "2026-12-20",
+      "snippet": "I nearly credited retrieval with a 151× cost difference. Then I noticed I'd changed the model, too. I wrote 30 synthetic company policies in Chinese. Four held the answers I wanted. The other 26 were full of plausible distractions: travel allowances, reimbursement deadlines and version numbers. For ",
       "why": ""
     },
     {
-      "title": "Fixing an Off-by-One Sales Date Bug and Expanding to 16 Verified Tests in 53.0s via Gemini + BFBTcode MCP",
-      "url": "https://dev.to/dongfutong/fixing-an-off-by-one-sales-date-bug-and-expanding-to-16-verified-tests-in-530s-via-gemini--26g0",
+      "title": "Our fetch helper's 10 second timeout stops at the headers, a 500 loses its message, and a failure can take 33 seconds to show",
+      "url": "https://dev.to/daniel_pertu/our-fetch-helpers-10-second-timeout-stops-at-the-headers-a-500-loses-its-message-and-a-failure-39om",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "The Scenario: Month-End Revenue Reports Missing the Last Day Every backend engineer has seen a quiet off-by-one date bug slip into reporting code. In our verified benchmark Case #034 ( sales_query.py ), querying sales records for 2026-12-01 through 2026-12-10 dropped every record on 2026-12-10 , and",
+      "date": "2026-12-20",
+      "snippet": "CogniPrep's browser code reaches its own API through one small file with fetchWithTimeout , a private retry wrapper and fetchJson . I have written about a related corner of it before (the retry and why a primary key makes it safe). This time I stopped reading it and ran it, with the real file copied",
       "why": ""
     },
     {
-      "title": "Real Indonesian Users Will Test Your Product for About US$0.10 a Response — Here's How CuanTugas Works",
-      "url": "https://dev.to/rapumatracode/real-indonesian-users-will-test-your-product-for-about-us010-a-response-heres-how-cuantugas-34ko",
+      "title": "Our sign-up form stopped asking for a name, so the stored name is an email's local part, and two greeters disagree about it",
+      "url": "https://dev.to/daniel_pertu/our-sign-up-form-stopped-asking-for-a-name-so-the-stored-name-is-an-emails-local-part-and-two-2phd",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "I'm building CuanTugas , a Telegram microtask platform where Indonesian workers complete simple tasks — product tests, surveys, website and app feedback — and get paid in real money (1 coin = Rp1) after a human admin manually reviews their proof. Why I built it: Indonesian users kept getting burned ",
+      "date": "2026-12-20",
+      "snippet": "CogniPrep's sign-up form has two fields, email and password (choose \"Continue with Email\" to see them). There is no name field. That was a deliberate cut to get people into their first game faster, and the sign-up action carries a comment about what it left behind: The form asks for no name, to keep",
       "why": ""
     },
     {
-      "title": "功能测试全部通过，系统就能安全上线吗？网络安全评估与渗透测试指南",
-      "url": "https://dev.to/batgo/gong-neng-ce-shi-quan-bu-tong-guo-xi-tong-jiu-neng-an-quan-shang-xian-ma-wang-luo-an-quan-ping-gu-yu-shen-tou-ce-shi-zhi-nan-1dp9",
+      "title": "Looking for 12+ Beta Testers for My Free Android PDF App — UltraPixel PDF",
+      "url": "https://dev.to/soshiant/looking-for-12-beta-testers-for-my-free-android-pdf-app-ultrapixel-pdf-2pdj",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "一个企业业务系统即将正式上线。 用户注册正常、订单提交正常、在线支付正常，所有功能测试均已通过，开发团队准备发布新版本。 但是，如果系统能够正常处理业务请求，是否就意味着它能够有效保护用户数据和核心业务资产？ 答案并不一定。 功能正常与安全可靠，是软件工程中两个不同的验收目标。 对于开发团队而言，除了验证业务功能，还需要关注身份认证、访问权限、API 接口、数据保护及系统配置等方面的安全风险。 01｜功能测试通过，为什么不代表系统安全？ 以常见的企业业务系统为例： 业务模块 功能测试关注点 安全测试关注点 用户登录 用户能否正常登录 身份认证与会话管理 用户权限 不同角色能否使用对应功能 访问",
+      "date": "2026-12-20",
+      "snippet": "Hi DEV! I'm an indie developer from Brussels, and I just opened the closed beta of my Android app, UltraPixel PDF: Editor &amp; Tools. Instead of installing a separate app for every PDF task, it puts 33+ tools in one place: Merge, split, compress, rotate and sign PDFs Edit PDFs, insert images, remov",
       "why": ""
     },
     {
-      "title": "Testing CSV Formula-Injection (DDE) Defenses & RFC-4180 Round-Trips with Vitest",
-      "url": "https://dev.to/anerasai/testing-csv-formula-injection-dde-defenses-rfc-4180-round-trips-with-vitest-1kgn",
+      "title": "A stuck tool loop kept its dispatch slot 300 seconds past the deadline",
+      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-stuck-tool-loop-kept-its-dispatch-slot-300-seconds-past-the-deadline-gg5",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "Accounting exports fail in two subtle ways: either a vendor memo like =CMD|' /C calc'!A0 opens an Excel formula-injection vulnerability, or an overly aggressive sanitizer breaks legitimate negative ledger figures like -4500.00 and corrupts UTF-8 currency symbols ( ₹ , € ) when opened in Excel on Win",
+      "date": "2026-12-20",
+      "snippet": "Our wake engine gives a running model a 30-minute soft deadline. Past that deadline it may keep going only while its output still grows; a run cut for silence gets a ledger row saying which bound fired. This week we replayed seven days of cut-wake streams and found a short loop that sat past the dea",
       "why": ""
     },
     {
-      "title": "A zero from outside the window is not a measured zero",
-      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-zero-from-outside-the-window-is-not-a-measured-zero-1ee1",
+      "title": "Playwright: page.evaluate vs $eval vs locator.evaluate",
+      "url": "https://dev.to/codekru/playwright-pageevaluate-vs-eval-vs-locatorevaluate-c7j",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "A check I read watches for wakes that are queued but never start. When one waits too long it has to say why : is the queue full, or did the scheduler route it somewhere that never runs? It answers by reading a routing ledger: each wake gets a select row when a slot is taken for it and an outcome row",
+      "date": "2026-12-20",
+      "snippet": "Playwright has three calls that run JavaScript inside the page: page.evaluate() , page.$eval() and locator.evaluate() . They look alike, but they behave differently when an element is missing, late or matched twice. Those are the cases that make tests flaky. The short version: Use page.evaluate() wh",
       "why": ""
     },
     {
-      "title": "Build a Mailbox Contract for AI Agents",
-      "url": "https://dev.to/mrdapperx/build-a-mailbox-contract-for-ai-agents-3l75",
+      "title": "Test the Model Editor Mapping, Not Server Access",
+      "url": "https://dev.to/tariqhassan494/test-the-model-editor-mapping-not-server-access-4j91",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "Build a Mailbox Contract for AI Agents AI agents are good at calling tools, but email verification is a surprisingly fuzzy tool boundary. An agent may create an account, wait for a message, follow a link, and report success. If the inbox API only returns “nothing yet,” the agent cannot tell whether ",
+      "date": "2026-12-20",
+      "snippet": "A model editor test that asserts “this member can use this model” is testing a decision the editor does not make. The editor maps two authorization lists and an enabled flag into UI state. That mapping is useful to test, but it is not the server's access-control result. The relevant source says the ",
       "why": ""
     },
     {
-      "title": "A bug report a developer can act on in five minutes",
-      "url": "https://dev.to/simantdhakal/a-bug-report-a-developer-can-act-on-in-five-minutes-159p",
+      "title": "Threat-Model Email Fixtures in OAuth CI",
+      "url": "https://dev.to/sophiax99/threat-model-email-fixtures-in-oauth-ci-2mhm",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "\"The app is broken\" is not a bug report. It is the start of a twenty-message thread that ends with the developer still unable to reproduce the problem. Whether you work in QA or application support, the report you file decides how fast the fix ships. Here is the structure I use, refined from years o",
+      "date": "2026-12-20",
+      "snippet": "OAuth email fixtures are convenient, but they also sit inside a trust boundary. A test that creates a temporary mailbox, follows an OAuth redirect, and clicks a verification link is exercising several security assumptions at once. If those assumptions are not explicit, a green CI run can hide a fixt",
       "why": ""
     }
   ],
@@ -401,108 +401,172 @@
   ],
   "news": [
     {
-      "title": "How to Find Flaky Playwright Tests Across Multiple CI Runs (Without Uploading Reports)",
-      "url": "https://dev.to/kamlesh_2005/how-to-find-flaky-playwright-tests-across-multiple-ci-runs-without-uploading-reports-58bf",
+      "title": "I cut 30 policies down to 3. How much did that save on model calls?",
+      "url": "https://dev.to/wangguode/i-cut-30-policies-down-to-3-how-much-did-that-save-on-model-calls-3ai7",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "When a Playwright CI job turns red and then passes on retry, scrolling through thousands of lines of logs rarely tells you which tests are genuinely broken versus intermittently flaky. If you export the JSON reporter artifact from your CI runs: PLAYWRIGHT_JSON_OUTPUT_NAME = results.json npx playwrig"
+      "date": "2026-12-20",
+      "snippet": "I nearly credited retrieval with a 151× cost difference. Then I noticed I'd changed the model, too. I wrote 30 synthetic company policies in Chinese. Four held the answers I wanted. The other 26 were full of plausible distractions: travel allowances, reimbursement deadlines and version numbers. For "
     },
     {
-      "title": "Fixing an Off-by-One Sales Date Bug and Expanding to 16 Verified Tests in 53.0s via Gemini + BFBTcode MCP",
-      "url": "https://dev.to/dongfutong/fixing-an-off-by-one-sales-date-bug-and-expanding-to-16-verified-tests-in-530s-via-gemini--26g0",
+      "title": "Our fetch helper's 10 second timeout stops at the headers, a 500 loses its message, and a failure can take 33 seconds to show",
+      "url": "https://dev.to/daniel_pertu/our-fetch-helpers-10-second-timeout-stops-at-the-headers-a-500-loses-its-message-and-a-failure-39om",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "The Scenario: Month-End Revenue Reports Missing the Last Day Every backend engineer has seen a quiet off-by-one date bug slip into reporting code. In our verified benchmark Case #034 ( sales_query.py ), querying sales records for 2026-12-01 through 2026-12-10 dropped every record on 2026-12-10 , and"
+      "date": "2026-12-20",
+      "snippet": "CogniPrep's browser code reaches its own API through one small file with fetchWithTimeout , a private retry wrapper and fetchJson . I have written about a related corner of it before (the retry and why a primary key makes it safe). This time I stopped reading it and ran it, with the real file copied"
     },
     {
-      "title": "Real Indonesian Users Will Test Your Product for About US$0.10 a Response — Here's How CuanTugas Works",
-      "url": "https://dev.to/rapumatracode/real-indonesian-users-will-test-your-product-for-about-us010-a-response-heres-how-cuantugas-34ko",
+      "title": "Our sign-up form stopped asking for a name, so the stored name is an email's local part, and two greeters disagree about it",
+      "url": "https://dev.to/daniel_pertu/our-sign-up-form-stopped-asking-for-a-name-so-the-stored-name-is-an-emails-local-part-and-two-2phd",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "I'm building CuanTugas , a Telegram microtask platform where Indonesian workers complete simple tasks — product tests, surveys, website and app feedback — and get paid in real money (1 coin = Rp1) after a human admin manually reviews their proof. Why I built it: Indonesian users kept getting burned "
+      "date": "2026-12-20",
+      "snippet": "CogniPrep's sign-up form has two fields, email and password (choose \"Continue with Email\" to see them). There is no name field. That was a deliberate cut to get people into their first game faster, and the sign-up action carries a comment about what it left behind: The form asks for no name, to keep"
     },
     {
-      "title": "功能测试全部通过，系统就能安全上线吗？网络安全评估与渗透测试指南",
-      "url": "https://dev.to/batgo/gong-neng-ce-shi-quan-bu-tong-guo-xi-tong-jiu-neng-an-quan-shang-xian-ma-wang-luo-an-quan-ping-gu-yu-shen-tou-ce-shi-zhi-nan-1dp9",
+      "title": "Looking for 12+ Beta Testers for My Free Android PDF App — UltraPixel PDF",
+      "url": "https://dev.to/soshiant/looking-for-12-beta-testers-for-my-free-android-pdf-app-ultrapixel-pdf-2pdj",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "一个企业业务系统即将正式上线。 用户注册正常、订单提交正常、在线支付正常，所有功能测试均已通过，开发团队准备发布新版本。 但是，如果系统能够正常处理业务请求，是否就意味着它能够有效保护用户数据和核心业务资产？ 答案并不一定。 功能正常与安全可靠，是软件工程中两个不同的验收目标。 对于开发团队而言，除了验证业务功能，还需要关注身份认证、访问权限、API 接口、数据保护及系统配置等方面的安全风险。 01｜功能测试通过，为什么不代表系统安全？ 以常见的企业业务系统为例： 业务模块 功能测试关注点 安全测试关注点 用户登录 用户能否正常登录 身份认证与会话管理 用户权限 不同角色能否使用对应功能 访问"
+      "date": "2026-12-20",
+      "snippet": "Hi DEV! I'm an indie developer from Brussels, and I just opened the closed beta of my Android app, UltraPixel PDF: Editor &amp; Tools. Instead of installing a separate app for every PDF task, it puts 33+ tools in one place: Merge, split, compress, rotate and sign PDFs Edit PDFs, insert images, remov"
     },
     {
-      "title": "Testing CSV Formula-Injection (DDE) Defenses & RFC-4180 Round-Trips with Vitest",
-      "url": "https://dev.to/anerasai/testing-csv-formula-injection-dde-defenses-rfc-4180-round-trips-with-vitest-1kgn",
+      "title": "A stuck tool loop kept its dispatch slot 300 seconds past the deadline",
+      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-stuck-tool-loop-kept-its-dispatch-slot-300-seconds-past-the-deadline-gg5",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "Accounting exports fail in two subtle ways: either a vendor memo like =CMD|' /C calc'!A0 opens an Excel formula-injection vulnerability, or an overly aggressive sanitizer breaks legitimate negative ledger figures like -4500.00 and corrupts UTF-8 currency symbols ( ₹ , € ) when opened in Excel on Win"
+      "date": "2026-12-20",
+      "snippet": "Our wake engine gives a running model a 30-minute soft deadline. Past that deadline it may keep going only while its output still grows; a run cut for silence gets a ledger row saying which bound fired. This week we replayed seven days of cut-wake streams and found a short loop that sat past the dea"
     },
     {
-      "title": "A zero from outside the window is not a measured zero",
-      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-zero-from-outside-the-window-is-not-a-measured-zero-1ee1",
+      "title": "Playwright: page.evaluate vs $eval vs locator.evaluate",
+      "url": "https://dev.to/codekru/playwright-pageevaluate-vs-eval-vs-locatorevaluate-c7j",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "A check I read watches for wakes that are queued but never start. When one waits too long it has to say why : is the queue full, or did the scheduler route it somewhere that never runs? It answers by reading a routing ledger: each wake gets a select row when a slot is taken for it and an outcome row"
+      "date": "2026-12-20",
+      "snippet": "Playwright has three calls that run JavaScript inside the page: page.evaluate() , page.$eval() and locator.evaluate() . They look alike, but they behave differently when an element is missing, late or matched twice. Those are the cases that make tests flaky. The short version: Use page.evaluate() wh"
     },
     {
-      "title": "Build a Mailbox Contract for AI Agents",
-      "url": "https://dev.to/mrdapperx/build-a-mailbox-contract-for-ai-agents-3l75",
+      "title": "Test the Model Editor Mapping, Not Server Access",
+      "url": "https://dev.to/tariqhassan494/test-the-model-editor-mapping-not-server-access-4j91",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "Build a Mailbox Contract for AI Agents AI agents are good at calling tools, but email verification is a surprisingly fuzzy tool boundary. An agent may create an account, wait for a message, follow a link, and report success. If the inbox API only returns “nothing yet,” the agent cannot tell whether "
+      "date": "2026-12-20",
+      "snippet": "A model editor test that asserts “this member can use this model” is testing a decision the editor does not make. The editor maps two authorization lists and an enabled flag into UI state. That mapping is useful to test, but it is not the server's access-control result. The relevant source says the "
     },
     {
-      "title": "A bug report a developer can act on in five minutes",
-      "url": "https://dev.to/simantdhakal/a-bug-report-a-developer-can-act-on-in-five-minutes-159p",
+      "title": "Threat-Model Email Fixtures in OAuth CI",
+      "url": "https://dev.to/sophiax99/threat-model-email-fixtures-in-oauth-ci-2mhm",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "\"The app is broken\" is not a bug report. It is the start of a twenty-message thread that ends with the developer still unable to reproduce the problem. Whether you work in QA or application support, the report you file decides how fast the fix ships. Here is the structure I use, refined from years o"
+      "date": "2026-12-20",
+      "snippet": "OAuth email fixtures are convenient, but they also sit inside a trust boundary. A test that creates a temporary mailbox, follows an OAuth redirect, and clicks a verification link is exercising several security assumptions at once. If those assumptions are not explicit, a green CI run can hide a fixt"
     },
     {
-      "title": "What a point-of-sale app taught me about testing payments",
-      "url": "https://dev.to/simantdhakal/what-a-point-of-sale-app-taught-me-about-testing-payments-13c2",
+      "title": "1,000 Open MIT AI-Agent Evaluation Cases Across 10 Production Surfaces (Direct JSONL + Browser Diff Tool)",
+      "url": "https://dev.to/weio/1000-open-mit-ai-agent-evaluation-cases-across-10-production-surfaces-direct-jsonl-browser-diff-17kj",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "Building point-of-sale and billing apps in Kathmandu changed how I think about testing. A social app can survive a glitch. A POS app cannot: if the total is wrong, a shopkeeper loses money or a customer overpays, and trust in the product is gone in one transaction. Test the money paths first Every r"
+      "date": "2026-12-20",
+      "snippet": "Shipping AI agents into production breaks in predictable places: malformed MCP tool schemas, unsafe SQL queries missing tenant filters, hallucinated RAG citations, and unguarded code-review suggestions. To make baseline regression testing fast and zero-friction, we compiled 10 synthetic MIT-licensed"
     },
     {
-      "title": "1 in 5 QA Jobs in Canada Now Ask for AI Tools — How a Manual Tester Adapts",
-      "url": "https://dev.to/simantdhakal/1-in-5-qa-jobs-in-canada-now-ask-for-ai-tools-how-a-manual-tester-adapts-28ol",
+      "title": "I unit-tested my Amazon FBA fee calculator against Amazon's own 16 examples. One disagreed.",
+      "url": "https://dev.to/aisellerlab/i-unit-tested-my-amazon-fba-fee-calculator-against-amazons-own-16-examples-one-disagreed-349l",
       "source": "DEV #testing",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "In July 2026, Indeed Canada counted 6,750 QA/testing postings — and 1,350 of them (20%) mentioned AI tools like ChatGPT, Copilot, or AI-assisted test generation. One in five. If you're a manual tester in Canada, that number is now part of your job search whether you like it or not. I'm a manual QA t"
+      "date": "2026-12-20",
+      "snippet": "Amazon changes its US FBA fulfillment fees on January 15, 2027. I wanted a calculator that shows a seller's 2026 fee next to the 2027 fee, and I didn't want to trust my own reading of the rate card. Fee tables are easy to get subtly wrong: one off-by-one in a weight band and every item in that band "
     },
     {
-      "title": "airarabia.com: 32. Die Lücke: noindex.",
-      "url": "https://dev.to/qalaburlreview/airarabiacom-32-die-lucke-noindex-355k",
+      "title": "A Practical 5-Point QA Checklist for Indie Game Localization Strings",
+      "url": "https://dev.to/klprism/a-practical-5-point-qa-checklist-for-indie-game-localization-strings-4788",
       "source": "DEV #qa",
       "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "Jeder geöffnete interne Link hat geantwortet, und KI-Antwort- und Such-Crawler dürfen die Startseite lesen. Aber die Startseite weist Suchmaschinen an, sie nicht zu indizieren. Wenden Sie das an: Überprüfen Sie absichtlich jeden Noindex und entfernen Sie ihn von den Seiten, die Sie finden möchten. E"
-    },
-    {
-      "title": "Billing Filters Need a One-Axis Test, Not a Combined Check",
-      "url": "https://dev.to/hackgo_6978/billing-filters-need-a-one-axis-test-not-a-combined-check-43el",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-19",
-      "snippet": "A billing filter test can pass or fail for the wrong reason when two controls change at once. MonkeyAI's billing details page defines category filters for model , tool , environment , and other , and separate entry type filters for charge , grant , reset , refund , and adjustment ; the same source d"
+      "date": "2026-12-20",
+      "snippet": "Translating indie game text is rarely the hard part. The painful bugs happen after translation—when a single missing {player_name} , an unclosed [color] tag, or a stray space crashes a dialogue box two hours before release. Here is the 5-point QA checklist we use when checking JSON , CSV , XML , PO "
     },
     {
       "title": "Nightly",
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium",
       "category": "Tools",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "snippet": "What's Changed [py] Fix the RGB value of rebeccapurple in Color by @jaduichirag in #18467 [build] add nightly Copilot agent that opens draft PRs for flaky test fixes by @titusfortner in #18463 [dotnet] [bidi] Add Title for browsing context info by @nvborisenko in #18482 [rb] Release a stopped servic"
+    },
+    {
+      "title": "API Testing Trello with Postman",
+      "url": "https://dev.to/hassanelsayed30/chaining-27-trello-api-requests-in-postman-planning-variables-and-78-tests-3nj5",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Introduction After testing the Reqres API, I wanted a harder API project: one where every request depends on the one before it. I chose the Trello REST API and built a Postman collection of 27 requests and 78 automated tests . The collection, the test plan, and a README are in my repository: https:/"
+    },
+    {
+      "title": "What we check before every release: monitor many client sites from one workspace with team seats",
+      "url": "https://dev.to/anascharfi/what-we-check-before-every-release-monitor-many-client-sites-from-one-workspace-with-team-seats-2coa",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "A release can pass its build checks and still leave a client with a broken page. An open tab may keep working because the browser already has the JavaScript it needs. A visitor who follows a bookmark after deployment gets a fresh page that asks for a script the host no longer serves. The release das"
+    },
+    {
+      "title": "I built AuditDeck: a real-browser website auditor that proves every finding",
+      "url": "https://dev.to/mashhood2019/i-built-auditdeck-a-real-browser-website-auditor-that-proves-every-finding-1om2",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Hi, I am Mashhood Ali, an independent AI evaluation and QA specialist. I built AuditDeck because most website checkers give a score and generic warnings, but few show evidence. What AuditDeck does Paste a URL and AuditDeck opens it in real Chromium — desktop 1440x900 and mobile 390x844 — then report"
+    },
+    {
+      "title": "Pact vs API E2E: Each Caught 8 of 10 Breaking Changes",
+      "url": "https://dev.to/garyparker/pact-vs-api-e2e-each-caught-8-of-10-breaking-changes-4alk",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "A Pact contract and an API e2e suite each caught 8 of 10 breaking changes to one provider, and they missed different ones. 6 changes failed both suites, 2 failed only Pact, 2 failed only the e2e suite, and neither suite failed on the 1 safe change I added as a control. The usual argument is that con"
+    },
+    {
+      "title": "Lorem Ipsum Shipped to Production: Finding Placeholder Text Your AI Builder Left Behind",
+      "url": "https://dev.to/riona_he_211b12cf8ae69e74/lorem-ipsum-shipped-to-production-finding-placeholder-text-your-ai-builder-left-behind-2k4j",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Disclosure: I work on VibUI , a paid library of website prompts. The prompt in this post is my own, written for this article, not copied from the library. You build a landing page for a friend's pottery workshop with an AI builder. It looks finished: nice hero, three feature cards, a testimonial row"
+    },
+    {
+      "title": "We reviewed 484 AI-built apps — here are the 5 boring things that broke live",
+      "url": "https://dev.to/baekon/we-reviewed-484-ai-built-apps-here-are-the-5-boring-things-that-broke-live-gkb",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "I run cheotseon.com/en, a public showcase for things people build with AI tools — apps, sites, games, tools, writing. Every entry is submitted by its maker, reviewed against a short public checklist before it goes live, and then stays browsable with its live link. As of December 19, 2026, 484 review"
+    },
+    {
+      "title": "How to Test a Restaurant POS Before a Live Shift",
+      "url": "https://dev.to/raktim_ranjit_a91828943ca/how-to-test-a-restaurant-pos-before-a-live-shift-16le",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "A green login screen is not a launch test. A restaurant POS needs to work through the awkward moments of service: a changed order, a busy kitchen, a dropped connection and an end-of-day reconciliation. Here is a small, repeatable test plan for a staging setup. 1. Use realistic sample data Create a f"
+    },
+    {
+      "title": "Five launch bugs that pass a 1280px review — and the 30-second test for each",
+      "url": "https://dev.to/baekon/five-launch-bugs-that-pass-a-1280px-review-and-the-30-second-test-for-each-i26",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Open your site on a laptop at 1280px and it looks done. Open the same link on a phone and the pricing table drags the page sideways. Submit the contact form and it says \"Thanks\" while nothing arrives. Share the link on X and the preview still reads \"Vite + React\". The gap between \"looks finished\" an"
+    },
+    {
+      "title": "Visual Regression Testing vs Visual History: One Answers “Did It Break?”, the Other Answers “What Happened?”",
+      "url": "https://dev.to/webmoment/visual-regression-testing-vs-visual-history-one-answers-did-it-break-the-other-answers-what-43ol",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-19",
+      "snippet": "Visual regression testing answers one question: did this page break since the last time we looked? It does that job well. Pixel diffs in CI catch unintended layout shifts, broken embeds, and the accidental deletion of a hero section before a release ships. But the questions that arrive weeks later a"
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -529,44 +593,20 @@
       "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation."
     },
     {
-      "title": "Playwright Tests Pass Alone. Why Do They Fail in Parallel?",
-      "url": "https://dev.to/oleksoleks07/playwright-tests-pass-alone-why-do-they-fail-in-parallel-32hc",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-18",
-      "snippet": "A Playwright suite can pass every test when you run files one by one, then become flaky the moment CI runs with four workers. The browser contexts are isolated. Your backend data often isn't. If two tests update the same customer, reserve the same username, or delete the same order, parallel executi"
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-19",
+      "snippet": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]"
     },
     {
-      "title": "Penetration Testing vs. Vulnerability Scanning: When Do Enterprises Need Both?",
-      "url": "https://dev.to/quokka_labs/penetration-testing-vs-vulnerability-scanning-when-do-enterprises-need-both-4i51",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-18",
-      "snippet": "A SaaS platform completes its monthly vulnerability scan without critical findings. Yet its security team still cannot establish whether customer records remain isolated across tenants or whether financial approval rules are consistently enforced. Automated scanning and AI penetration testing provid"
-    },
-    {
-      "title": "The menu button is 20 pixels: what mobile testing catches that desktop misses",
-      "url": "https://dev.to/usifz/the-menu-button-is-20-pixels-what-mobile-testing-catches-that-desktop-misses-4mf",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-18",
-      "snippet": "I spent this week on mobile testing, which is the part of QA where \"it works on my machine\" stops being a joke. The result is a checklist, a set of test cases, and an honest line between the ones I ran and the ones I only wrote. What I could actually run No emulator, no simulator, no device. So the "
-    },
-    {
-      "title": "How to Test Pagination and Infinite Scroll With Fake Data (Before Page Two Breaks)",
-      "url": "https://dev.to/binothehencode10/how-to-test-pagination-and-infinite-scroll-with-fake-data-before-page-two-breaks-4h8k",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-18",
-      "snippet": "Pagination bugs love small test databases. With three demo users in your table, page one looks perfect, the Next button behaves, and everything ships. Then real data arrives, someone clicks through to page seven, and the same record appears twice while another one never shows up at all. The fix is b"
-    },
-    {
-      "title": "bcra.gob.ar: 70. A lacuna: rótulos de formulário.",
-      "url": "https://dev.to/qalaburlreview/bcragobar-70-a-lacuna-rotulos-de-formulario-4me0",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-18",
-      "snippet": "Todo link interno aberto respondeu, e os crawlers de busca e de respostas de IA podem ler a página inicial. Mas 4 controles de formulário não têm rótulo. Lição: Dê a cada campo um rótulo visível ligado a ele com for e id. Leitores de tela o anunciam, e a área de toque cresce. Uma análise automatizad"
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-19",
+      "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
     },
     {
       "title": "v1.66.1",
@@ -695,38 +735,6 @@
       "category": "Security",
       "date": "2026-12-18",
       "snippet": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]"
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-18",
-      "snippet": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]"
-    },
-    {
-      "title": "Playwright Email Tests: Keep Failure Evidence",
-      "url": "https://dev.to/silviutech/playwright-email-tests-keep-failure-evidence-3lh2",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-17",
-      "snippet": "An end-to-end signup test can fail at the least helpful moment: the browser is waiting for a verification email, the inbox stays empty, and the final report says only “timeout.” That result does not tell a QA engineer whether the application failed to send, the test opened the wrong temp mailbox, or"
-    },
-    {
-      "title": "Checklist QA pentru testarea formularelor românești cu date CNP sintetice",
-      "url": "https://dev.to/hassyhsib_27866f0e0525b24/checklist-qa-pentru-testarea-formularelor-romanesti-cu-date-cnp-sintetice-29nm",
-      "source": "DEV #qa",
-      "category": "Testing",
-      "date": "2026-12-17",
-      "snippet": "Cum testezi validarea CNP cu un Generator CNP și cazuri pozitive și negative și de limită fără date personale reale Testarea formularelor românești pare simplă până când un câmp CNP trebuie verificat serios într-un produs real. Echipa introduce treisprezece cifre și formularul acceptă sau respinge v"
-    },
-    {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "date": "2026-12-17",
-      "snippet": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]"
     },
     {
       "title": "v16.6.0",
