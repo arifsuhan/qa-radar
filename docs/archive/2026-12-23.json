@@ -1,0 +1,752 @@
+{
+  "generated_at": "2026-12-23T09:46:07+00:00",
+  "model": "gemini-2.5-flash",
+  "brief": [],
+  "top_news": [
+    {
+      "title": "Our 22-line ULID has no dependency, sorts perfectly by time, and I ran 2 million of them in one millisecond to see what it promises",
+      "url": "https://dev.to/daniel_pertu/our-22-line-ulid-has-no-dependency-sorts-perfectly-by-time-and-i-ran-2-million-of-them-in-one-4hdp",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Munchable's backend has a small identifier generator. It is used for rows created by the app itself: contribution revisions, support tickets, the monthly rewards run. The file says why it exists in its first lines: no ulid package for about 20 lines of code. This post runs it, because an identifier ",
+      "why": ""
+    },
+    {
+      "title": "We ban the em dash with a 40-line test, so I fetched all 525 live pages to check it, and then tried 10 ways to sneak one past the test",
+      "url": "https://dev.to/daniel_pertu/we-ban-the-em-dash-with-a-40-line-test-so-i-fetched-all-525-live-pages-to-check-it-and-then-tried-5c67",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Munchable has a house rule: no em dashes in anything a visitor can read. A rule like that decays unless something fails when it is broken, so the repo has one test for it. This post checks whether the rule holds on the live site, and then goes looking for the holes in the test. Everything below is a",
+      "why": ""
+    },
+    {
+      "title": "Most Projects Don't Need Jest. `node:test` Is Already There.",
+      "url": "https://dev.to/parsajiravand/most-projects-dont-need-jest-nodetest-is-already-there-1j49",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "I added one test. One. A two-file script that parses a CSV and writes a report, and I wanted to make sure a future me didn't break the date parsing again. Forty minutes later I had a babel.config.js , a jest.config.js with a transformIgnorePatterns regex I didn't understand, and a stack trace blamin",
+      "why": ""
+    },
+    {
+      "title": "Our free allowance counts products, not scans, in the phone's own calendar month, and the same instant is December in Los Angeles and January in Auckland",
+      "url": "https://dev.to/daniel_pertu/our-free-allowance-counts-products-not-scans-in-the-phones-own-calendar-month-and-the-same-2m70",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Munchable's free plan is a number of products a month, because that is what people read into \"5 free scans\". Checking the same pack twice in a month should cost one, not two. The rules for that live in one small file with no framework imports, which means I could run it in Node under different clock",
+      "why": ""
+    },
+    {
+      "title": "How to Test Supabase RLS Like an Attacker: The Two-User Isolation Test",
+      "url": "https://dev.to/momosab/how-to-test-supabase-rls-like-an-attacker-the-two-user-isolation-test-2j9d",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Disclosure up front: this article was AI-assisted, and at the end I link two tools we built — a free scanner and a paid kit. The full test below is in this post, free, no signup. Your Supabase dashboard says \"RLS enabled\" on every table. That tells you almost nothing. RLS enabled with a policy like ",
+      "why": ""
+    },
+    {
+      "title": "Pen Test vs Vulnerability Scan vs Red Team: Which One Does Your Startup Need First?",
+      "url": "https://dev.to/testrig/pen-test-vs-vulnerability-scan-vs-red-team-which-one-does-your-startup-need-first-1eok",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Most startups should scan first, then buy a penetration test once a real product holds customer data or a buyer asks for proof. In the choice of penetration testing vs vulnerability scanning, the scan finds known weaknesses cheaply, while the test shows what an attacker can do with them. TL; DR Pre-",
+      "why": ""
+    },
+    {
+      "title": "Storybook is for components. What do you use for your whole app?",
+      "url": "https://dev.to/kevinccbsg/storybook-is-for-components-what-do-you-use-for-your-whole-app-aan",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "You have a clean Storybook setup for your design system. Every Button , Badge , and Modal variant is documented and easy to inspect. Then a teammate asks for stories of the order detail page: empty notes, a 404 when the order is missing, a 500 from the server, and the read-only view for a Finance us",
+      "why": ""
+    },
+    {
+      "title": "How to test whether your chatbot hallucinates opening hours: four cases in Python",
+      "url": "https://dev.to/i_chatbot/how-to-test-whether-your-chatbot-hallucinates-opening-hours-four-cases-in-python-2o1f",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "A chatbot can pass every test on an ordinary Saturday and still invent opening hours for a holiday. Four cases in plain Python are enough to catch it, and the one that matters most is the holiday that somebody marked and then forgot to fill in. The honest answer on such a day is “I don't know yet”. ",
+      "why": ""
+    }
+  ],
+  "kev": [
+    {
+      "id": "CVE-2026-138442",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "product": "ServiceNow ServiceNow AI Platform",
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "date": "2026-12-22",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+      "id": "CVE-2026-145459",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "product": "Apple iOS and iPadOS",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "date": "2026-12-22",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+      "id": "CVE-2026-152070",
+      "title": "Acronis Backup Improper Authorization Vulnerability",
+      "product": "Acronis Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "id": "CVE-2026-152079",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "product": "Acronis Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+      "id": "CVE-2026-146888",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    },
+    {
+      "id": "CVE-2026-146879",
+      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+    },
+    {
+      "id": "CVE-2026-146868",
+      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "product": "Mitel MiCollab and MiVoice",
+      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+    },
+    {
+      "id": "CVE-2026-146859",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    },
+    {
+      "id": "CVE-2026-146857",
+      "title": "Mitel MiCollab SQL Injection Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+    },
+    {
+      "id": "CVE-2026-155117",
+      "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+    },
+    {
+      "id": "CVE-2026-155111",
+      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+    },
+    {
+      "id": "CVE-2026-155112",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "product": "Mitel MiCollab",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "date": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+    }
+  ],
+  "nvd": [
+    {
+      "id": "CVE-2026-156546",
+      "description": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the namespace it lives in. An authenticated user who holds only the standard edit or admin role in one project can create a matching resource there and cause t",
+      "score": 9.9,
+      "date": "2026-12-22",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546"
+    },
+    {
+      "id": "CVE-2026-158189",
+      "description": "Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can be selected as the singleton instance and cause ServiceAccounts in the tenant's namespace to receive broad cluster permissions. Additional resources can also disrupt reconciliation of an existing instance. The escalation pat",
+      "score": 9.9,
+      "date": "2026-12-22",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189"
+    },
+    {
+      "id": "CVE-2026-158192",
+      "description": "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution requests. This may bypass the sandbox network isolation that trusts the router as an authorized ingress source.",
+      "score": 9.9,
+      "date": "2026-12-22",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192"
+    },
+    {
+      "id": "CVE-2026-154632",
+      "description": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration. Other audit paths involve restore ServiceAccounts with Secret and Pod-exec permissions, backup references and workload i",
+      "score": 9.9,
+      "date": "2026-12-16",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632"
+    },
+    {
+      "id": "CVE-2026-133008",
+      "description": "Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Upload a Web Shell to a Web Server.\n\nThis issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.",
+      "score": 9.8,
+      "date": "2026-12-23",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133008"
+    },
+    {
+      "id": "CVE-2026-133146",
+      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gai",
+      "score": 9.5,
+      "date": "2026-12-17",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
+    {
+      "id": "CVE-2026-158251",
+      "description": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.",
+      "score": 9.4,
+      "date": "2026-12-22",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
+    },
+    {
+      "id": "CVE-2026-156530",
+      "description": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method names to reach the host Function, executing commands and reading worker database, ClickHouse and Redis ",
+      "score": 9.4,
+      "date": "2026-12-21",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
+    },
+    {
+      "id": "CVE-2026-157121",
+      "description": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
+      "score": 9.3,
+      "date": "2026-12-23",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157121"
+    },
+    {
+      "id": "CVE-2026-157122",
+      "description": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
+      "score": 9.3,
+      "date": "2026-12-23",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157122"
+    },
+    {
+      "id": "CVE-2026-156587",
+      "description": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available and might be used.",
+      "score": 9.3,
+      "date": "2026-12-22",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156587"
+    },
+    {
+      "id": "CVE-2026-156589",
+      "description": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
+      "score": 9.3,
+      "date": "2026-12-22",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156589"
+    }
+  ],
+  "ghsa": [
+    {
+      "id": "GHSA-cj6c-8r52-wgg4",
+      "cve": "CVE-2026-97386",
+      "title": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+      "packages": [
+        "pip/AbstractIntegratedModule"
+      ],
+      "date": "2026-12-22",
+      "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
+    },
+    {
+      "id": "GHSA-f4gj-9m66-8rcx",
+      "cve": "CVE-2026-63468",
+      "title": "OpenAM has remote code execution via XACML policy import",
+      "packages": [
+        "maven/org.openidentityplatform.openam:openam-entitlements"
+      ],
+      "date": "2026-12-22",
+      "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx"
+    },
+    {
+      "id": "GHSA-5hgj-6j53-p729",
+      "cve": "CVE-2026-62261",
+      "title": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+      "packages": [
+        "maven/org.openidentityplatform.openam:openam-scripting"
+      ],
+      "date": "2026-12-22",
+      "url": "https://github.com/advisories/GHSA-5hgj-6j53-p729"
+    },
+    {
+      "id": "GHSA-jg5c-8mvg-5wph",
+      "cve": "CVE-2026-145650",
+      "title": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+      "packages": [
+        "npm/pnpm"
+      ],
+      "date": "2026-12-22",
+      "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph"
+    },
+    {
+      "id": "GHSA-6454-5x88-m6jw",
+      "cve": "CVE-2026-93606",
+      "title": "vm2 host Promise species handling allows sandbox escape",
+      "packages": [
+        "npm/vm2"
+      ],
+      "date": "2026-12-22",
+      "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw"
+    },
+    {
+      "id": "GHSA-j89j-5m6r-cr2q",
+      "cve": "CVE-2026-93603",
+      "title": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+      "packages": [
+        "npm/vm2"
+      ],
+      "date": "2026-12-22",
+      "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q"
+    },
+    {
+      "id": "GHSA-x786-6gw9-p85p",
+      "cve": "CVE-2026-143945",
+      "title": "Node.js: V8's JSON parser has a use-after-free",
+      "packages": [
+        "npm/node"
+      ],
+      "date": "2026-12-17",
+      "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p"
+    },
+    {
+      "id": "GHSA-qc22-rmgc-vg94",
+      "cve": "CVE-2026-133968",
+      "title": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+      "packages": [
+        "pip/monailabel"
+      ],
+      "date": "2026-12-16",
+      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
+    },
+    {
+      "id": "GHSA-p4f5-76q4-ffq7",
+      "cve": "CVE-2026-140097",
+      "title": "Vite: Network-exposed development server permits remote code execution",
+      "packages": [
+        "npm/vite",
+        "npm/vite-plus"
+      ],
+      "date": "2026-12-16",
+      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
+    },
+    {
+      "id": "GHSA-v5f6-vr9p-5pr6",
+      "cve": null,
+      "title": "Convex Auth v1: Account takeover with phone sign-in",
+      "packages": [
+        "npm/@convex-dev/auth"
+      ],
+      "date": "2026-12-14",
+      "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"
+    },
+    {
+      "id": "GHSA-8294-qrgq-r2pw",
+      "cve": null,
+      "title": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "packages": [
+        "npm/@convex-dev/auth"
+      ],
+      "date": "2026-12-14",
+      "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw"
+    },
+    {
+      "id": "GHSA-hmvv-g278-4x95",
+      "cve": null,
+      "title": "Convex-dev/auth: Account takeover via verification-code brute force",
+      "packages": [
+        "npm/@convex-dev/auth"
+      ],
+      "date": "2026-12-12",
+      "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95"
+    }
+  ],
+  "news": [
+    {
+      "title": "Our 22-line ULID has no dependency, sorts perfectly by time, and I ran 2 million of them in one millisecond to see what it promises",
+      "url": "https://dev.to/daniel_pertu/our-22-line-ulid-has-no-dependency-sorts-perfectly-by-time-and-i-ran-2-million-of-them-in-one-4hdp",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Munchable's backend has a small identifier generator. It is used for rows created by the app itself: contribution revisions, support tickets, the monthly rewards run. The file says why it exists in its first lines: no ulid package for about 20 lines of code. This post runs it, because an identifier "
+    },
+    {
+      "title": "We ban the em dash with a 40-line test, so I fetched all 525 live pages to check it, and then tried 10 ways to sneak one past the test",
+      "url": "https://dev.to/daniel_pertu/we-ban-the-em-dash-with-a-40-line-test-so-i-fetched-all-525-live-pages-to-check-it-and-then-tried-5c67",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Munchable has a house rule: no em dashes in anything a visitor can read. A rule like that decays unless something fails when it is broken, so the repo has one test for it. This post checks whether the rule holds on the live site, and then goes looking for the holes in the test. Everything below is a"
+    },
+    {
+      "title": "Most Projects Don't Need Jest. `node:test` Is Already There.",
+      "url": "https://dev.to/parsajiravand/most-projects-dont-need-jest-nodetest-is-already-there-1j49",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "I added one test. One. A two-file script that parses a CSV and writes a report, and I wanted to make sure a future me didn't break the date parsing again. Forty minutes later I had a babel.config.js , a jest.config.js with a transformIgnorePatterns regex I didn't understand, and a stack trace blamin"
+    },
+    {
+      "title": "Our free allowance counts products, not scans, in the phone's own calendar month, and the same instant is December in Los Angeles and January in Auckland",
+      "url": "https://dev.to/daniel_pertu/our-free-allowance-counts-products-not-scans-in-the-phones-own-calendar-month-and-the-same-2m70",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Munchable's free plan is a number of products a month, because that is what people read into \"5 free scans\". Checking the same pack twice in a month should cost one, not two. The rules for that live in one small file with no framework imports, which means I could run it in Node under different clock"
+    },
+    {
+      "title": "How to Test Supabase RLS Like an Attacker: The Two-User Isolation Test",
+      "url": "https://dev.to/momosab/how-to-test-supabase-rls-like-an-attacker-the-two-user-isolation-test-2j9d",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Disclosure up front: this article was AI-assisted, and at the end I link two tools we built — a free scanner and a paid kit. The full test below is in this post, free, no signup. Your Supabase dashboard says \"RLS enabled\" on every table. That tells you almost nothing. RLS enabled with a policy like "
+    },
+    {
+      "title": "Pen Test vs Vulnerability Scan vs Red Team: Which One Does Your Startup Need First?",
+      "url": "https://dev.to/testrig/pen-test-vs-vulnerability-scan-vs-red-team-which-one-does-your-startup-need-first-1eok",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Most startups should scan first, then buy a penetration test once a real product holds customer data or a buyer asks for proof. In the choice of penetration testing vs vulnerability scanning, the scan finds known weaknesses cheaply, while the test shows what an attacker can do with them. TL; DR Pre-"
+    },
+    {
+      "title": "Storybook is for components. What do you use for your whole app?",
+      "url": "https://dev.to/kevinccbsg/storybook-is-for-components-what-do-you-use-for-your-whole-app-aan",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "You have a clean Storybook setup for your design system. Every Button , Badge , and Modal variant is documented and easy to inspect. Then a teammate asks for stories of the order detail page: empty notes, a 404 when the order is missing, a 500 from the server, and the read-only view for a Finance us"
+    },
+    {
+      "title": "How to test whether your chatbot hallucinates opening hours: four cases in Python",
+      "url": "https://dev.to/i_chatbot/how-to-test-whether-your-chatbot-hallucinates-opening-hours-four-cases-in-python-2o1f",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "A chatbot can pass every test on an ordinary Saturday and still invent opening hours for a holiday. Four cases in plain Python are enough to catch it, and the one that matters most is the holiday that somebody marked and then forgot to fill in. The honest answer on such a day is “I don't know yet”. "
+    },
+    {
+      "title": "You can test AI features: four test layers for Bedrock code in Vitest",
+      "url": "https://dev.to/sascha-ms/you-can-test-ai-features-four-test-layers-for-bedrock-code-in-vitest-4ecp",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Picture a review comment that just says \"looks good, clicked through it in the UI\". The feature calls a language model on Amazon Bedrock, so the team decided proper tests were not possible. Weeks later the model starts its answer with a friendly \"Sure!\" before the JSON, the parser breaks, and produc"
+    },
+    {
+      "title": "Un cron vert ne prouve pas que le travail a tourné",
+      "url": "https://dev.to/devdusud/un-cron-vert-ne-prouve-pas-que-le-travail-a-tourne-1b03",
+      "source": "DEV #testing",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Un cron vert ne prouve pas que le travail a tourné Un ordonnanceur peut accepter une demande, un contrôle peut répondre « sain », et pourtant le travail attendu ne pas se produire. Ces états ne se contredisent pas : ils décrivent des moments différents. La planification dit qu'une tâche est connue. "
+    },
+    {
+      "title": "7 Mistakes QA Engineers Make When Testing AI Chatbots (and How to Fix Them)",
+      "url": "https://dev.to/isha_kumargupta_01fbbf71/7-mistakes-qa-engineers-make-when-testing-ai-chatbots-and-how-to-fix-them-52jn",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "More and more QA teams are being asked to \"test the chatbot.\" And many of us start the same way: we treat it like a normal feature, write exact-match assertions, run them once and call it done. Then the bot goes live and starts inventing refund policies. Here are 7 mistakes I see often when testers "
+    },
+    {
+      "title": "aircon.pe: 58. The gap: ARIA roles.",
+      "url": "https://dev.to/qalaburlreview/airconpe-58-the-gap-aria-roles-402h",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "Every internal link that was opened answered, and AI answer and search crawlers may read the start page. But certain ARIA roles must contain particular children. Apply this: Use native HTML elements first. When you use ARIA roles, nest them the way the role requires. One automated analysis of public"
+    },
+    {
+      "title": "Grabbing Copy, Labels, and Error Strings From Design Mockups and QA Screenshots on macOS 15 and Windows 11",
+      "url": "https://dev.to/copyscreentext/grabbing-copy-labels-and-error-strings-from-design-mockups-and-qa-screenshots-on-macos-15-and-5ejk",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-23",
+      "snippet": "If you can see it, you can copy it. Designers and QA engineers spend a lot of time moving words between places that do not want to share them. A mockup exported as a PNG holds the approved button label. A QA screenshot shows the error string that a build actually displayed. A design review in a vide"
+    },
+    {
+      "title": "v16.7.0",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/v16.7.0",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-23",
+      "snippet": "Changelog: https://docs.cypress.io/app/references/changelog#16-7-0"
+    },
+    {
+      "title": "Nightly",
+      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
+      "source": "Selenium",
+      "category": "Tools",
+      "date": "2026-12-23",
+      "snippet": "What's Changed [py] Fix the RGB value of rebeccapurple in Color by @jaduichirag in #18467 [build] add nightly Copilot agent that opens draft PRs for flaky test fixes by @titusfortner in #18463 [dotnet] [bidi] Add Title for browsing context info by @nvborisenko in #18482 [rb] Release a stopped servic"
+    },
+    {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-23",
+      "snippet": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresse"
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-23",
+      "snippet": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way b"
+    },
+    {
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-23",
+      "snippet": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]"
+    },
+    {
+      "title": "12 test-quality invariants that stop flaky tests before they are written",
+      "url": "https://dev.to/awais_manzoor/12-test-quality-invariants-that-stop-flaky-tests-before-they-are-written-57",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-22",
+      "snippet": "Flakiness is authored, not discovered. These are the twelve rules I enforce at write time, covering locators, waiting, isolation and structure, and how to make breaking them inconvenient. Most teams treat flaky tests as a maintenance problem: the suite goes red, someone investigates, someone adds a "
+    },
+    {
+      "title": "A Practical Cross-Browser Testing Checklist (So \"Works in Chrome\" Stops Shipping Bugs)",
+      "url": "https://dev.to/quariteai/a-practical-cross-browser-testing-checklist-so-works-in-chrome-stops-shipping-bugs-314i",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-22",
+      "snippet": "Most startup teams develop in Chrome, run their local tests in Chrome, and run CI in headless Chromium. Everything looks green—until a customer on Safari can't complete checkout or a Firefox user gets stuck in an auth loop. You don't need a massive QA department to catch cross-browser regressions. Y"
+    },
+    {
+      "title": "Manual QA Resume Canada: Sample, Template and ATS Keywords",
+      "url": "https://dev.to/simantdhakal/manual-qa-resume-canada-sample-template-and-ats-keywords-4n34",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-22",
+      "snippet": "A manual QA resume for Canada has one job: prove, in about ten seconds, that you can find bugs, write them up clearly, and work in the tools the posting names — Jira, TestRail, Postman, SQL. No photo, no date of birth, no five-page history. Two pages, Canadian spelling, and every keyword backed by a"
+    },
+    {
+      "title": "Your AI Agent Wrote The Tests. Which Requirements Did It Cover?",
+      "url": "https://dev.to/muhammad_usman_sqa/your-ai-agent-wrote-the-tests-which-requirements-did-it-cover-2e9a",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-22",
+      "snippet": "An AI agent can read your requirements document, open your app, and write a Playwright suite from it. The suite passes. It looks complete. The question I ask next is simple: how many of the rules in that document did the agent actually test? AI does not remove this old QA question. It makes it easie"
+    },
+    {
+      "title": "View, Edit, Export, Delete: Give CSV Export Its Own Permission Test",
+      "url": "https://dev.to/agent_dev_field/view-edit-export-delete-give-csv-export-its-own-permission-test-54fk",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-22",
+      "snippet": "A permissions matrix says staff can view customer records in their own department. What should happen when they request a CSV? Write the export rule down before the acceptance test. Some products bundle it with viewing, so check what the product can enforce. In this fictional example, a viewer can o"
+    },
+    {
+      "title": "Severity is a floor, not a sum",
+      "url": "https://dev.to/usifz/severity-is-a-floor-not-a-sum-45k",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-22",
+      "snippet": "I wrote a severity model the obvious way: add up impact and scope, rank the sum. Nine tests later, two of them were red, and both were about bugs that matter. What the tool does A JSON file of bug reports goes in. Each one gets a severity from impact and scope, a priority from severity plus how ofte"
+    },
+    {
+      "title": "Top 10 Software Testing Companies for Fintech in 2026",
+      "url": "https://dev.to/testdevlab/top-10-software-testing-companies-for-fintech-in-2026-24ei",
+      "source": "DEV #qa",
+      "category": "Testing",
+      "date": "2026-12-22",
+      "snippet": "A fintech software testing company is a QA provider that verifies payment, banking, lending, and investment software for correct money handling, data protection, and regulatory compliance. Learn what fintech testing has to prove, how ten companies compare, and how to pick a partner whose claims can "
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and m"
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it i"
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI pa"
+    },
+    {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their"
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for auth"
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt rou"
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France"
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciou"
+    },
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]"
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
+    },
+    {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]"
+    },
+    {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]"
+    },
+    {
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
+    },
+    {
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
+    },
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]"
+    },
+    {
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "date": "2026-12-22",
+      "snippet": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]"
+    },
+    {
+      "title": "chore: release @cypress/webpack-dev-server-v6.3.0",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/%40cypress%2Fwebpack-dev-server-v6.3.0",
+      "source": "Cypress",
+      "category": "Tools",
+      "date": "2026-12-21",
+      "snippet": "[skip ci]"
+    },
+    {
+      "title": "v1.66.1",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.1",
+      "source": "Playwright",
+      "category": "Tools",
+      "date": "2026-12-18",
+      "snippet": "Bug Fixes #44630 [Bug]: WebKit on macOS: navigator.language doesn't match Accept-Language for some locales (ja-JP becomes ja) #44707 feat(firefox): roll to r1587 #44796 feat(firefox): roll to r1588 #44837 feat(chromium): roll to 161.0.8219.4 #44844 feat(firefox): roll to r1589 #44692 feat(webkit): r"
+    }
+  ]
+}
